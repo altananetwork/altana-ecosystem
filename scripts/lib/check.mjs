@@ -17,6 +17,7 @@ import { DOMAIN_METHODS, GITHUB_LOGIN_PATTERN, OTHER, effectiveVouch, isPublicHo
  * @property {string} file
  * @property {string} slug
  * @property {string | null} vouchedBy
+ * @property {boolean} [existing]  True when the listing is already in the registry and this change edits it.
  * @property {Problem[]} format
  * @property {DomainResult | null} domain
  * @property {ProofResult[]} proofs
@@ -111,6 +112,7 @@ export async function checkEntry({
     file,
     slug: isPlainObject(entry) && typeof entry.slug === "string" ? entry.slug : stem,
     vouchedBy: null,
+    existing: isPlainObject(previous),
     format: [],
     domain: null,
     proofs: [],
