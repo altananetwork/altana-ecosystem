@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "talentify",
+  "name": "Talentify",
+  "description": "A payroll agent on Celo that pays verified contributors in their local stablecoin, in one transaction.",
+  "altanaUse": "Each client funds a passkey Smart Agentic Wallet, and the agent pays from it with a session key under a weekly cap, an allowlist and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://talentify.mrnetwork.tech",
+  "app": "https://talentify.mrnetwork.tech/client",
+  "docs": "https://github.com/mrnetwork0001/Talentify#readme",
+  "x": "encrypt_wizard",
+  "logo": "logos/talentify.svg",
+  "keywords": [
+    "payroll",
+    "stablecoins",
+    "cNGN",
+    "Textile FX",
+    "Self Agent ID",
+    "x402",
+    "ERC 8004"
+  ],
+  "notes": "The proof is the first client's Smart Agentic Wallet on Celo mainnet. The agent's session key on it has a weekly cap of 8 USDT and has settled three payouts, for example 0x69cdbb6e041765d4f861266d460302e57c821ccdf5c2bc3dc0734d1417cc9f68. Code: github.com/mrnetwork0001/Talentify. Product review of the SDK: altana-sdk issue 193.",
+  "verification": {
+    "github": "mrnetwork0001",
+    "domain": "file",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x2aB54C10c29328c2BcFCa1b57dDeCA9Ac7A3122F"
+      }
+    ]
+  }
+}

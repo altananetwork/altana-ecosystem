@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "pocket",
+  "name": "Pocket",
+  "description": "An AI agent that pays people on schedule in their own local stablecoin, straight from your own wallet on Celo.",
+  "altanaUse": "Each pocket's agent pays from the owner's Altana passkey wallet under a session key with a daily cap, contract allowlist, expiry and one tap revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://pocket-web.onrender.com",
+  "app": "https://pocket-web.onrender.com",
+  "docs": "https://github.com/Afar88/pocket",
+  "x": "AVIEHUB",
+  "logo": "logos/pocket.svg",
+  "keywords": [
+    "payouts",
+    "scheduled payments",
+    "local stablecoins",
+    "cNGN",
+    "Celo",
+    "Textile FX",
+    "session keys",
+    "remittances"
+  ],
+  "notes": "Entry in Celo's Agents Open for Business hackathon. Pocket pays people in cNGN, wARS, wBRL, wMXN, wCOP, IDRX or USDT, swapped live via Textile FX. The proof wallet is the owner's Smart Agentic Wallet on Celo mainnet; its active Keystore key is the agent's scoped session key. ERC 8004 agent #10187. Not audited.",
+  "verification": {
+    "github": "Afar88",
+    "domain": "file",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x3308329dc148d7bA1c49cAfF58FDf81DBdFcd048"
+      }
+    ]
+  }
+}
