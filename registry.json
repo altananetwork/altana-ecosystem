@@ -125,6 +125,18 @@
         "id": "testnet",
         "label": "Testnet"
       }
+    ],
+    "hackathons": [
+      {
+        "id": "build-the-era",
+        "label": "Build the Era",
+        "url": "https://www.bnbchain.org/en/blog/build-the-era-build-the-official-bnb-agent-studio-marketplace"
+      },
+      {
+        "id": "agents-open-for-business",
+        "label": "Agents Open for Business",
+        "url": "https://www.loops.house/agents-open-for-business"
+      }
     ]
   },
   "entries": [

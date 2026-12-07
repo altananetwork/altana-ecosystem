@@ -139,6 +139,18 @@
         "maxLength": 32
       }
     },
+    "hackathons": {
+      "description": "Set by the Altana team only: the hackathons the team entered, by id from taxonomy.json.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "build-the-era",
+          "agents-open-for-business"
+        ]
+      }
+    },
     "featured": {
       "description": "Set by the Altana team only.",
       "type": "boolean"
