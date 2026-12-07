@@ -85,6 +85,7 @@ function domainReady(entry, login) {
  * @param {(config: any) => any} [input.getClient]
  * @param {string} [input.githubToken]
  * @param {Function} [input.parse]         Attribution parser, for tests.
+ * @param {(ms: number) => Promise<void>} [input.sleep]  Waits between RPC tries, for tests.
  * @returns {Promise<EntryResult>}
  */
 export async function checkEntry({
@@ -102,6 +103,7 @@ export async function checkEntry({
   getClient,
   githubToken,
   parse,
+  sleep,
 }) {
   const stem = String(file).replace(/\\/g, "/").split("/").pop()?.replace(/\.json$/, "") ?? "";
   /** @type {EntryResult} */
@@ -146,7 +148,7 @@ export async function checkEntry({
       domainReady(entry, login)
         ? checkDomain({ entry, login: /** @type {string} */ (login), fetch, token: githubToken })
         : Promise.resolve(/** @type {DomainResult} */ ({ status: "skipped", message: "Not checked until the format problems are fixed." })),
-      checkProofs({ entry, taxonomy, ...(getClient ? { getClient } : {}), ...(parse ? { parse } : {}) }),
+      checkProofs({ entry, taxonomy, ...(getClient ? { getClient } : {}), ...(parse ? { parse } : {}), ...(sleep ? { sleep } : {}) }),
     ]);
     result.domain = domain;
     result.proofs = proofs.proofs;
