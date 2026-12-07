@@ -37,8 +37,9 @@ describe("renderReport", () => {
   it("renders a pass with the marker first", () => {
     const body = renderReport({ results: [result()], outcome: "pass", fileProblems: [] });
     assert.ok(body.startsWith("<!-- altana-ecosystem-check result=pass slug=lumen-labs -->\n## Listing check passed"));
-    assert.match(body, /\| Website domain \(file on the website\) \| Passed \|/);
-    assert.match(body, /review the listing/);
+    assert.match(body, /`lumen-labs` passed: format, website domain \(file on the website\) and Altana use \(wallet on Celo mainnet\)\./);
+    assert.match(body, /review it next/);
+    assert.doesNotMatch(body, /\| Check \|/, "a pass has no table of checks");
     assertCopy(body);
   });
 
@@ -57,7 +58,7 @@ describe("renderReport", () => {
       fileProblems: [{ field: null, message: "This pull request changes `README.md`.", fix: "Change only your listing." }],
       attempt: { number: 1, closed: false },
     });
-    for (const text of ["README.md", "valid X handle", "Website domain (DNS record): There is no TXT record. Add one.", "Attribution on BNB Chain mainnet: No tag. Send one.", "Chains differ.", "attempt 1 of 3"]) {
+    for (const text of ["5 things to fix:", "**This pull request**", "README.md", "valid X handle", "Website domain (DNS record): There is no TXT record. Add one.", "Attribution on BNB Chain mainnet: No tag. Send one.", "Chains differ.", "Attempt 1 of 3"]) {
       assert.ok(body.includes(text), `missing ${text}`);
     }
     assertCopy(body);
@@ -81,10 +82,44 @@ describe("renderReport", () => {
     assertCopy(body);
   });
 
-  it("renders a vouched entry", () => {
-    const body = renderReport({ results: [result({ vouchedBy: "gabonaut", domain: { status: "skipped", message: "Vouched" }, proofs: [] })], outcome: "pass" });
-    assert.match(body, /Skipped, vouched by `gabonaut`/);
+  it("says the Altana team verified a vouched entry, never which maintainer", () => {
+    const vouched = { vouchedBy: "gabonaut", domain: { status: "skipped", message: "Vouched" }, proofs: [] };
+    const fresh = renderReport({ results: [result(vouched)], outcome: "pass" });
+    assert.match(fresh, /`lumen-labs` is verified by the Altana team\./);
+    const listed = renderReport({ results: [result({ ...vouched, existing: true })], outcome: "pass" });
+    assert.match(listed, /`lumen-labs` is already listed and verified by the Altana team\./);
+    for (const body of [fresh, listed]) {
+      assert.doesNotMatch(body, /gabonaut|vouch/i);
+      assertCopy(body);
+    }
+  });
+
+  it("sums up many listings by how they passed, with a table to open", () => {
+    const vouched = (slug, existing) => result({ slug, existing, vouchedBy: "gabonaut", domain: { status: "skipped" }, proofs: [] });
+    const body = renderReport({
+      results: [vouched("a-team", false), vouched("b-team", false), vouched("c-team", true), result({ slug: "d-team", existing: true })],
+      outcome: "pass",
+      fileProblems: [],
+    });
+    assert.match(body, /4 listings passed\./);
+    assert.match(body, /- 2 new, verified by the Altana team/);
+    assert.match(body, /- 1 already listed, verified by the Altana team/);
+    assert.match(body, /- 1 already listed, with their own proofs checked again: `d-team`/);
+    assert.match(body, /<details><summary>Every listing<\/summary>/);
+    assert.match(body, /\| `d-team` \| Already listed, own proofs checked again: format, website domain/);
+    assert.doesNotMatch(body, /gabonaut|vouch/i);
     assertCopy(body);
+  });
+
+  it("names only the failing listings and counts the rest", () => {
+    const body = renderReport({
+      results: [result({ outcome: "fail", format: [{ field: "x", message: "Bad.", fix: "Fix it." }] }), result({ slug: "other-team" })],
+      outcome: "fail",
+      fileProblems: [],
+    });
+    assert.match(body, /`lumen-labs` has 1 thing to fix:/);
+    assert.match(body, /The other 1 listing passed\./);
+    assert.doesNotMatch(body, /`other-team`: /);
   });
 
   it("asks the reviewers about an Other choice", () => {
@@ -102,7 +137,8 @@ describe("renderReport", () => {
   it("renders several listings for a maintainer", () => {
     const body = renderReport({ results: [result(), result({ slug: "other-team" })], outcome: "pass", fileProblems: [] });
     assert.match(body, /slug=lumen-labs,other-team/);
-    assert.match(body, /\| `other-team`: Format \| Passed \|/);
+    assert.match(body, /2 listings passed\./);
+    assert.match(body, /2 new, with their own proofs checked: `lumen-labs`, `other-team`/);
   });
 
   it("renders the comment for an author with no attempts left", () => {
