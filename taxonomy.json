@@ -100,6 +100,7 @@
         "mainnet": {
           "chainId": 42220,
           "rpc": "https://forno.celo.org",
+          "fallbackRpc": "https://celo-rpc.publicnode.com",
           "keyStore": "0x83b30935f36d6ccf9B1ec3b5E47F2866b97cd27c",
           "explorer": "https://celoscan.io"
         },
