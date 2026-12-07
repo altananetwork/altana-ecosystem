@@ -146,6 +146,7 @@
       "uniqueItems": true,
       "items": {
         "enum": [
+          "build-the-era",
           "agents-open-for-business"
         ]
       }
