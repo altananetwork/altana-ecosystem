@@ -123,6 +123,8 @@ describe("renderReport", () => {
 describe("checkEntry", () => {
   const DOH = "https://cloudflare-dns.com/dns-query";
   const getClient = (config) => (config.chainId === 56 ? fakeClient({ txError: Object.assign(new Error("x"), { name: "TransactionNotFoundError" }) }) : fakeClient({ keys: ["0x01"] }));
+  // The attribution proof is never found, so the check would wait between tries.
+  const sleep = async () => {};
 
   it("ranks outcomes: any fail, then any error", () => {
     assert.equal(worstOutcome(["pass", "error", "fail"]), "fail");
@@ -143,7 +145,7 @@ describe("checkEntry", () => {
     const entry = goodEntry();
     entry.verification.vouchedBy = "gabonaut";
     const fetch = fakeFetch([[DOH, { Status: 0, Answer: [{ type: 16, data: '"altana-ecosystem=lumen-dev"' }] }]]);
-    const out = await checkEntry({ entry, file: FILE, taxonomy, author: "lumen-dev", logoSvg: GOOD_SVG, fetch, getClient });
+    const out = await checkEntry({ entry, file: FILE, taxonomy, author: "lumen-dev", logoSvg: GOOD_SVG, fetch, getClient, sleep });
     assert.equal(out.vouchedBy, null);
     assert.equal(out.domain.status, "pass");
     assert.equal(out.outcome, "fail");
@@ -151,7 +153,7 @@ describe("checkEntry", () => {
 
   it("is a fail when one check fails and another could not run", async () => {
     const fetch = fakeFetch([[DOH, respond("", { status: 503 })]]);
-    const out = await checkEntry({ entry: goodEntry(), file: FILE, taxonomy, author: "lumen-dev", logoSvg: GOOD_SVG, fetch, getClient });
+    const out = await checkEntry({ entry: goodEntry(), file: FILE, taxonomy, author: "lumen-dev", logoSvg: GOOD_SVG, fetch, getClient, sleep });
     assert.equal(out.domain.status, "error");
     assert.equal(out.proofs[0].status, "fail");
     assert.equal(out.outcome, "fail");
@@ -159,14 +161,14 @@ describe("checkEntry", () => {
 
   it("uses verification.github as the username when no author is known", async () => {
     const fetch = fakeFetch([[DOH, { Status: 0, Answer: [{ type: 16, data: '"altana-ecosystem=lumen-dev"' }] }]]);
-    const out = await checkEntry({ entry: goodEntry(), file: FILE, taxonomy, logoSvg: GOOD_SVG, fetch, getClient });
+    const out = await checkEntry({ entry: goodEntry(), file: FILE, taxonomy, logoSvg: GOOD_SVG, fetch, getClient, sleep });
     assert.equal(out.domain.status, "pass");
   });
 
   it("does not run the domain check while its fields have problems", async () => {
     const entry = goodEntry();
     entry.website = "http://lumen.example";
-    const out = await checkEntry({ entry, file: FILE, taxonomy, author: "lumen-dev", logoSvg: GOOD_SVG, fetch: fakeFetch([]), getClient });
+    const out = await checkEntry({ entry, file: FILE, taxonomy, author: "lumen-dev", logoSvg: GOOD_SVG, fetch: fakeFetch([]), getClient, sleep });
     assert.equal(out.domain.status, "skipped");
     assert.equal(out.outcome, "fail");
   });

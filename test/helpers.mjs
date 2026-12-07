@@ -84,29 +84,42 @@ export function namedError(name, message = name) {
 }
 
 /**
- * A fake viem public client.
- * @param {{ tx?: any, receipt?: any, keys?: any, txError?: Error, receiptError?: Error, readError?: Error }} options
+ * A fake viem public client. Any option can also be a function of the call
+ * number (0 for the first call to that method), for an RPC whose answer
+ * changes between tries, like forno answering null and then the receipt.
+ * @param {{ tx?: any, receipt?: any, keys?: any, txError?: any, receiptError?: any, readError?: any }} options
  */
 export function fakeClient({ tx, receipt, keys, txError, receiptError, readError } = {}) {
   const calls = [];
+  const answer = (name, args, value, error) => {
+    const n = calls.filter(([called]) => called === name).length;
+    calls.push([name, args]);
+    const err = typeof error === "function" ? error(n) : error;
+    if (err) throw err;
+    return typeof value === "function" ? value(n) : value;
+  };
   return {
     calls,
     async getTransaction(args) {
-      calls.push(["getTransaction", args]);
-      if (txError) throw txError;
-      return tx;
+      return answer("getTransaction", args, tx, txError);
     },
     async getTransactionReceipt(args) {
-      calls.push(["getTransactionReceipt", args]);
-      if (receiptError) throw receiptError;
-      return receipt;
+      return answer("getTransactionReceipt", args, receipt, receiptError);
     },
     async readContract(args) {
-      calls.push(["readContract", args]);
-      if (readError) throw readError;
-      return keys;
+      return answer("readContract", args, keys, readError);
     },
   };
+}
+
+/** A sleep that returns at once and keeps the waits it was asked for. */
+export function fakeSleep() {
+  const waits = [];
+  const sleep = async (ms) => {
+    waits.push(ms);
+  };
+  sleep.waits = waits;
+  return sleep;
 }
 
 /**
