@@ -185,6 +185,9 @@ async function readListing(gh, slug, sha) {
   return listing;
 }
 
+/** Where listings are reviewed and previewed before a release to main puts them on the site. */
+export const REVIEW_BRANCH = "staging";
+
 /**
  * Checks one pull request and acts on the result: comment, labels, review
  * requests, a Buzz message when a team's listing becomes ready, and closing
@@ -216,6 +219,20 @@ export async function runPullRequestCheck({ gh, prNumber, taxonomy, baseEntries,
   // Labels as they were before this run, so a push to a listing that already
   // passed does not ping the team again.
   const wasReady = (pr.labels ?? []).some((label) => label?.name === LABELS.ready.name);
+
+  // Teams list themselves on staging, like every other change. A team pull
+  // request opened into another branch is moved there before its files are
+  // read, so they are compared with staging.
+  let retargeted = false;
+  if (!authorIsMaintainer && pr.base?.ref && pr.base.ref !== REVIEW_BRANCH) {
+    try {
+      await gh.setBase(prNumber, REVIEW_BRANCH);
+      retargeted = true;
+      log(`Moved #${prNumber} from ${pr.base.ref} to ${REVIEW_BRANCH}.`);
+    } catch (err) {
+      log(`Could not move #${prNumber} to ${REVIEW_BRANCH}: ${/** @type {Error} */ (err).message}`);
+    }
+  }
 
   const files = await gh.listPullFiles(prNumber);
   const plan = planPullRequest({ files, author, isMaintainer: authorIsMaintainer, baseEntries });
@@ -275,7 +292,7 @@ export async function runPullRequestCheck({ gh, prNumber, taxonomy, baseEntries,
   const slugs = results.length ? results.map((r) => r.slug) : plan.slugs;
 
   if (outcome === "pass") {
-    const body = renderReport({ results, outcome, fileProblems: plan.problems });
+    const body = renderReport({ results, outcome, fileProblems: plan.problems, retargeted });
     await gh.createComment(prNumber, body);
     await gh.addLabels(prNumber, [LABELS.ready.name]);
     await gh.removeLabel(prNumber, LABELS.changes.name);
@@ -303,7 +320,7 @@ export async function runPullRequestCheck({ gh, prNumber, taxonomy, baseEntries,
   }
 
   if (outcome === "error") {
-    const body = renderReport({ results, outcome, fileProblems: plan.problems });
+    const body = renderReport({ results, outcome, fileProblems: plan.problems, retargeted });
     await gh.createComment(prNumber, body);
     await gh.setStatus(headSha, "error", "A service could not be reached. This run does not count.");
     log(`Could not finish: ${slugs.join(", ")}. Not counted as an attempt.`);
@@ -312,7 +329,7 @@ export async function runPullRequestCheck({ gh, prNumber, taxonomy, baseEntries,
 
   const number = priorFailures + 1;
   const attempt = authorIsMaintainer ? null : { number, closed: number >= MAX_ATTEMPTS };
-  const body = renderReport({ results, outcome, fileProblems: plan.problems, attempt });
+  const body = renderReport({ results, outcome, fileProblems: plan.problems, attempt, retargeted });
   await gh.createComment(prNumber, body);
   await gh.addLabels(prNumber, attempt?.closed ? [LABELS.changes.name, LABELS.used.name] : [LABELS.changes.name]);
   await gh.removeLabel(prNumber, LABELS.ready.name);

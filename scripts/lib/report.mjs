@@ -122,9 +122,10 @@ function entryNotes(result) {
  * @param {Problem[] | null} [input.fileProblems]  Problems with the pull request's files, or null in local mode.
  * @param {{ number: number, closed: boolean } | null} [input.attempt]  The attempt this run used, null when attempts do not apply.
  * @param {"pr" | "local"} [input.mode]
+ * @param {boolean} [input.retargeted]  True when the bot moved this pull request to staging.
  * @returns {string}
  */
-export function renderReport({ results, outcome, fileProblems = null, attempt = null, mode = "pr" }) {
+export function renderReport({ results, outcome, fileProblems = null, attempt = null, mode = "pr", retargeted = false }) {
   const slugs = results.map((r) => r.slug);
   const lines = [];
   if (mode === "pr") lines.push(buildMarker(outcome, slugs));
@@ -197,6 +198,7 @@ export function renderReport({ results, outcome, fileProblems = null, attempt = 
   }
 
   if (reviewers.length && outcome !== "fail") lines.push("For reviewers:", "", ...reviewers.map((r) => `- ${r}`), "");
+  if (retargeted) lines.push("This pull request now targets `staging`, where the Altana team reviews listings before they go live.", "");
 
   if (mode === "local") {
     lines.push(`Checked locally. On a pull request, a failed check uses one of ${MAX_ATTEMPTS} attempts.`);

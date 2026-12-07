@@ -4,9 +4,9 @@
 # requests from forks. That trigger runs with a token that can write to this
 # repository, so it must never run code from the pull request:
 #
-#   - checkout takes the base branch (the default for pull_request_target).
-#     Never add a ref that points at the pull request's head.
-#   - npm ci installs from the base branch's lockfile, with scripts off.
+#   - checkout takes the default branch, staging (pull_request_target always
+#     runs there). Never add a ref that points at the pull request's head.
+#   - npm ci installs from the default branch's lockfile, with scripts off.
 #   - scripts/check-pr.mjs reads the pull request's files through the GitHub
 #     API and treats them as data: JSON.parse for entries, text for logos.
 #   - nothing from the pull request (title, branch name, body) is put into a
@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out the base branch, never the pull request
+      - name: Check out the default branch, never the pull request
         uses: actions/checkout@v4
         with:
           persist-credentials: false
@@ -48,7 +48,7 @@ jobs:
           node-version: 20
           cache: npm
 
-      - name: Install dependencies from the base branch lockfile
+      - name: Install dependencies from the default branch lockfile
         run: npm ci --ignore-scripts
 
       - name: Check the listing
