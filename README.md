@@ -45,11 +45,13 @@ The checks work out both from your proofs, and your entry must say the same:
 
 Teams on testnet are welcome. They are listed with a Testnet badge.
 
-### 5. Open a pull request into `main`
+### 5. Open a pull request into `staging`
+
+`staging` is this repository's default branch, so a new pull request targets it. One opened into `main` is moved to `staging`. The Altana team reviews listings there and puts them on the site with its next release to `main`.
 
 The checks run on every push to the pull request, and a bot comments the result:
 
-- **Passed.** The pull request gets the `ready-for-review` label and goes to the Altana team, who are asked to review it on GitHub and in their team chat. They review it and merge it.
+- **Passed.** The pull request gets the `ready-for-review` label and goes to the Altana team, who are asked to review it on GitHub and in their team chat. They review it and merge it into `staging`.
 - **Failed.** The comment lists every problem and how to fix it. Push a fix and the checks run again.
 - **Could not finish.** A service the checks need (an RPC, DNS or your website) did not answer. This run does not count. Push again, or wait a few minutes first.
 
@@ -159,12 +161,13 @@ The maintainers are listed in `taxonomy.json` under `maintainers`: `gabonaut` an
 
 **Branch flow.**
 
-1. Work on a branch and open a pull request into `staging`.
-2. When it is approved, open a pull request from `staging` into `main`.
-3. Listing pull requests from teams target `main` directly.
-4. Before new work, merge `main` back into `staging`, so it has the latest listings and `registry.json`.
+1. Every change goes into `staging`: maintainers work on a branch and open a pull request into it, and team listing pull requests target it too.
+2. Check the result on the site's staging preview, which reads the registry from `staging`.
+3. To release, open a pull request from `staging` into `main`. Merging it puts the listings on altana.network.
 
-**Publishing.** After a merge to `main`, the Publish registry workflow rebuilds `registry.json`, commits it as `github-actions[bot]` if it changed, and calls the site's deploy hook. Set the hook as the repository secret `VERCEL_DEPLOY_HOOK_URL` (Settings, then Secrets and variables, then Actions). Without it the workflow skips the deploy.
+The listing check always runs the code on `staging`, the default branch, so a change to the rules applies to pull requests as soon as it is merged there.
+
+**Publishing.** After a merge to `main` or `staging`, the Publish registry workflow rebuilds `registry.json` on that branch, commits it as `github-actions[bot]` if it changed, and calls a deploy hook: `VERCEL_DEPLOY_HOOK_URL` redeploys altana.network from `main`, and `VERCEL_STAGING_DEPLOY_HOOK_URL` redeploys the staging preview. Set them as repository secrets (Settings, then Secrets and variables, then Actions). Without one, the workflow skips that deploy.
 
 **Buzz messages.** When a team's listing passes, the bot also posts in the Altana team's Buzz channel, once per listing: a push to a listing that already passed does not post again, and pull requests from maintainers never post. It calls a Buzz workflow with a webhook trigger. To set it up:
 
@@ -189,4 +192,4 @@ The mentions live in the workflow, so only people named there are notified. The 
 
 **Branch rules.** A ruleset stops anyone from force pushing to or deleting `main` and `staging`. Only maintainers can merge, so every listing still goes through one of you. The ruleset doesn't require pull requests or checks on `main`, because Publish registry pushes `registry.json` there itself.
 
-**How the bot stays safe.** Check listing runs with a token that can write to this repository, so it never runs code from a pull request. It checks out the base branch, installs from the base branch's lockfile, and reads the pull request's files through the GitHub API as data only.
+**How the bot stays safe.** Check listing runs with a token that can write to this repository, so it never runs code from a pull request. It checks out the default branch, installs from that branch's lockfile, and reads the pull request's files through the GitHub API as data only.

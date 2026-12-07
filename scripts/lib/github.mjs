@@ -153,6 +153,8 @@ export function createGitHub({ token, repo, fetch = globalThis.fetch, timeoutMs 
       const res = await request("GET", `${repoPath}/labels/${encodeURIComponent(label.name)}`, { ok: [404] });
       if (res.status === 404) await request("POST", `${repoPath}/labels`, { body: label, ok: [422] });
     },
+    /** @param {number} n @param {string} base */
+    setBase: (n, base) => json("PATCH", `${repoPath}/pulls/${n}`, { body: { base } }),
     /** @param {number} n */
     closePull: (n) => json("PATCH", `${repoPath}/pulls/${n}`, { body: { state: "closed" } }),
     /** @param {number} n @param {string[]} reviewers */
