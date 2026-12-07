@@ -22,6 +22,9 @@
     "PancakeSwap",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: wadezigh96/STIVIUM:altana-wire.js (createClient chains [BNB], createPasskeyWallet, grantSession). Network: altana-wire.js: 'REAL BNB Smart Chain Mainnet flow only (chain 56)', CHAIN_ID = 56, client = createClient({ chains: [sdk.BNB] })",
   "verification": {
     "vouchedBy": "gabonaut"

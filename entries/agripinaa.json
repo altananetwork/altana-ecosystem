@@ -22,6 +22,9 @@
     "yield agents",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: san-npm/agripinaa:apps/web/src/lib/altana.ts (createClient BNB, BNB_TESTNET, defaultChainId 56), apps/web/src/lib/managed.ts, apps/agents/src/executor.ts, apps/agents/src/x402-server.ts. Network: altana.ts and executor.ts: defaultChainId: 56; docs/sponsor-evidence.md cites a BscScan key registration on Keystore 0x6572427E…",
   "verification": {
     "vouchedBy": "gabonaut"

@@ -22,6 +22,9 @@
     "ERC 8004",
     "x402"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: PugarHuda/kawal:lib/altana.ts (grantMandate, createClient BNB), lib/sessions.ts; https://kawal-three.vercel.app/mandate. Network: Mandate page: chain 56, session keys registered in the Altana KeyStore (11 granted, 0 live at fetch); lib/altana.ts maps BSC_MAINNET to BNB",
   "verification": {
     "vouchedBy": "gabonaut"

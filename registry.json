@@ -254,6 +254,9 @@
         "yield",
         "grid trading"
       ],
+      "hackathons": [
+        "build-the-era"
+      ],
       "featured": true
     },
     {
@@ -311,6 +314,9 @@
         "tokenized stocks",
         "DCA"
       ],
+      "hackathons": [
+        "build-the-era"
+      ],
       "featured": true
     },
     {
@@ -367,6 +373,9 @@
         "x402",
         "session keys",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -453,6 +462,9 @@
         "session key",
         "REST router",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -475,6 +487,9 @@
         "session key",
         "ERC 8183",
         "ERC 8004"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -558,6 +573,9 @@
         "ERC 8183",
         "trading agents",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -650,6 +668,7 @@
         "BNB Chain"
       ],
       "hackathons": [
+        "build-the-era",
         "agents-open-for-business"
       ]
     },
@@ -834,6 +853,7 @@
         "BNB Chain"
       ],
       "hackathons": [
+        "build-the-era",
         "agents-open-for-business"
       ]
     },
@@ -952,6 +972,9 @@
         "passkey",
         "Keystore",
         "ERC 8004"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -974,6 +997,9 @@
         "ERC 8183",
         "signed quotes",
         "bounded authority"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -998,6 +1024,9 @@
         "escrow",
         "session key",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1053,6 +1082,9 @@
         "ERC 8183",
         "passkey wallet",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1106,6 +1138,9 @@
         "x402",
         "yield agents",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1474,6 +1509,9 @@
         "ERC 8004",
         "ERC 8183 escrow",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1594,6 +1632,9 @@
         "Keystore",
         "x402",
         "ERC 8183"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1679,6 +1720,9 @@
         "ERC 8183",
         "ERC 8004",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1736,6 +1780,9 @@
         "Keystore",
         "ERC 8004",
         "x402"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -1947,6 +1994,9 @@
         "PancakeSwap",
         "Venus",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2275,6 +2325,9 @@
         "spend caps",
         "PancakeSwap",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2728,6 +2781,9 @@
         "A2A",
         "ERC 8183 escrow",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2752,6 +2808,9 @@
         "ERC 8183",
         "ERC 8004",
         "BNB testnet"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2804,6 +2863,9 @@
         "ERC 8183",
         "passkey wallet",
         "session key"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2828,6 +2890,9 @@
         "session key",
         "BNB Testnet",
         "reputation"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2882,6 +2947,9 @@
         "ERC 8183",
         "Keystore",
         "onchain proof"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2906,6 +2974,9 @@
         "session key",
         "passkey wallet",
         "rebalancing"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -2958,6 +3029,9 @@
         "ERC 8183",
         "receipts",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -3010,6 +3084,9 @@
         "passkey wallet",
         "ERC 8183",
         "job fit"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -3061,6 +3138,9 @@
         "session key",
         "ERC 8004",
         "DeFi agents"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -3084,6 +3164,9 @@
         "Keystore",
         "ERC 8004",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     },
     {
@@ -3137,6 +3220,9 @@
         "session keys",
         "ERC 8004",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "build-the-era"
       ]
     }
   ]

@@ -21,6 +21,9 @@
     "receipts",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: zachsol/agentalpha-bnb:app/ExecutionLab.tsx (lines 6, 11, 204, 221), package.json. Network: ExecutionLab uses BNB_TESTNET, bscTestnet and chainId 97; mainnet is read only for agent data.",
   "verification": {
     "vouchedBy": "gabonaut"

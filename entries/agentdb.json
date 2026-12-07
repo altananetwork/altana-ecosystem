@@ -22,6 +22,9 @@
     "passkey wallet",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: BGXM09/AgentDB:src/components/altana-wallet-provider.tsx (createPasskeyWallet, recoverFromPasskey chain 56, hireErc8183Agent). Network: Hire quote is chainId 56 with a confirm text saying it is a real payment; wallet recovers on 56. Testnet 97 also supported for faucet.",
   "verification": {
     "vouchedBy": "gabonaut"

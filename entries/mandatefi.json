@@ -22,6 +22,9 @@
     "passkey wallet",
     "rebalancing"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: FeeeeelixWong/mandatefi:src/integrations/altana.ts (imports @altananetwork/sdk, BNB_TESTNET keystore). Network: ALTANA_CHAIN_ID = BNB_TESTNET.chainId and ALTANA_KEYSTORE = BNB_TESTNET.keyStore in src/integrations/altana.ts; README says Live on BSC Testnet.",
   "verification": {
     "vouchedBy": "gabonaut"
