@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "faceprint",
+  "name": "Faceprint",
+  "description": "Creators license their face to verified agents on Celo, and get paid for each ad an agent renders within their terms.",
+  "altanaUse": "The brand's Altana Smart Agentic Wallet grants a session key for USDT approve and FaceprintRegistry pay only, with a daily cap, expiry and one tx revoke.",
+  "who": "marketplaces",
+  "how": [
+    "get-paid",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://faceprint.onrender.com/",
+  "logo": "logos/faceprint.jpg",
+  "keywords": [
+    "likeness licensing",
+    "creators",
+    "ad renders",
+    "x402",
+    "Self Agent ID",
+    "USDT",
+    "escrow",
+    "ERC 8004",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: rohitshukla11/Faceprint:packages/chain/src/altana.ts, web/app/lib/altana.ts, web/app/components/BrandTab.tsx (createClient with appCode, createWallet, grantSession (two call allowlist, daily cap, expiry), execute, revokeSession). Wallet 0x805e788b7fc7eE7A9Fccf294c73A095b229FceeB has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x805e788b7fc7eE7A9Fccf294c73A095b229FceeB"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_ec48d82b2245",
+        "tx": "0x99641b3d3318f4267f6062d1a19c2cd8b5a7db221c8ac6a02e0b9020991e66b4"
+      }
+    ]
+  }
+}

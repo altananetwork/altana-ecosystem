@@ -21,6 +21,9 @@
     "ERC 8004",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Yonkoo11/vouch:docs/hire.js (lines 14 to 30, 169 to 268), docs/index.html (line 558). Network: hire() defaults to chainId 97 and the code comment says 'Hiring targets BNB Smart Chain Testnet (chain 97)'; Keystore reads for scoring use mainnet 0x6572427E.",
   "verification": {
     "vouchedBy": "gabonaut"

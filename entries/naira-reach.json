@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "naira-reach",
+  "name": "Naira Reach",
+  "description": "An agent that pays Nigerian freelancers the naira they billed, with USDT in and cNGN out through Textile FX, on Celo.",
+  "altanaUse": "The client's Altana Smart Agentic Wallet grants the agent a session key with weekly USDT and cNGN caps, a contract allowlist and an expiry, revocable.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://nairareach.myacxt.site/",
+  "logo": "logos/naira-reach.png",
+  "keywords": [
+    "Nigeria",
+    "naira",
+    "cNGN",
+    "freelancers",
+    "Textile FX",
+    "stealth addresses",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Mhiah/Naira-Reach:src/altana.ts, src/executor.ts, src/agent.ts (createClient with CELO, createWallet, grantSession, revokeSession, execute). Wallet 0xB2441B175d620A3Fd5CDef28fA1c6957e6224431 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10090. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xB2441B175d620A3Fd5CDef28fA1c6957e6224431"
+      }
+    ]
+  }
+}

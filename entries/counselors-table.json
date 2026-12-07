@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "counselors-table",
+  "name": "Counselor's Table",
+  "description": "A three house chess game on Celo with a stake escrow and a paid hire fee that unlocks an in game counselor agent.",
+  "altanaUse": "A session key on the owner's Altana Smart Agentic Wallet may call only USDT, with a daily cap, an expiry and a one tx revoke; it pays a tagged tip.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://www.sanguoxiangqi.cn/celo-junshi/",
+  "logo": "logos/counselors-table.jpg",
+  "keywords": [
+    "chess",
+    "game",
+    "escrow",
+    "USDT",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys",
+    "hire fee"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: rectinajh/dapan-junshi-celo:scripts/altana-grant-revoke.mjs, scripts/pay-inference-tagged.mjs (createClient with CELO and appCode, createWallet, grantSession, revokeSession), docs/altana-evidence.json. Wallet 0xB675d67909185f5E983EC51b2AED14667eA31b33 has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10267. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xB675d67909185f5E983EC51b2AED14667eA31b33"
+      }
+    ]
+  }
+}

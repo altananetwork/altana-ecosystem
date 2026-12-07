@@ -135,7 +135,7 @@ const dnsOk = fakeFetch([[DOH, { Status: 0, Answer: [{ type: 16, data: '"altana-
 const dnsMissing = fakeFetch([[DOH, { Status: 3 }]]);
 const dnsDown = fakeFetch([[DOH, respond("", { status: 503 })]]);
 
-function fakeGitHub({ author = "lumen-dev", state = "open", changed, contents = {}, pulls = [], comments = {}, labels = [] }) {
+function fakeGitHub({ author = "lumen-dev", state = "open", base = "staging", changed, contents = {}, pulls = [], comments = {}, labels = [] }) {
   const calls = [];
   const record =
     (name) =>
@@ -146,7 +146,7 @@ function fakeGitHub({ author = "lumen-dev", state = "open", changed, contents = 
   return {
     calls,
     named: (name) => calls.filter(([n]) => n === name).map(([, ...args]) => args),
-    getPull: async (n) => ({ number: n, state, user: { login: author }, head: { sha: HEAD }, labels: labels.map((name) => ({ name })), html_url: `https://github.com/altananetwork/altana-ecosystem/pull/${n}` }),
+    getPull: async (n) => ({ number: n, state, base: { ref: base }, user: { login: author }, head: { sha: HEAD }, labels: labels.map((name) => ({ name })), html_url: `https://github.com/altananetwork/altana-ecosystem/pull/${n}` }),
     listPullFiles: async () => changed,
     listPulls: async () => {
       calls.push(["listPulls"]);
@@ -163,6 +163,7 @@ function fakeGitHub({ author = "lumen-dev", state = "open", changed, contents = 
     removeLabel: record("removeLabel"),
     ensureLabel: record("ensureLabel"),
     closePull: record("closePull"),
+    setBase: record("setBase"),
     requestReviewers: record("requestReviewers"),
     setStatus: record("setStatus"),
   };
@@ -203,7 +204,7 @@ describe("runPullRequestCheck", () => {
     assert.match(body, /result=fail slug=lumen-labs/);
     assert.match(body, /Write at least 10 characters/);
     assert.match(body, /There is no TXT record/);
-    assert.match(body, /attempt 1 of 3/);
+    assert.match(body, /Attempt 1 of 3/);
     assert.deepEqual(gh.named("setStatus").map(([sha, state]) => [sha, state]), [[HEAD, "failure"]]);
     assert.deepEqual(gh.named("addLabels"), [[7, [LABELS.changes.name]]]);
     assert.deepEqual(gh.named("removeLabel"), [[7, LABELS.ready.name]]);
@@ -252,8 +253,8 @@ describe("runPullRequestCheck", () => {
     const gh = fakeGitHub({ changed: [...newListing, ...files(["README.md", "modified"])], contents: listing(), ...priorFails(1) });
     const { outcome, body } = await run(gh, dnsOk);
     assert.equal(outcome, "fail");
-    assert.match(body, /Pull request files \| Failed/);
-    assert.match(body, /attempt 2 of 3/);
+    assert.match(body, /This pull request has 1 thing to fix:/);
+    assert.match(body, /Attempt 2 of 3/);
   });
 
   it("fails an entry that is not valid JSON", async () => {
@@ -263,12 +264,33 @@ describe("runPullRequestCheck", () => {
     assert.match(body, /is not valid JSON/);
   });
 
+  it("moves a team's pull request from main to staging, and says so", async () => {
+    const gh = fakeGitHub({ base: "main", changed: newListing, contents: listing() });
+    const { outcome, body } = await run(gh, dnsOk);
+    assert.equal(outcome, "pass", body);
+    assert.deepEqual(gh.named("setBase"), [[7, "staging"]]);
+    assert.match(body, /now targets `staging`/);
+    assertCopy(body);
+  });
+
+  it("leaves a pull request into staging, and a maintainer's into main, where they are", async () => {
+    const team = fakeGitHub({ changed: newListing, contents: listing() });
+    const teamRun = await run(team, dnsOk);
+    assert.deepEqual(team.named("setBase"), []);
+    assert.doesNotMatch(teamRun.body, /now targets/);
+    const vouched = { ...goodEntry(), verification: { vouchedBy: "gabonaut" } };
+    const release = fakeGitHub({ author: "gabonaut", base: "main", changed: newListing, contents: listing(vouched) });
+    await run(release, fakeFetch([]));
+    assert.deepEqual(release.named("setBase"), []);
+  });
+
   it("checks a maintainer's changed listings without counting attempts", async () => {
     const vouched = { ...goodEntry(), featured: true, verification: { vouchedBy: "gabonaut" } };
     const gh = fakeGitHub({ author: "gabonaut", changed: files(["entries/lumen-labs.json", "modified"], ["taxonomy.json", "modified"]), contents: listing(vouched) });
     const { outcome, body } = await run(gh, fakeFetch([]));
     assert.equal(outcome, "pass", body);
-    assert.match(body, /vouched by `gabonaut`/);
+    assert.match(body, /`lumen-labs` is verified by the Altana team\./);
+    assert.doesNotMatch(body, /gabonaut/);
     assert.deepEqual(gh.named("requestReviewers"), [[7, ["dhernz"]]]);
     assert.ok(!gh.calls.some(([name]) => name === "listPulls"), "maintainers are exempt from the attempt limit");
   });

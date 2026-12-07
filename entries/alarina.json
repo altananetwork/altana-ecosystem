@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "alarina",
+  "name": "Alárìnà",
+  "description": "A storefront with discounts for Self verified humans, and an agent that renews plans through a capped Permit2 allowance.",
+  "altanaUse": "Buyers create an Altana Smart Agentic Wallet by passkey and grant a session key with a weekly cap and no direct contract calls.",
+  "who": "agent-apps",
+  "how": [
+    "agent-wallets-for-users",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://alarina.sshal0mm.dev",
+  "x": "sshal0mm",
+  "logo": "logos/alarina.png",
+  "keywords": [
+    "storefront",
+    "Self Agent ID",
+    "Permit2",
+    "renewals",
+    "x402",
+    "session keys",
+    "ERC 8004",
+    "vouchers"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: sshal0mm/alarina:web/app/composables/useAltana.ts, web/app/composables/useChain.ts (createClient with CELO or CELO_SEPOLIA and appCode, createPasskeyWallet, quoteGrantSession and grantSession with a weekly spend cap and no call permissions, approveTokenForPermit2). Wallet 0xac2F3c2A2B931B16ebd7BC7567b2272B98A7a2A2 has 1 active key in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0xac2F3c2A2B931B16ebd7BC7567b2272B98A7a2A2"
+      }
+    ]
+  }
+}

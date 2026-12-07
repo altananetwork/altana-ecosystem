@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "recurra",
+  "name": "Recurra",
+  "description": "Subscriptions in USDT on Celo: merchants share a checkout link and an agent collects each payment on time.",
+  "altanaUse": "Subscribers grant a session key that can call only pay on one plan, at most its price per period, until the last period they chose, and cancel with one revoke.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://recurra.pro",
+  "app": "https://app.recurra.pro",
+  "x": "itsjusttu_",
+  "logo": "logos/recurra.png",
+  "keywords": [
+    "subscriptions",
+    "recurring payments",
+    "USDT",
+    "billing",
+    "merchants",
+    "session keys",
+    "checkout"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: itsjusttu/recurra:src/web/client/wallet.ts, src/agent/charger.ts, src/lib/chain.ts, src/routes/api.ts (createClient with CELO and appCode, createPasskeyWallet, grantSession limited to pay(uint256) with a per period USDT cap, execute under a session, revokeSession). Wallet 0x3F8D590356b424a5AA7E12ec8DF7617F394265a5 has 3 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x3F8D590356b424a5AA7E12ec8DF7617F394265a5"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_9eb672380885",
+        "tx": "0xe8db4dc46ddf2c1c4cc7a735e18a414ebc277ab078af7c521f9ed76d51c04b53"
+      }
+    ]
+  }
+}

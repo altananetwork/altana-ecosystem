@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "rigbase-payout",
+  "name": "RigBase Payout",
+  "description": "A payroll agent that pays contractors in Lagos and Jakarta in cNGN or IDRX via Textile FX, and cannot overspend.",
+  "altanaUse": "A session key on the studio's Altana Smart Agentic Wallet is limited to USDT, the Textile reactor and local stablecoins, with weekly caps and a 14 day expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://getrigbase.github.io/rigbase-payout/",
+  "logo": "logos/rigbase-payout.png",
+  "keywords": [
+    "payroll",
+    "contractors",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "USDT",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: getrigbase/rigbase-payout:src/altana.ts, src/cli.ts (createClient with CELO, createWallet, grantSession, execute, quoteExecute, revokeSession). Wallet 0x22d66bD658ad8b5269998545719941479ef4478d has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10076. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x22d66bD658ad8b5269998545719941479ef4478d"
+      }
+    ]
+  }
+}

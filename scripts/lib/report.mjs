@@ -22,8 +22,6 @@ export const CONTACT_URL = "https://altana.network/ecosystem#contact";
 export const contactLink = (words) => `[${words}](${CONTACT_URL})`;
 export const MARKER_NAME = "altana-ecosystem-check";
 
-const STATUS_LABELS = { pass: "Passed", fail: "Failed", error: "Could not check", skipped: "Not checked" };
-
 /**
  * @param {"pass" | "fail" | "error" | "limit"} result
  * @param {string[]} slugs
@@ -46,6 +44,10 @@ export function parseMarker(body) {
 /** @param {Problem} problem */
 const problemLine = (problem) => `${problem.message} ${problem.fix}`.trim();
 
+const lower = (text) => `${text.charAt(0).toLowerCase()}${text.slice(1)}`;
+const andList = (items) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`);
+const count = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
 /** @param {EntryResult} result */
 function domainLabel(result) {
   const method = result.domain?.method;
@@ -53,68 +55,77 @@ function domainLabel(result) {
 }
 
 /**
- * The table rows, fixes, errors and details of one entry.
+ * What a listing passed, in one phrase: "format, website domain (DNS record)
+ * and Altana use (wallet on Celo mainnet)".
  * @param {EntryResult} result
  */
-function entrySections(result) {
-  const rows = [];
-  const fixes = [];
-  const errors = [];
-  const details = [];
+function passedChecks(result) {
+  const parts = ["format"];
+  if (result.domain?.status === "pass") parts.push(lower(domainLabel(result)));
+  const proofs = result.proofs.filter((p) => p.status === "pass").map((p) => lower(p.label));
+  if (proofs.length) parts.push(`Altana use (${proofs.join(", ")})`);
+  return andList(parts);
+}
 
-  rows.push(["Format", result.format.length ? "Failed" : "Passed"]);
-  fixes.push(...result.format.map(problemLine));
+/**
+ * How a passing listing passed. A listing the Altana team verified by hand
+ * says so, never which maintainer: the domain and Altana use checks are
+ * replaced by that review, not waived by a person.
+ */
+const KINDS = Object.freeze([
+  { id: "new-verified", summary: "new, verified by the Altana team", table: "New, verified by the Altana team", names: false },
+  { id: "listed-verified", summary: "already listed, verified by the Altana team", table: "Already listed, verified by the Altana team", names: false },
+  { id: "new-checked", summary: "new, with their own proofs checked", table: "New, own proofs checked", names: true },
+  { id: "listed-checked", summary: "already listed, with their own proofs checked again", table: "Already listed, own proofs checked again", names: true },
+]);
+
+/** @param {EntryResult} result */
+const kindOf = (result) => KINDS.find((k) => k.id === `${result.existing ? "listed" : "new"}-${result.vouchedBy ? "verified" : "checked"}`) ?? KINDS[0];
+
+/**
+ * What to fix, what could not be checked, and what reviewers should look at.
+ * @param {EntryResult} result
+ */
+function entryNotes(result) {
+  const fixes = result.format.map(problemLine);
+  const errors = [];
+  const reviewers = [];
   for (const { choice, text } of result.otherChoices ?? []) {
     const what = choice === "who" ? "who they are" : "what their agents do";
-    details.push(`Reviewers: this team picked Other for ${what} and wrote ${code(text)}. Decide whether it fits an existing choice or needs a new one.`);
+    reviewers.push(`The team picked Other for ${what} and wrote ${code(text)}. Decide whether it fits an existing choice or needs a new one.`);
   }
-
-  if (result.vouchedBy) {
-    const vouched = `Skipped, vouched by ${code(result.vouchedBy)}`;
-    rows.push(["Website domain", vouched], ["Altana use", vouched]);
-    details.push(`Vouched by ${code(result.vouchedBy)}, so the website domain and Altana use checks are skipped.`);
-    return { rows, fixes, errors, details };
-  }
+  if (result.vouchedBy) return { fixes, errors, reviewers };
 
   const domain = result.domain;
   if (domain) {
     const label = domainLabel(result);
-    rows.push([label, STATUS_LABELS[domain.status]]);
     if (domain.status === "fail") fixes.push(`${label}: ${domain.message} ${domain.fix ?? ""}`.trim());
     if (domain.status === "error") errors.push(`${label}: ${domain.message}`);
-    if (domain.status === "pass") details.push(`${label}: ${domain.message}`);
     if (domain.method === "github-org" && domain.status === "pass") {
-      details.push("Reviewers: GitHub shows only that the organization verified a domain, so open its page and check that the verified domain is this website.");
+      reviewers.push("GitHub shows only that the organization verified a domain, so open its page and check that the verified domain is this website.");
     }
   }
-
   for (const proof of result.proofs) {
-    const label = `Altana use: ${proof.label.charAt(0).toLowerCase()}${proof.label.slice(1)}`;
-    rows.push([label, STATUS_LABELS[proof.status]]);
     if (proof.status === "fail") fixes.push(`${proof.label}: ${proof.message} ${proof.fix ?? ""}`.trim());
     if (proof.status === "error") errors.push(`${proof.label}: ${proof.message}`);
-    if (proof.status === "pass") details.push(`${proof.label}: ${proof.message}`);
   }
-  if (result.proofs.length === 0) rows.push(["Altana use", "Not checked"]);
-
-  const allCheckable = result.proofs.length > 0 && result.proofs.every((p) => p.status !== "skipped");
-  rows.push(["Chains and status", result.consistency.length ? "Failed" : allCheckable ? "Passed" : "Not checked"]);
   fixes.push(...result.consistency.map(problemLine));
-
-  return { rows, fixes, errors, details };
+  return { fixes, errors, reviewers };
 }
 
 /**
- * Renders the report.
+ * Renders the report: one line when everything passed, the fixes when
+ * something failed, and nothing a reader does not need.
  * @param {object} input
  * @param {EntryResult[]} input.results
  * @param {"pass" | "fail" | "error"} input.outcome
  * @param {Problem[] | null} [input.fileProblems]  Problems with the pull request's files, or null in local mode.
  * @param {{ number: number, closed: boolean } | null} [input.attempt]  The attempt this run used, null when attempts do not apply.
  * @param {"pr" | "local"} [input.mode]
+ * @param {boolean} [input.retargeted]  True when the bot moved this pull request to staging.
  * @returns {string}
  */
-export function renderReport({ results, outcome, fileProblems = null, attempt = null, mode = "pr" }) {
+export function renderReport({ results, outcome, fileProblems = null, attempt = null, mode = "pr", retargeted = false }) {
   const slugs = results.map((r) => r.slug);
   const lines = [];
   if (mode === "pr") lines.push(buildMarker(outcome, slugs));
@@ -122,64 +133,85 @@ export function renderReport({ results, outcome, fileProblems = null, attempt = 
   const title = { pass: "Listing check passed", fail: "Listing check failed", error: "Listing check could not finish" }[outcome];
   lines.push(`## ${title}`, "");
 
-  const names = slugs.map((s) => code(s)).join(", ") || "this pull request";
-  if (outcome === "pass") {
-    lines.push(results.length === 1 && results[0].vouchedBy ? `${names} is vouched for by the Altana team.` : `${names} passed every check.`);
-  } else if (outcome === "fail") {
-    lines.push(`Here is what to fix for ${names}.`);
-  } else {
-    lines.push("A check could not reach a service it needs, so this result is not final.");
-  }
-  lines.push("");
-
   const multiple = results.length > 1;
-  const rows = [];
-  const fixGroups = [];
-  const errors = [];
-  const details = [];
+  const notes = results.map((result) => ({ result, ...entryNotes(result) }));
+  const prefix = (result) => (multiple ? `${code(result.slug)}: ` : "");
+  const reviewers = notes.flatMap((n) => n.reviewers.map((r) => `${prefix(n.result)}${r}`));
+  const errors = notes.flatMap((n) => n.errors.map((e) => `${prefix(n.result)}${e}`));
 
-  if (fileProblems) {
-    rows.push(["Pull request files", fileProblems.length ? "Failed" : "Passed"]);
-    if (fileProblems.length) fixGroups.push({ heading: "Pull request files", items: fileProblems.map(problemLine) });
-  }
-  for (const result of results) {
-    const s = entrySections(result);
-    const prefix = multiple ? `${code(result.slug)}: ` : "";
-    rows.push(...s.rows.map(([check, status]) => [`${prefix}${check}`, status]));
-    if (s.fixes.length) fixGroups.push({ heading: multiple ? code(result.slug) : null, items: s.fixes });
-    errors.push(...s.errors.map((e) => `${prefix}${e}`));
-    details.push(...s.details.map((d) => `${prefix}${d}`));
-  }
-
-  lines.push("| Check | Result |", "| --- | --- |", ...rows.map(([check, status]) => `| ${check.replace(/\|/g, "\\|")} | ${status} |`), "");
-
-  if (fixGroups.length) {
-    lines.push("### What to fix", "");
-    for (const group of fixGroups) {
-      if (group.heading && fixGroups.length > 1) lines.push(`**${group.heading}**`, "");
-      group.items.forEach((item, i) => lines.push(`${i + 1}. ${item}`));
-      lines.push("");
+  if (outcome === "pass") {
+    if (results.length === 0) {
+      lines.push("This pull request changes no listing.");
+    } else if (!multiple) {
+      const [only] = results;
+      lines.push(
+        only.vouchedBy
+          ? `${code(only.slug)} is ${only.existing ? "already listed and " : ""}verified by the Altana team.`
+          : `${code(only.slug)} passed: ${passedChecks(only)}.`,
+      );
+    } else {
+      lines.push(`${count(results.length, "listing", "listings")} passed.`);
+      for (const kind of KINDS) {
+        const of = results.filter((r) => kindOf(r) === kind);
+        if (of.length === 0) continue;
+        const names = kind.names ? `: ${of.map((r) => code(r.slug)).join(", ")}` : "";
+        lines.push(`- ${of.length} ${kind.summary}${names}`);
+      }
+      lines.push(
+        "",
+        "<details><summary>Every listing</summary>",
+        "",
+        "| Listing | Result |",
+        "| --- | --- |",
+        ...results.map((r) => {
+          const kind = kindOf(r);
+          return `| ${code(r.slug)} | ${kind.table}${kind.names ? `: ${passedChecks(r)}` : ""} |`;
+        }),
+        "",
+        "</details>",
+      );
     }
+    lines.push("");
+  } else if (outcome === "fail") {
+    const groups = [];
+    if (fileProblems?.length) groups.push({ heading: "This pull request", items: fileProblems.map(problemLine) });
+    for (const n of notes) if (n.fixes.length) groups.push({ heading: code(n.result.slug), items: n.fixes });
+    const total = groups.reduce((sum, g) => sum + g.items.length, 0);
+    if (groups.length === 1) {
+      lines.push(`${groups[0].heading} has ${count(total, "thing", "things")} to fix:`, "");
+      groups[0].items.forEach((item, i) => lines.push(`${i + 1}. ${item}`));
+      lines.push("");
+    } else {
+      lines.push(`${count(total, "thing", "things")} to fix:`, "");
+      for (const group of groups) {
+        lines.push(`**${group.heading}**`, "");
+        group.items.forEach((item, i) => lines.push(`${i + 1}. ${item}`));
+        lines.push("");
+      }
+    }
+    const passed = results.filter((r) => r.outcome === "pass").length;
+    if (multiple && passed) lines.push(`The other ${count(passed, "listing", "listings")} passed.`, "");
+    if (errors.length) lines.push("Could not check:", "", ...errors.map((e) => `- ${e}`), "");
+  } else {
+    lines.push("A service the check needs did not answer, so this run does not count as an attempt.", "");
+    if (errors.length) lines.push("Could not check:", "", ...errors.map((e) => `- ${e}`), "");
   }
-  if (errors.length) {
-    lines.push("### Could not check", "", ...errors.map((e) => `- ${e}`), "");
-  }
-  if (details.length && outcome !== "fail") {
-    lines.push("### Details", "", ...details.map((d) => `- ${d}`), "");
-  }
+
+  if (reviewers.length && outcome !== "fail") lines.push("For reviewers:", "", ...reviewers.map((r) => `- ${r}`), "");
+  if (retargeted) lines.push("This pull request now targets `staging`, where the Altana team reviews listings before they go live.", "");
 
   if (mode === "local") {
     lines.push(`Checked locally. On a pull request, a failed check uses one of ${MAX_ATTEMPTS} attempts.`);
   } else if (outcome === "pass") {
-    lines.push("The Altana team will now review the listing.");
+    lines.push(`The Altana team will review ${multiple ? "them" : "it"} next.`);
   } else if (outcome === "error") {
-    lines.push("This run does not count as an attempt. Push a new commit to run the checks again, or wait a few minutes first if a service is down.");
+    lines.push("Push a new commit to run the check again, or wait a few minutes first.");
   } else if (attempt?.closed) {
-    lines.push(`This was attempt ${attempt.number} of ${MAX_ATTEMPTS}, so this pull request is now closed. If you think a check got it wrong, ${contactLink("contact the Altana team")}.`);
+    lines.push(`That was attempt ${attempt.number} of ${MAX_ATTEMPTS}, so this pull request is now closed. If you think a check got it wrong, ${contactLink("contact the Altana team")}.`);
   } else if (attempt) {
-    lines.push(`This was attempt ${attempt.number} of ${MAX_ATTEMPTS}. Push a fix to this branch and the checks run again.`);
+    lines.push(`Attempt ${attempt.number} of ${MAX_ATTEMPTS}. Push a fix and the check runs again.`);
   } else {
-    lines.push("Push a fix to this branch and the checks run again.");
+    lines.push("Push a fix and the check runs again.");
   }
   return `${lines.join("\n").trimEnd()}\n`;
 }

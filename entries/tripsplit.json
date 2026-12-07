@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "tripsplit",
+  "name": "TripSplit",
+  "description": "Books a group's hotel through Agent Vault and collects each traveller's deposit in USDT on Celo.",
+  "altanaUse": "Each traveller's Altana Smart Agentic Wallet, made by passkey, grants a session key that may only transfer USDT, within a daily cap and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://tripsplithq.vercel.app/",
+  "logo": "logos/tripsplit.png",
+  "keywords": [
+    "group travel",
+    "hotel booking",
+    "Agent Vault",
+    "deposits",
+    "USDT",
+    "x402",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: big14way/tripsplit:lib/wallet-client.ts, components/ui.tsx, scripts/verify-mainnet.mjs (createClient with appCode, createPasskeyWallet, grantSession (USDT transfer only, daily cap, expiry), execute, revokeSession). Wallet 0x598E5A193926Ed6d18Dc0173b1f78Bd223348D87 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10172. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x598E5A193926Ed6d18Dc0173b1f78Bd223348D87"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_4547734d6ff4",
+        "tx": "0x36f1a9518736f23aa3e3c8028eac2e4fe2498facec7d0eb3c90c750a3c6d323c"
+      }
+    ]
+  }
+}

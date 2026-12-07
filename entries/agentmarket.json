@@ -21,6 +21,9 @@
     "passkey wallet",
     "session key"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Isaacava/vitejs-vite-evqziawy:src/lib/altanaWallet.ts, src/lib/altanaSession.ts, src/AltanaWalletGate.tsx. Network: BNB_TESTNET and chainId 97 in altanaWallet.ts; site uses testnet-relay.altana.network",
   "verification": {
     "vouchedBy": "gabonaut"

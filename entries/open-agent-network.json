@@ -22,6 +22,9 @@
     "Venus",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Kingblord/open-agent-network:apps/web/lib/altana-signer.ts, apps/web/lib/altana/adapter.ts, apps/web/inngest/reconcile.ts. Network: Scripts use bsc chain with bsc-dataseed RPC and network 'bnb-mainnet'; no testnet default found.",
   "verification": {
     "vouchedBy": "gabonaut"

@@ -1,9 +1,10 @@
-# Rebuilds registry.json after a merge to main and redeploys the site.
+# Rebuilds registry.json after a merge to main or staging and redeploys the
+# site (main) or its staging preview (staging).
 name: Publish registry
 
 on:
   push:
-    branches: [main]
+    branches: [main, staging]
     paths:
       - "entries/**"
       - "logos/**"
@@ -13,10 +14,10 @@ on:
 permissions:
   contents: write
 
-# One run at a time. Each run builds from the latest main, so a queued run
-# also picks up whatever the run before it pushed.
+# One run at a time per branch. Each run builds from the branch's latest
+# commit, so a queued run also picks up whatever the run before it pushed.
 concurrency:
-  group: publish-registry
+  group: publish-registry-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -26,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -57,12 +58,14 @@ jobs:
 
       # Logos are not in registry.json, so the site redeploys after every run.
       - name: Redeploy the site
+        # main redeploys altana.network; staging redeploys the site's staging
+        # preview, which reads the registry from staging.
         env:
-          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+          DEPLOY_HOOK: ${{ github.ref_name == 'main' && secrets.VERCEL_DEPLOY_HOOK_URL || secrets.VERCEL_STAGING_DEPLOY_HOOK_URL }}
         run: |
-          if [ -z "$VERCEL_DEPLOY_HOOK_URL" ]; then
-            echo "VERCEL_DEPLOY_HOOK_URL is not set, skipping the deploy."
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "No deploy hook for ${{ github.ref_name }}, skipping the deploy."
             exit 0
           fi
-          curl --fail --silent --show-error --max-time 30 -X POST "$VERCEL_DEPLOY_HOOK_URL" > /dev/null
-          echo "Deploy hook called."
+          curl --fail --silent --show-error --max-time 30 -X POST "$DEPLOY_HOOK" > /dev/null
+          echo "Deploy hook called for ${{ github.ref_name }}."

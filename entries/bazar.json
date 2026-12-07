@@ -23,6 +23,9 @@
     "REST router",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: mrnetwork0001/Bazar:lib/altana/sdk.ts, lib/altana/read.ts, lib/altana/abi.ts, app/permissions/page.tsx. Network: README: job #56747 funded by an Altana session key on BNB Smart Chain mainnet (56); agent code uses viem bsc.",
   "verification": {
     "vouchedBy": "gabonaut"

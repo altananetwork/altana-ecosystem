@@ -22,6 +22,9 @@
     "session keys",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: blockballr/agentsouk:src/lib/vault-actor.ts (createClient, client.execute with session), src/lib/altana-store.ts, src/lib/jobs8183.ts. Network: src/lib/types.ts targetChainId() falls back to BSC_CHAIN_ID (56) unless TARGET_CHAIN is set; docs quickstart 'BNB Smart Chain, chain 56'",
   "verification": {
     "vouchedBy": "gabonaut"

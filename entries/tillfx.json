@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "tillfx",
+  "name": "TillFX",
+  "description": "A treasury and checkout for Nigerian shops: collects USDT, cNGN or naira, converts on Textile FX, pays suppliers.",
+  "altanaUse": "The treasury is an Altana Smart Agentic Wallet; the agent's session key has weekly USDT and cNGN caps, a contract allowlist, an expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://tillfx.up.railway.app/",
+  "logo": "logos/tillfx.png",
+  "keywords": [
+    "merchant treasury",
+    "checkout",
+    "Nigeria",
+    "cNGN",
+    "USDT",
+    "Textile FX",
+    "x402",
+    "supplier payouts",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: dimka90/Tillfx:web/src/lib/altana.ts, web/src/lib/supplier-payout.ts, web/src/app/api/altana/session/route.ts (createClient with appCode, createWallet, grantSession (weekly USDT and cNGN caps, allowlist, expiry), execute, revokeSession). Wallet 0xc2eC7f941DA344A70203Efd433185A92641E4C1d has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10199. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xc2eC7f941DA344A70203Efd433185A92641E4C1d"
+      }
+    ]
+  }
+}

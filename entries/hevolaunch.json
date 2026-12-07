@@ -22,6 +22,9 @@
     "ERC 8004",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Datwebguy/HevoLaunch:src/lib/altana.ts (createClient chains BNB, signerFromPasskey), src/components/hiring/hire-dialog.tsx (fundHireSession). Network: src/lib/altana.ts ACTIVE_NETWORK = BNB; hire-dialog.tsx chainId bsc.id; site mentions mainnet 15 times",
   "verification": {
     "vouchedBy": "gabonaut"

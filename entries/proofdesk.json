@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "proofdesk",
+  "name": "Proofdesk",
+  "description": "A sponsor vetting agent for newsletter publishers on Celo that never sees CMS passwords and pays per audit over x402.",
+  "altanaUse": "Audits are paid from an Altana Smart Agentic Wallet under a session key with a 0.05 USDT daily cap, revocable onchain in one transaction.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://github.com/akuraposo/proofdesk",
+  "logo": "logos/proofdesk.png",
+  "keywords": [
+    "sponsor vetting",
+    "newsletters",
+    "Ghost",
+    "Agent Vault",
+    "x402",
+    "usebuy.ai",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: akuraposo/proofdesk:scripts/altana-lifecycle.mjs (createClient with its app code, createWallet, grantSession, revokeSession), src/lib/celo/client.ts. Transaction 0x95248ef8524f56797f60b01e966df4f399e8a4163336fecae4dac3c1751cd08c on Celo mainnet was relayed by Altana and carries the tag altana,celo_2473a9ea4724. Wallet 0x0cf612D948db47F6E39267ee658fD607192ceCBC runs Altana's account code; its session was revoked, so it holds no active key now. Its site proofdesk-celo.netlify.app returned 503 on Dec 7 2026, so the listing links the repo. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_2473a9ea4724",
+        "tx": "0x95248ef8524f56797f60b01e966df4f399e8a4163336fecae4dac3c1751cd08c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "payout-agent",
+  "name": "Payout Agent",
+  "description": "An agent that pays people abroad in local stablecoins such as cNGN and IDRX from plain instructions after one approval.",
+  "altanaUse": "The treasury sits in the owner's Altana Smart Agentic Wallet; the agent's session key may only transfer USDT, 20 a day, until an expiry, with a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://payout.zplague.xyz",
+  "logo": "logos/payout-agent.png",
+  "keywords": [
+    "payouts",
+    "Textile FX",
+    "cNGN",
+    "wBRL",
+    "wARS",
+    "IDRX",
+    "USDT",
+    "ERC 8021",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: pope-h/celo-payout-agent:src/altana.ts, scripts/altana.ts (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession). Wallet 0x99AE1dEC43db3096bAa36Ba5FBE7fFEE549cB660 has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x99AE1dEC43db3096bAa36Ba5FBE7fFEE549cB660"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_5f1040dc26ca",
+        "tx": "0xaf46509f65bccbad223b814a2e7ce54023b0c0f7793fdf123a2ffb34e3bdee53"
+      }
+    ]
+  }
+}

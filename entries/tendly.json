@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "tendly",
+  "name": "Tendly",
+  "description": "A recurring allowance agent for parents: say it once in plain words, and it pays your child on time on Celo.",
+  "altanaUse": "Parents make an Altana Smart Agentic Wallet by passkey and grant the agent a session key that may only call pay on their allowance contract.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://tendly-nine.vercel.app",
+  "logo": "logos/tendly.png",
+  "keywords": [
+    "allowance",
+    "families",
+    "recurring payments",
+    "USDT",
+    "cNGN",
+    "passkey",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: witman01/Tendly:lib/parent.ts (createClient, createPasskeyWallet, grantSession), lib/server/agent.ts (the agent acts from the parent's session). Wallet 0xB7C13A0D3C28745Df65a76cfBA3b0494E77EF7bd has 1 active key in the Keystore on Celo mainnet, and transaction 0xc3078cbc69392da54f4bc5be0b10e534dcc1be6069ce55aa6db883a622fff630 carries the tag altana,celo_ecae7e7d6d24, the app code in the repo. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xB7C13A0D3C28745Df65a76cfBA3b0494E77EF7bd"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_ecae7e7d6d24",
+        "tx": "0xc3078cbc69392da54f4bc5be0b10e534dcc1be6069ce55aa6db883a622fff630"
+      }
+    ]
+  }
+}

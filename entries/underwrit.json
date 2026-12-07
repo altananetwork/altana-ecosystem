@@ -22,6 +22,9 @@
     "ERC 8183",
     "job fit"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: angelraph/Underwrit:apps/web/app/lib/altana.ts; apps/web/app/lib/altanaHire.ts; apps/web/app/api/sessions/route.ts. Network: createClient({ chains: [BNB_TESTNET] }); comment says hires run on BSC Testnet",
   "verification": {
     "vouchedBy": "gabonaut"

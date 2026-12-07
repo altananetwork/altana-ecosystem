@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "pocketlab",
+  "name": "PocketLab",
+  "description": "Paid mobile QA for builders and agents: a Self verified person tests your release on a real phone, ordered over x402.",
+  "altanaUse": "The agent pays testers from an Altana Smart Agentic Wallet under a session key with a daily cap, a contract allowlist, an expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://pocketlab-eight.vercel.app/",
+  "logo": "logos/pocketlab.png",
+  "keywords": [
+    "mobile QA",
+    "testing",
+    "x402",
+    "Self Agent ID",
+    "USDT",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: g4stein/pocketlab:src/lib/altana.ts, src/lib/server/auto-payout.ts, scripts/altana-setup.ts, scripts/altana-demo-revoke.ts (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession). Wallet 0xC5635c2803c775eC65D61c6d86B2efF8B2b898bA has 3 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10203. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xC5635c2803c775eC65D61c6d86B2efF8B2b898bA"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_66e4368ef8c6",
+        "tx": "0x10d320402bb3c59b55892a7f8611915cf8f406ab58656ba33f8df5d6a39964cc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "arcanum-celo-x402-radar-agent",
+  "name": "Arcanum Celo x402 Radar Agent",
+  "description": "A pay per request agent on Celo that sells DEX pool risk and momentum scans for 0.01 USDC over x402.",
+  "altanaUse": "Pays through a session key on its Altana Smart Agentic Wallet limited to USDC transfer, with a 0.05 USDC daily cap, a 24 hour expiry and a guaranteed revoke.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://arcanumfleet.com/celo",
+  "logo": "logos/arcanum-celo-x402-radar-agent.png",
+  "keywords": [
+    "x402",
+    "DEX",
+    "market intelligence",
+    "USDC",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys",
+    "pay per request"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: LarynaB/arcanum-celo-x402-agent:altana/run_altana_flow.mjs (createClient with CELO and appCode, createWallet, grantSession, fetchWithX402, execute, revokeSession). Wallet 0xa814d076B5Be618B783A39C9791D3b7be75Ac960 has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xa814d076B5Be618B783A39C9791D3b7be75Ac960"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_f15a73f8eb27",
+        "tx": "0x739548454748fa9afc8af9f4df92e798d011ec4b35410508b1db35c3dde40d8c"
+      }
+    ]
+  }
+}

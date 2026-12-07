@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "spendguard-scout",
+  "name": "Spendguard Scout",
+  "description": "A research agent that buys its own data per request over x402 on Celo and lists a Celoscan receipt for each paid call.",
+  "altanaUse": "The agent's x402 key is funded through an Altana session key with 0.05 daily caps on USDC and USDT, limited to the token contracts, and revocable by the owner.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://hexboxtools.github.io/celo-spendguard/",
+  "x": "hexbox_hq",
+  "logo": "logos/spendguard-scout.png",
+  "keywords": [
+    "research agent",
+    "x402",
+    "GitHub",
+    "Self Agent ID",
+    "ERC 8004",
+    "session keys",
+    "spend cap",
+    "Celo"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: HexboxTools/celo-spendguard:scripts/altana-setup.mjs, scripts/altana-topup.mjs, src/payers/altana.mjs (createClient with CELO and appCode, createWallet, grantSession, revokeSession). Wallet 0xC17733165C47f80E56b1c6eD61E8988296CA8f82 has 1 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10134. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xC17733165C47f80E56b1c6eD61E8988296CA8f82"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_73a54a0daad9",
+        "tx": "0xb460d2bd872edc4d19c1f85e63adc174564439cabe66ac01141b0b8d3f1c0227"
+      }
+    ]
+  }
+}

@@ -22,6 +22,9 @@
     "session key",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: successaje/pokter:src/lib/erc8183/hire.ts (lines 7 to 10), src/lib/altana/client.ts, src/lib/altana/store.ts, next.config.ts (line 120). Network: pokter.xyz says 'Live on BNB Chain Mainnet, Testnet available'; escrow is on mainnet for real $U priced agents; passkey wallet hires are on testnet. Altana use itself is on testnet (onchain: two BNB testnet wallets with active keys). Mainnet check on Nov 29 2026: no Pokter wallet on its mainnet jobs, proof page or team wallet list has a Keystore event on BNB mainnet, its mainnet wallets are plain or MetaMask delegated, and its API reports chain 97, so it stays testnet.",
   "verification": {
     "vouchedBy": "gabonaut"

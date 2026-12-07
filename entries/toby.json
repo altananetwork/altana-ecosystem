@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "toby",
+  "name": "toby",
+  "description": "An operations agent on Telegram that tracks who is owed on a job and pays your team in USDT or naira on Celo.",
+  "altanaUse": "The agent pays from the manager's Altana Smart Agentic Wallet under a session key for USDT approve, Textile FX and the payroll contract, with weekly caps.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://tobyagnt.vercel.app/",
+  "logo": "logos/toby.png",
+  "keywords": [
+    "payroll",
+    "freelancers",
+    "Nigeria",
+    "cNGN",
+    "USDT",
+    "Textile FX",
+    "Telegram",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: VibeCodeWithAce/toby:src/chain/altana.ts, src/engine/executor.ts, src/chain/payout.ts, contracts/PayrollGuard.sol (createClient with CELO and appCode, createWallet, grantSession with agentPermissions and weekly caps, execute under the session, revokeSession). Wallet 0x36C696e12A9343d193Dc446B76c77f601bC95cb4 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10171. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x36C696e12A9343d193Dc446B76c77f601bC95cb4"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_0d27743c946b",
+        "tx": "0x5292928fd768e0e382b3e215d6360386c90f0e49790e31dd6f5003775ce8cb1e"
+      }
+    ]
+  }
+}

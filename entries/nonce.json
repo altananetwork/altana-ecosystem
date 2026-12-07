@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "nonce",
+  "name": "Nonce",
+  "description": "Cashback and welcome offers counted once per real person with Self Agent ID, paid in local stablecoins by an agent.",
+  "altanaUse": "The agent pays rewards from the merchant's Altana Smart Agentic Wallet under a session key that may only transfer the budget token, capped at the budget.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://nonce-ten.vercel.app",
+  "logo": "logos/nonce.png",
+  "keywords": [
+    "cashback",
+    "loyalty",
+    "Self Agent ID",
+    "Textile FX",
+    "x402",
+    "merchants",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Rohitamalraj/Nonce:agent/src/altana.ts, agent/src/payout.ts, contracts/src/NonceCampaign.sol (createClient with CELO and appCode, createWallet, grantSession with a transfer allowlist, budget cap, x402Tokens and expiry, execute, revokeSession). Wallet 0x3D50bB3F1622567765246857339757D6D119D42b has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x3D50bB3F1622567765246857339757D6D119D42b"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_7984a43413af",
+        "tx": "0x9654329c5e258e504362f85f46694a78a86581df47f09435e59e58be3d2a51bc"
+      }
+    ]
+  }
+}

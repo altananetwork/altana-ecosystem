@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "vetgate",
+  "name": "VetGate",
+  "description": "A gate on Celo that gives each verified person one free x402 permit a day, however many agents they run.",
+  "altanaUse": "The buyer agent pays through an Altana Smart Agentic Wallet session key limited to the PayGuard payWithPermit call, with a 1 USDC daily cap.",
+  "who": "developer-tools",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://github.com/vet402/vetgate-celo",
+  "logo": "logos/vetgate.png",
+  "keywords": [
+    "x402",
+    "Self Agent ID",
+    "permits",
+    "ERC 8004",
+    "USDC",
+    "PayGuard",
+    "session keys",
+    "Celo"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: vet402/vetgate-celo:src/mainnet-executor.ts, src/agent-buyer.ts, src/attributed-altana-client.ts (createClient with CELO, createWallet, grantSession, execute, revokeSession). Wallet 0xCDb0FF6e6Dfc33F9d75288772c8EfFaa13df9941 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xCDb0FF6e6Dfc33F9d75288772c8EfFaa13df9941"
+      }
+    ]
+  }
+}
