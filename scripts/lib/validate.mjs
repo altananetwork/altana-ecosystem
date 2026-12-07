@@ -35,7 +35,7 @@ export const NETWORKS = Object.freeze(["mainnet", "testnet"]);
 export const DOMAIN_METHODS = Object.freeze(["dns", "file", "github-org"]);
 
 /** Fields only a maintainer may set, in a pull request a maintainer opens. */
-export const MAINTAINER_ONLY_FIELDS = Object.freeze(["featured", "featuredOrder", "caseStudy", "cover", "example", "verification.vouchedBy"]);
+export const MAINTAINER_ONLY_FIELDS = Object.freeze(["featured", "featuredOrder", "caseStudy", "cover", "example", "hackathons", "verification.vouchedBy"]);
 
 /** A featured team's own graphic, as a raster image next to its logo. */
 export const COVER_PATTERN = /^covers\/([a-z0-9]+(?:-[a-z0-9]+)*)\.(png|jpg|webp)$/;
@@ -62,6 +62,7 @@ export const TOP_LEVEL_FIELDS = Object.freeze([
   "logo",
   "cover",
   "keywords",
+  "hackathons",
   "featured",
   "featuredOrder",
   "caseStudy",
@@ -125,6 +126,33 @@ export function effectiveVouch({ entry, author, maintainers, previous }) {
   if (typeof by !== "string" || !maintainers.includes(by)) return null;
   if (author == null || isMaintainer(author, maintainers)) return by;
   return getPath(previous, "verification.vouchedBy") === by ? by : null;
+}
+
+/**
+ * True when a maintainer edits a team's listing and leaves
+ * `verification.github` as the team set it, so the team's own domain proof
+ * still counts, for example when the Altana team adds a hackathon tag.
+ *
+ * @param {{ entry: any, author?: string | null, maintainers: readonly string[], previous?: any }} input
+ */
+export function maintainerKeptTeamProof({ entry, author, maintainers, previous }) {
+  const github = getPath(entry, "verification.github");
+  const before = getPath(previous, "verification.github");
+  return isMaintainer(author, maintainers) && typeof github === "string" && typeof before === "string" && sameLogin(github, before);
+}
+
+/**
+ * The GitHub account whose domain proof counts: the team's own when a
+ * maintainer kept it, otherwise the account that opened the pull request, or
+ * `verification.github` when no author is known.
+ *
+ * @param {{ entry: any, author?: string | null, maintainers: readonly string[], previous?: any }} input
+ * @returns {string | null}
+ */
+export function proofLogin({ entry, author, maintainers, previous }) {
+  const github = getPath(entry, "verification.github");
+  if (maintainerKeptTeamProof({ entry, author, maintainers, previous })) return github;
+  return author ?? (typeof github === "string" ? github : null);
 }
 
 /**
@@ -357,6 +385,21 @@ export function validateEntry({ entry, file, taxonomy, others = [], author = nul
     }
   }
 
+  // hackathons: the hackathons the team entered, by id from taxonomy.json. Set by the Altana team.
+  if (e.hackathons !== undefined) {
+    const known = ids(taxonomy?.hackathons);
+    if (!Array.isArray(e.hackathons) || e.hackathons.length === 0) {
+      add("hackathons", `${code("hackathons")} must be a list with at least one hackathon.`, `Write it as a list, like ${code('["agents-open-for-business"]')}, or remove it.`);
+    } else {
+      const seen = new Set();
+      for (const id of e.hackathons) {
+        if (!known.includes(id)) add("hackathons", `${code(id)} is not a hackathon in taxonomy.json.`, `Use one of ${listOf(known)}.`);
+        else if (seen.has(id)) add("hackathons", `${code(id)} is listed twice.`, "List each hackathon once.");
+        seen.add(id);
+      }
+    }
+  }
+
   // booleans and notes
   for (const field of ["featured", "example"]) {
     if (e[field] !== undefined && typeof e[field] !== "boolean") add(field, `${code(field)} must be true or false.`, "Write true or false without quotes.");
@@ -414,7 +457,8 @@ export function validateEntry({ entry, file, taxonomy, others = [], author = nul
   if (v !== undefined && !isPlainObject(v)) {
     add("verification", `${code("verification")} must be an object.`, "Write it as an object, like the example in the README.");
   } else if (isPlainObject(v)) {
-    validateVerification({ v, add, taxonomy, maintainers, author, vouchedBy });
+    const keptTeamProof = maintainerKeptTeamProof({ entry: e, author, maintainers, previous });
+    validateVerification({ v, add, taxonomy, maintainers, author, vouchedBy, keptTeamProof });
   }
 
   // Unique across the registry.
@@ -459,9 +503,9 @@ function otherProofs(entry) {
 }
 
 /**
- * @param {{ v: Record<string, any>, add: Function, taxonomy: any, maintainers: readonly string[], author: string | null, vouchedBy: string | null }} input
+ * @param {{ v: Record<string, any>, add: Function, taxonomy: any, maintainers: readonly string[], author: string | null, vouchedBy: string | null, keptTeamProof?: boolean }} input
  */
-function validateVerification({ v, add, taxonomy, maintainers, author, vouchedBy }) {
+function validateVerification({ v, add, taxonomy, maintainers, author, vouchedBy, keptTeamProof = false }) {
   for (const key of Object.keys(v)) {
     if (!VERIFICATION_FIELDS.includes(key)) {
       add(`verification.${key}`, `${code(`verification.${key}`)} is not a field verification can have.`, "Remove it. The README lists every field.");
@@ -482,7 +526,7 @@ function validateVerification({ v, add, taxonomy, maintainers, author, vouchedBy
         `${code("verification.github")} is missing.`,
         author ? `Set it to ${code(author)}, the account that opened this pull request.` : "Add the GitHub username that opens the pull request.",
       );
-    } else if (author && !sameLogin(v.github, author)) {
+    } else if (author && !sameLogin(v.github, author) && !keptTeamProof) {
       add(
         "verification.github",
         `${code("verification.github")} is ${code(v.github)}, but ${code(author)} opened this pull request.`,

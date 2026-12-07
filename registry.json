@@ -124,6 +124,13 @@
         "id": "testnet",
         "label": "Testnet"
       }
+    ],
+    "hackathons": [
+      {
+        "id": "agents-open-for-business",
+        "label": "Agents Open for Business",
+        "url": "https://www.loops.house/agents-open-for-business"
+      }
     ]
   },
   "entries": [
