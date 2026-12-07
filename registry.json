@@ -103,6 +103,7 @@
           "mainnet": {
             "chainId": 42220,
             "rpc": "https://forno.celo.org",
+            "fallbackRpc": "https://celo-rpc.publicnode.com",
             "keyStore": "0x83b30935f36d6ccf9B1ec3b5E47F2866b97cd27c",
             "explorer": "https://celoscan.io"
           },
@@ -123,6 +124,18 @@
       {
         "id": "testnet",
         "label": "Testnet"
+      }
+    ],
+    "hackathons": [
+      {
+        "id": "build-the-era",
+        "label": "Build the Era",
+        "url": "https://www.bnbchain.org/en/blog/build-the-era-build-the-official-bnb-agent-studio-marketplace"
+      },
+      {
+        "id": "agents-open-for-business",
+        "label": "Agents Open for Business",
+        "url": "https://www.loops.house/agents-open-for-business"
       }
     ]
   },

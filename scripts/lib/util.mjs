@@ -101,7 +101,7 @@ export function chainLabel(taxonomy, chainId) {
  * @param {any} taxonomy
  * @param {string} chainId
  * @param {string} network
- * @returns {{ chainId: number, rpc: string, keyStore: string, explorer?: string } | undefined}
+ * @returns {{ chainId: number, rpc: string, fallbackRpc?: string, keyStore: string, explorer?: string } | undefined}
  */
 export function networkConfig(taxonomy, chainId, network) {
   const chain = taxonomy?.chains?.find((c) => c.id === chainId);
