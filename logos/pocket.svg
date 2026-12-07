@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 160 704 704" width="256" height="256">
+  <title>Pocket</title>
+  <rect x="176" y="196" width="670" height="646" rx="96" fill="#E03233"/>
+  <rect x="176" y="176" width="670" height="646" rx="96" fill="#EE4246"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M376 290H590C648 290 684 336 684 400C684 464 648 512 590 512H464V610H376ZM464 362V440H570C592 440 600 422 600 401C600 380 592 362 570 362Z"/>
+  <path d="M290 640Q512 800 734 640" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+</svg>

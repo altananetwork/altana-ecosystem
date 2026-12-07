@@ -103,6 +103,7 @@
           "mainnet": {
             "chainId": 42220,
             "rpc": "https://forno.celo.org",
+            "fallbackRpc": "https://celo-rpc.publicnode.com",
             "keyStore": "0x83b30935f36d6ccf9B1ec3b5E47F2866b97cd27c",
             "explorer": "https://celoscan.io"
           },
@@ -420,6 +421,34 @@
         "ERC 8183",
         "ERC 8004",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "talentify",
+      "name": "Talentify",
+      "description": "A payroll agent on Celo that pays verified contributors in their local stablecoin, in one transaction.",
+      "altanaUse": "Each client funds a passkey Smart Agentic Wallet, and the agent pays from it with a session key under a weekly cap, an allowlist and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://talentify.mrnetwork.tech",
+      "app": "https://talentify.mrnetwork.tech/client",
+      "x": "encrypt_wizard",
+      "docs": "https://github.com/mrnetwork0001/Talentify#readme",
+      "logo": "logos/talentify.svg",
+      "keywords": [
+        "payroll",
+        "stablecoins",
+        "cNGN",
+        "Textile FX",
+        "Self Agent ID",
+        "x402",
+        "ERC 8004"
       ]
     },
     {
@@ -741,6 +770,35 @@
         "PancakeSwap",
         "Venus",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "pocket",
+      "name": "Pocket",
+      "description": "An AI agent that pays people on schedule in their own local stablecoin, straight from your own wallet on Celo.",
+      "altanaUse": "Each pocket's agent pays from the owner's Altana passkey wallet under a session key with a daily cap, contract allowlist, expiry and one tap revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://pocket-web.onrender.com",
+      "app": "https://pocket-web.onrender.com",
+      "x": "AVIEHUB",
+      "docs": "https://github.com/Afar88/pocket",
+      "logo": "logos/pocket.svg",
+      "keywords": [
+        "payouts",
+        "scheduled payments",
+        "local stablecoins",
+        "cNGN",
+        "Celo",
+        "Textile FX",
+        "session keys",
+        "remittances"
       ]
     },
     {
