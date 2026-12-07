@@ -860,31 +860,29 @@
     {
       "slug": "talentify",
       "name": "Talentify",
-      "description": "Pays verified contributors in their own currency on Celo (cNGN, IDRX, wARS, wBRL or wCOP), settled in one transaction.",
-      "altanaUse": "Each client's Altana Smart Agentic Wallet, made by passkey, grants the agent a session key: weekly USDT cap, contract allowlist, expiry, revocable.",
+      "description": "A payroll agent on Celo that pays verified contributors in their local stablecoin, in one transaction.",
+      "altanaUse": "Each client funds a passkey Smart Agentic Wallet, and the agent pays from it with a session key under a weekly cap, an allowlist and an expiry.",
       "who": "agent-apps",
       "how": [
-        "pay-for-services",
-        "trade-and-invest",
-        "agent-wallets-for-users"
+        "pay-for-services"
       ],
       "chains": [
         "celo"
       ],
       "status": "mainnet",
-      "website": "https://talentify.mrnetwork.tech/",
-      "logo": "logos/talentify.png",
+      "website": "https://talentify.mrnetwork.tech",
+      "app": "https://talentify.mrnetwork.tech/client",
+      "x": "encrypt_wizard",
+      "docs": "https://github.com/mrnetwork0001/Talentify#readme",
+      "logo": "logos/talentify.svg",
       "keywords": [
-        "contributor payouts",
-        "DAOs",
-        "bounties",
-        "Textile FX",
+        "payroll",
+        "stablecoins",
         "cNGN",
-        "IDRX",
+        "Textile FX",
         "Self Agent ID",
         "x402",
-        "ERC 8004",
-        "session keys"
+        "ERC 8004"
       ],
       "hackathons": [
         "agents-open-for-business"
@@ -2066,29 +2064,30 @@
     {
       "slug": "pocket",
       "name": "Pocket",
-      "description": "An agent that pays your people on schedule from your own wallet: USDT in, local stablecoins out through Textile FX.",
-      "altanaUse": "Owners create an Altana Smart Agentic Wallet by passkey and grant a session key with daily caps per token and an expiry for scheduled payouts.",
+      "description": "An agent that pays people on schedule in their own local stablecoin, straight from your own wallet on Celo.",
+      "altanaUse": "Each pocket's agent pays from the owner's Altana Smart Agentic Wallet under a session key with a daily cap, contract allowlist, expiry and one tap revoke.",
       "who": "agent-apps",
       "how": [
-        "pay-for-services",
-        "trade-and-invest",
-        "agent-wallets-for-users"
+        "pay-for-services"
       ],
       "chains": [
         "celo"
       ],
       "status": "mainnet",
-      "website": "https://pocket-web.onrender.com/",
-      "logo": "logos/pocket.png",
+      "website": "https://pocket-web.onrender.com",
+      "app": "https://pocket-web.onrender.com",
+      "x": "AVIEHUB",
+      "docs": "https://github.com/Afar88/pocket",
+      "logo": "logos/pocket.svg",
       "keywords": [
-        "recurring payments",
-        "payroll",
-        "Textile FX",
+        "payouts",
+        "scheduled payments",
+        "local stablecoins",
         "cNGN",
-        "wARS",
-        "USDT",
+        "Celo",
+        "Textile FX",
         "session keys",
-        "ERC 8004"
+        "remittances"
       ],
       "hackathons": [
         "agents-open-for-business"
