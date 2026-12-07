@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "celo-corridor-agent",
+  "name": "Celo Corridor Agent",
+  "description": "An agent on Celo mainnet that converts USDT into IDRX, cNGN, wBRL and wCOP on Textile FX and pays freelancers.",
+  "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet with a daily spend cap, a contract allowlist and a short expiry, then revoked in one transaction.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://celo-corridor-agent-demo.onrender.com/",
+  "logo": "logos/celo-corridor-agent.png",
+  "keywords": [
+    "Textile FX",
+    "IDRX",
+    "cNGN",
+    "wBRL",
+    "wCOP",
+    "Indonesia",
+    "x402",
+    "Agent Vault",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: getontesting/bcelo:sidecars/altana-agent-wallet.ts, src/altana.py (createClient, createWallet, execute, grantSession, revokeSession). Wallet 0xBf39b7f2211128b5148d45eA28b4052349d2aBe0 has 3 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xBf39b7f2211128b5148d45eA28b4052349d2aBe0"
+      }
+    ]
+  }
+}

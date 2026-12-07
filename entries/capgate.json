@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "capgate",
+  "name": "capgate",
+  "description": "A bookkeeping agent that buys a receipt for each Celo stablecoin transfer over x402 and writes a monthly statement.",
+  "altanaUse": "Session key on the owner's Altana Smart Agentic Wallet: the pay token's contract only, a small daily cap, a 3 day expiry, revocable in one transaction.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://prafullj0shi.github.io/capgate/",
+  "logo": "logos/capgate.png",
+  "keywords": [
+    "bookkeeping",
+    "receipts",
+    "statements",
+    "x402",
+    "session keys",
+    "spend cap",
+    "Celo Sepolia",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: PrafullJ0shi/capgate:src/wallet.ts, src/cli.ts, src/prove.ts, src/service/server.ts (createClient with appCode, createWallet, grantSession (stablecoin only, daily cap, 3 day expiry), revokeSession, and the x402 server package for the receipt seller). Wallet 0x65bBE1E267250D77F0424705B30484aEF3523F82 has 1 active key in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0x65bBE1E267250D77F0424705B30484aEF3523F82"
+      }
+    ]
+  }
+}

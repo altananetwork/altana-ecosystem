@@ -2,7 +2,7 @@
   "$schema": "../schema/entry.schema.json",
   "slug": "smartsentinels",
   "name": "SmartSentinels",
-  "description": "A hub on BNB Chain where you hire agents for DeFi and smart contract security jobs, and build your own.",
+  "description": "A hub on BNB Chain and Celo where you hire agents for DeFi and smart contract security jobs, and build your own.",
   "altanaUse": "Hiring an agent sets up the buyer's Altana Smart Agentic Wallet by passkey and grants a session with a daily BNB cap, limited to PancakeSwap routers.",
   "who": "marketplaces",
   "how": [
@@ -10,7 +10,8 @@
     "agent-wallets-for-users"
   ],
   "chains": [
-    "bnb-chain"
+    "bnb-chain",
+    "celo"
   ],
   "status": "mainnet",
   "website": "https://www.smartsentinels.net",
@@ -24,8 +25,20 @@
     "ERC 8004",
     "BNB Chain"
   ],
-  "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: the live site's buyerGrant module (smartsentinels.net/hub/marketplace, Hire): createClient with BNB or BNB_TESTNET from @altananetwork/sdk, createPasskeyWallet named SmartSentinels Hire, recoverFromPasskey, grantSession with register true, a daily spend cap in BNB and a PancakeSwap router call list, and revokeSession. Network: testnet only when the hired agent is on chain 97; its featured agents are ERC 8004 agents on chain 56, so their hires grant on BNB mainnet. No mainnet Keystore event tied to SmartSentinels was found on Nov 29 2026, since the indexer does not record call lists. Logo: smartsentinels.net/brand/ss-mark-p01a.svg, viewBox recentred only.",
+  "hackathons": [
+    "build-the-era",
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: the live site's buyerGrant module (smartsentinels.net/hub/marketplace, Hire): createClient with BNB or BNB_TESTNET from @altananetwork/sdk, createPasskeyWallet named SmartSentinels Hire, recoverFromPasskey, grantSession with register true, a daily spend cap in BNB and a PancakeSwap router call list, and revokeSession. Network: testnet only when the hired agent is on chain 97; its featured agents are ERC 8004 agents on chain 56, so their hires grant on BNB mainnet. No mainnet Keystore event tied to SmartSentinels was found on Nov 29 2026, since the indexer does not record call lists. Logo: smartsentinels.net/brand/ss-mark-p01a.svg, viewBox recentred only. Celo (Agents Open for Business, Dec 6 2026): docs/ALTANA_CELO.md and scripts/altana-celo.mjs grant, use and revoke a capped session from wallet 0xD10F14CCAD71fAE272743c83A93FB03C2116d345, 1 active key in the Celo mainnet Keystore.",
   "verification": {
-    "vouchedBy": "gabonaut"
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xD10F14CCAD71fAE272743c83A93FB03C2116d345"
+      }
+    ]
   }
 }

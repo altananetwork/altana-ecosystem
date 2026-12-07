@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "loanbrake",
+  "name": "Loanbrake",
+  "description": "An agent that repays part of an Aave V3 loan on Celo when its health factor falls to a line you set, before liquidation.",
+  "altanaUse": "A session key on a separate Altana Smart Agentic Wallet may call only repay on one contract, with a 1.1 USDT daily cap, a 14 day expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "other"
+  ],
+  "howOther": "Repay DeFi loans",
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://loanbrake.vercel.app/",
+  "logo": "logos/loanbrake.png",
+  "keywords": [
+    "Aave",
+    "liquidation protection",
+    "health factor",
+    "USDT",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys",
+    "DeFi"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: TheWeirdDee/loanbrake:scripts/live.mjs, scripts/create-rescue-wallet.mjs (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession). Wallet 0xe3319229774964D3B98694FA6C156f7D9dfd1974 has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xe3319229774964D3B98694FA6C156f7D9dfd1974"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_88d4579099a8",
+        "tx": "0xab24967202744046aad4da140372d2d1cf428421b6051b846f6cb7b9b96e84cc"
+      }
+    ]
+  }
+}

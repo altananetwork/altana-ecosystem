@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "makbots",
+  "name": "Makbots",
+  "description": "A team of agents for small companies that handle email, calendar and GitHub, and pay or convert stablecoins on Celo.",
+  "altanaUse": "Each user's Altana Smart Agentic Wallet grants agents a session key with a contract allowlist, daily caps per token and a 180 day expiry, revocable by passkey.",
+  "who": "agent-platforms",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://makbots-six.vercel.app",
+  "logo": "logos/makbots.png",
+  "keywords": [
+    "agent team",
+    "chief of staff",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "Uniswap",
+    "Aave",
+    "USDT",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: JovanMwesigwa/makbots:client/src/lib/altana.ts, backend/src/integrations/altana/altana.service.ts, backend/src/integrations/altana/altana.chain.ts (createClient with appCode, createPasskeyWallet, grantSession with an allowlist, daily caps per token and a 180 day expiry, revokeSession). Wallet 0x08Ee405c877924a91d70dcf056c6af3f6283fc12 has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10268. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x08Ee405c877924a91d70dcf056c6af3f6283fc12"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "makbots",
+        "tx": "0xbc4ed6de706c6eeb39cf2e7c225dfd06015cdf2d4bbd4af2e53bb86f31af5462"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "vex",
+  "name": "Vex",
+  "description": "Watches projects a promoter backs, alerts on Telegram when insiders sell, and pays for checks from a capped wallet tab.",
+  "altanaUse": "Each user opens a tab: a session key on their Altana Smart Agentic Wallet that may call only USDT transfer, up to a daily cap, until an end date.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://vex-black.vercel.app",
+  "logo": "logos/vex.png",
+  "keywords": [
+    "monitoring",
+    "Telegram",
+    "crypto",
+    "insiders",
+    "USDT",
+    "x402",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Truthgeng/Vex:app/components/Desk.tsx, lib/server/agent.ts, lib/server/tab.ts, lib/server/pay.ts (createClient with CELO and appCodes, createPasskeyWallet, grantSession limited to USDT transfer with a daily cap and expiry, execute under a session, fetchWithX402). Wallet 0xe50DC28ad535e112C7a1A36654faae2389438d0b has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xe50DC28ad535e112C7a1A36654faae2389438d0b"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_ef8180832b68",
+        "tx": "0x485212bd439a010f65263c2b74d70e29e8e8295a01f31c814f7d6297a198ff16"
+      }
+    ]
+  }
+}

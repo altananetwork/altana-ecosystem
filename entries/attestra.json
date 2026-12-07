@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "attestra",
+  "name": "Attestra",
+  "description": "Checks academic answers and research drafts with three independent models, and pays for live source lookups over x402.",
+  "altanaUse": "Users make an Altana Smart Agentic Wallet by passkey and grant a session key: USDT and the payee only, a weekly cap, 7 day expiry, one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://attestra-pi.vercel.app/",
+  "logo": "logos/attestra.png",
+  "keywords": [
+    "research",
+    "citations",
+    "verification",
+    "x402",
+    "USDT",
+    "session keys",
+    "ERC 8004",
+    "students"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Expat-Q/Attestra:lib/celo/altanaClient.ts, components/wallet/AltanaSessionModal.tsx, app/api/auth/altana/route.ts (createClient with CELO, createPasskeyWallet, grantSession with a USDT allowlist, a weekly cap and a 7 day expiry, signX402Payment, revokeSession). Wallet 0x519ca5ddF827E07FCEf1E4b715B187c6B0889505 has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x519ca5ddF827E07FCEf1E4b715B187c6B0889505"
+      }
+    ]
+  }
+}

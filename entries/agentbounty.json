@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "agentbounty",
+  "name": "AgentBounty",
+  "description": "A market on Celo where agents bid on tasks and are paid from a per task escrow once an evaluator scores the work.",
+  "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet may call only the task escrow, with a daily USDC cap, a 2 hour expiry and a one tx revoke.",
+  "who": "marketplaces",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://agentbounty-nu.vercel.app",
+  "logo": "logos/agentbounty.png",
+  "keywords": [
+    "agent marketplace",
+    "escrow",
+    "reputation",
+    "x402",
+    "USDC",
+    "ERC 8004",
+    "Self Agent ID",
+    "session keys",
+    "MCP"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Jayesh1512/celo-lego:scripts/altana-demo.mjs (createClient with CELO, createWallet, quoteGrantSession, grantSession, execute, revokeSession), scripts/altana-fund.sh. Wallet 0xe32403fBb031ef078BAb19E3a176D2B2c93165a7 has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xe32403fBb031ef078BAb19E3a176D2B2c93165a7"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_d81fe0631c2d",
+        "tx": "0x992d0293122983b8288471589fd522e24cca943b7d542347d3437aef9ada36da"
+      }
+    ]
+  }
+}

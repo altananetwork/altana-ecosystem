@@ -20,6 +20,9 @@
     "signed quotes",
     "bounded authority"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Enoch208/knot:apps/api/src/post-funding.ts; packages/commerce/src/hire.ts; evidence/testnet/bounded-authority-grant-revoke.json. Network: Mainnet manifest has writeEnabled false; commerce on chainId 97; KeyStore 0x6b8361C2 in evidence",
   "verification": {
     "vouchedBy": "gabonaut"

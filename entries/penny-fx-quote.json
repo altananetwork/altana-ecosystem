@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "penny-fx-quote",
+  "name": "Penny FX Quote",
+  "description": "A pay per request FX quote API for Celo stablecoin corridors, priced from Textile FX live rates and paid over x402.",
+  "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet may call only USDT, up to a small daily cap and a 10 day expiry, to pay x402 purchases.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://github.com/pennyops/penny-celo-fx",
+  "logo": "logos/penny-fx-quote.png",
+  "keywords": [
+    "FX quotes",
+    "x402",
+    "Textile FX",
+    "USDT",
+    "wARS",
+    "wBRL",
+    "NGN",
+    "ERC 8021",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: pennyops/penny-celo-fx:altana/wallet.ts, altana/grant_usdt.ts, altana/grant_wars.ts, altana/pay.ts, altana/revoke.ts (createClient with CELO and appCode, createWallet, grantSession, revokeSession). Wallet 0xaE8C1E1cf19F414617e9abEed5B1347C61d4c270 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xaE8C1E1cf19F414617e9abEed5B1347C61d4c270"
+      }
+    ]
+  }
+}

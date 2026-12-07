@@ -21,6 +21,9 @@
     "Keystore",
     "ERC 8004"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: piyushmali/KATTEGAT-FE:src/lib/web3/agent-authority.ts (createClient, signerFromPasskey); KATTEGAT-BE:src/integrations/altana/keystore.ts. Network: Live site says Hiring settles on BNB Smart Chain Testnet, chain 97, test network; backend ALTANA_NETWORK defaults to bnb-testnet; mainnet switch is config only",
   "verification": {
     "vouchedBy": "gabonaut"

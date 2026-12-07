@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "tapyeti",
+  "name": "TapYeti",
+  "description": "A merchant checkout on Celo where customers tap an NFC sticker or scan a QR code and pay in USDT, CELO or cNGN.",
+  "altanaUse": "Customers can pay from their Altana Smart Agentic Wallet; each checkout grants a session capped at the invoice amount and limited to the USDT transfer call.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://tapyeti.vercel.app",
+  "logo": "logos/tapyeti.jpg",
+  "keywords": [
+    "payments",
+    "NFC",
+    "QR code",
+    "merchants",
+    "USDT",
+    "cNGN",
+    "Nigeria",
+    "passkey",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Alafedoyinsola/tapyeti:src/lib/altana/session-guard.ts, src/lib/altana/config.ts, src/components/checkout/pay-checkout-client.tsx (createClient with CELO, createPasskeyWallet, grantSession, execute, revokeSession). Wallet 0x936213bd70Fb007b26702cEE161294F7a6622571 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x936213bd70Fb007b26702cEE161294F7a6622571"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_43f4a9848a4b",
+        "tx": "0x5ffaab396ec758ad3f28f06084aafd758d2536e4899a8631419986f0abd9ed6d"
+      }
+    ]
+  }
+}

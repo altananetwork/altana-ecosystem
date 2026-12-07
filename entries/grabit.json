@@ -22,6 +22,9 @@
     "Keystore",
     "onchain proof"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: mycyi1994-hash/GrabitBNBHackton:lib/altana.ts; lib/erc8183-hire.ts; app/api/altana/hire/route.ts. Network: authority page shows TEST NETWORK chain 97; KeyStore 0x6b8361C2 in docs/ONCHAIN_RECEIPTS.md",
   "verification": {
     "vouchedBy": "gabonaut"

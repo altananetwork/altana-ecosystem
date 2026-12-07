@@ -26,6 +26,9 @@
     "session keys",
     "stablecoin payouts"
   ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
   "notes": "Entry in Celo's Agents Open for Business hackathon. The proof wallet is the agency owner's Smart Agentic Wallet; its active key is the agent's session, allowed only PayRun.run on 0xfa8d963525d5F28427B897A0C761C744A43e59Af. Pay runs it signed carry the tag altana,celo_3f5cac8c49f6 inside the relayed intent. Not audited.",
   "verification": {
     "github": "emmanuelist",

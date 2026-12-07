@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "celo-payout-agent",
+  "name": "Celo Payout Agent",
+  "description": "An agent that splits a budget between merged pull request authors and pays each in the local stablecoin they pick.",
+  "altanaUse": "Pays from the owner's Altana Smart Agentic Wallet under a session key with daily caps per token, a contract allowlist and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://quidli.github.io/celo-payout-agent/",
+  "logo": "logos/celo-payout-agent.png",
+  "keywords": [
+    "open source",
+    "contributors",
+    "payouts",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "wARS",
+    "wBRL",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Quidli/celo-payout-agent:docs/index.html, scripts/pay.js, scripts/altana-smoke.js, scripts/check-session.js (createClient with CELO and appCode, createPasskeyWallet, grantSession and revokeSession from the owner page, execute under a deserialized session). Wallet 0xe4F14E4D88835Fc82d70DAc683bF42E2aa3dF91C has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10182. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xe4F14E4D88835Fc82d70DAc683bF42E2aa3dF91C"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_6f7b4949e4e3",
+        "tx": "0xdbeaaa9c7ce456236c3775dcc80d2046938936d4aa36ffeb0fd52a510ed6515f"
+      }
+    ]
+  }
+}

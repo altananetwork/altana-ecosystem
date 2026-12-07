@@ -26,6 +26,9 @@
     "x402",
     "ERC 8004"
   ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
   "notes": "The proof is the first client's Smart Agentic Wallet on Celo mainnet. The agent's session key on it has a weekly cap of 8 USDT and has settled three payouts, for example 0x69cdbb6e041765d4f861266d460302e57c821ccdf5c2bc3dc0734d1417cc9f68. Code: github.com/mrnetwork0001/Talentify. Product review of the SDK: altana-sdk issue 193.",
   "verification": {
     "github": "mrnetwork0001",

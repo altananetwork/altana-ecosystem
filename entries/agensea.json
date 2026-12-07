@@ -22,6 +22,9 @@
     "ERC 8004",
     "BNB testnet"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: shrooms08/agensea:apps/web/lib/server/hire.ts (createClient BNB_TESTNET, buildHireCalls), apps/agents/src/scripts/revoke_probe.ts. Network: hire.ts createClient chains BNB_TESTNET; docs page lists Keystore 0x6b8361C2… on chain 97",
   "verification": {
     "vouchedBy": "gabonaut"

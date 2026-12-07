@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "adelanto",
+  "name": "Adelanto",
+  "description": "Lends naira against your own dollars in MiniPay, to people and to their agents, and pays the recipient in cNGN.",
+  "altanaUse": "The lending agent acts from the lender's Altana Smart Agentic Wallet under a session key for LoanBook, Textile FX and Uniswap, with daily caps and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://pay.adelanto.space",
+  "logo": "logos/adelanto.png",
+  "keywords": [
+    "lending",
+    "naira",
+    "cNGN",
+    "MiniPay",
+    "Nigeria",
+    "Textile FX",
+    "x402",
+    "Self Agent ID",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Jennycruzy/adelanto-pay:agent/src/altana.ts, agent/src/grant.ts, agent/src/lender.ts (createClient with CELO and appCode, createWallet, grantSession and revokeSession with calls limited to LoanBook, Textile FX and Uniswap, a daily USDT and cNGN spend cap and an expiry). Wallet 0xc6972969D87914DB0a2B5533b9f948dC5a139518 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10212. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xc6972969D87914DB0a2B5533b9f948dC5a139518"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_522446ba46fb",
+        "tx": "0x1c8340f63fe17bd4505145199fc09376077f09f8589a8b3d085f52e6f043d2ce"
+      }
+    ]
+  }
+}

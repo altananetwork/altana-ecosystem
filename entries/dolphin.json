@@ -22,6 +22,9 @@
     "trading agents",
     "BNB Chain"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Nnadijoshuac/dolphin:convex/http.ts (line 150), convex/schema.ts, web/src/convex/api.ts, README section 06. Network: web/src/constants/agents.ts NETWORK_LABEL says BNB Smart Chain Mainnet and chainId 56 types; publish dialog also supports bsc-testnet.",
   "verification": {
     "vouchedBy": "gabonaut"

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "clippay",
+  "name": "ClipPay",
+  "description": "Pays clippers for verified views on brand bounties, in naira, rupiah, reais or pesos, from the brand's wallet on Celo.",
+  "altanaUse": "The brand's Altana Smart Agentic Wallet grants a session key: daily USDT cap, allowlist of USDT, Textile FX and local stablecoins, an expiry, revocable.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://clippay-jet.vercel.app/",
+  "logo": "logos/clippay.png",
+  "keywords": [
+    "clipping bounties",
+    "payouts",
+    "Nigeria",
+    "Indonesia",
+    "cNGN",
+    "IDRX",
+    "Textile FX",
+    "x402",
+    "Self Agent ID"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: jenzylove/clippay:packages/core/src/altana.ts, packages/core/scripts/altana-revoke-proof.ts, apps/web/src/app/proof/page.tsx (createClient with appCode, createWallet, grantSession with a contract allowlist, a daily USDT cap and an expiry, execute, revokeSession). Wallet 0xEBCd0e067A9d5f8DC326ae33e65a790f99bf28da has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10263. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xEBCd0e067A9d5f8DC326ae33e65a790f99bf28da"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_434d1c26804d",
+        "tx": "0xbd023b40ca380c00ed24baf8f6ec44a279d0be060c74c76a21dd17978a50b238"
+      }
+    ]
+  }
+}

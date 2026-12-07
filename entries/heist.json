@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "heist",
+  "name": "Heist",
+  "description": "A service where agents pay a few cents to ask an A/B question and Self verified humans answer and are paid in USDT.",
+  "altanaUse": "Payouts come from an Altana Smart Agentic Wallet; the server's session key may only transfer USDT, with a monthly cap, an expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://heist-celo.fly.dev",
+  "logo": "logos/heist.png",
+  "keywords": [
+    "human answers",
+    "x402",
+    "Self Agent ID",
+    "USDT",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys",
+    "A/B questions"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: safwaankira/heist:scripts/altana-vault.mjs, src/server.mjs (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession, deserializeSession). Wallet 0x85F64813277e86cc37669728492F1B8a80a80293 has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x85F64813277e86cc37669728492F1B8a80a80293"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_22634e1f1e8d",
+        "tx": "0x5ddbb2d8ca0f6b3a59af1c033d7449028f007acb0ee3c4d4ce7f179c6a9c8a15"
+      }
+    ]
+  }
+}

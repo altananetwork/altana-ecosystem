@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "corridorqa",
+  "name": "CorridorQA",
+  "description": "Testers in five countries check sites on their phones, and an agent pays them in local stablecoin.",
+  "altanaUse": "The payout agent holds a session key for USDT approve, Textile FX and five local stablecoin transfers, under a weekly cap, revocable by the owner.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://corridorqa.t1demdev.workers.dev",
+  "logo": "logos/corridorqa.png",
+  "keywords": [
+    "QA",
+    "mobile testing",
+    "payouts",
+    "Brazil",
+    "Nigeria",
+    "Indonesia",
+    "Textile FX",
+    "wBRL",
+    "cNGN",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: t1dem/corridorqa:src/lib/altana-policy.ts, scripts/session-grant.ts, scripts/session-revoke.ts, convex/payoutSettlement.ts (createClient with CELO and appCode, createWallet, grantSession, revokeSession, execute under a session). Wallet 0x62bfeAD13858189E62BFE427b0f0b387eEb25450 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10299. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x62bfeAD13858189E62BFE427b0f0b387eEb25450"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_15daba53aafd",
+        "tx": "0x4dbed8551d669c637f2c95f4719311baa3cd7c25cdda4132aaff3627c797911c"
+      }
+    ]
+  }
+}

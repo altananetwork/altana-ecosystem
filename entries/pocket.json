@@ -2,8 +2,8 @@
   "$schema": "../schema/entry.schema.json",
   "slug": "pocket",
   "name": "Pocket",
-  "description": "An AI agent that pays people on schedule in their own local stablecoin, straight from your own wallet on Celo.",
-  "altanaUse": "Each pocket's agent pays from the owner's Altana passkey wallet under a session key with a daily cap, contract allowlist, expiry and one tap revoke.",
+  "description": "An agent that pays people on schedule in their own local stablecoin, straight from your own wallet on Celo.",
+  "altanaUse": "Each pocket's agent pays from the owner's Altana Smart Agentic Wallet under a session key with a daily cap, contract allowlist, expiry and one tap revoke.",
   "who": "agent-apps",
   "how": [
     "pay-for-services"
@@ -26,6 +26,9 @@
     "Textile FX",
     "session keys",
     "remittances"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
   ],
   "notes": "Entry in Celo's Agents Open for Business hackathon. Pocket pays people in cNGN, wARS, wBRL, wMXN, wCOP, IDRX or USDT, swapped live via Textile FX. The proof wallet is the owner's Smart Agentic Wallet on Celo mainnet; its active Keystore key is the agent's scoped session key. ERC 8004 agent #10187. Not audited.",
   "verification": {

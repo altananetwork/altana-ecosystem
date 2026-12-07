@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "clerk",
+  "name": "Clerk",
+  "description": "An ops agent that checks vendor services and pays per request over x402 on Celo, without holding passwords or keys.",
+  "altanaUse": "Acts from the owner's Altana Smart Agentic Wallet under a session key with a 0.50 USDT daily cap, a contract allowlist, a 7 day expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://clerk.kutluhaneth.com",
+  "x": "kutluhaneth",
+  "logo": "logos/clerk.png",
+  "keywords": [
+    "ops agent",
+    "x402",
+    "vendor checks",
+    "Agent Vault",
+    "USDT",
+    "ERC 8004",
+    "session keys",
+    "Permit2"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: kutluhaneth46/clerk:agent/src/setup.ts, agent/src/altana.ts, agent/scripts/mainnet.ts (createClient with CELO, createWallet, grantSession, revokeSession, execute, attribution tagging). Wallet 0x3F6463b5A95b19A8ACE3364809a050B46a6d7600 has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10204. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x3F6463b5A95b19A8ACE3364809a050B46a6d7600"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_bdf6714bcd7b",
+        "tx": "0x2bda607eb98f9a9bc1436fddc99a955526e6dc48cc49b3271cd58968baf3a080"
+      }
+    ]
+  }
+}

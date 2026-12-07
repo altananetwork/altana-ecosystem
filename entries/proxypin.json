@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "proxypin",
+  "name": "ProxyPin",
+  "description": "A payroll agent that pays contractors in USDC on Celo and refuses to pay if the USDC proxy contract has changed.",
+  "altanaUse": "Session key limited to one PinCheckRouter pay call, with a weekly USDC cap, an expiry and a one tx revoke, so a direct USDC transfer is refused.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://proxypin-allahumuhyy767-3163s-projects.vercel.app/",
+  "logo": "logos/proxypin.jpg",
+  "keywords": [
+    "payroll",
+    "contractors",
+    "USDC",
+    "proxy pinning",
+    "PinCheck",
+    "session keys",
+    "spend cap",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Mzee04/proxypin:agent/src/cli/relay/session.ts, agent/src/cli/relay/pay.ts, agent/src/config.ts (createClient with CELO, createWallet, grantSession (router only, weekly cap, expiry), revokeSession, ERC 8004 registration call). Wallet 0xe64FAA6682f6adeaC39323B05094CEE843Fe9718 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10235. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xe64FAA6682f6adeaC39323B05094CEE843Fe9718"
+      }
+    ]
+  }
+}

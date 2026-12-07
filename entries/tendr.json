@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "tendr",
+  "name": "tendr",
+  "description": "An agent that lets someone else spend your business money inside onchain limits, with every payment shown on Telegram.",
+  "altanaUse": "The agent holds a session key that may call only the pay function of one payments contract, with an expiry, and the owner can revoke it in one transaction.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://gettendr.xyz",
+  "logo": "logos/tendr.png",
+  "keywords": [
+    "payments",
+    "delegation",
+    "Nigeria",
+    "cNGN",
+    "Textile FX",
+    "Telegram",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Stella112/tendr:packages/altana/src/index.ts, apps/web/src/owner.ts, scripts/v25-auto-convert.ts, scripts/altana-usdt-fee.ts (createClient with CELO and appCode, createWallet, createPasskeyWallet, grantSession limited to one contract call, execute, revokeSession). Wallet 0x95e66c2E2ef848DF63690bf75f0549a4aEc53f6D has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x95e66c2E2ef848DF63690bf75f0549a4aEc53f6D"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_a31db52de193",
+        "tx": "0x6325340afdec1ec7bf6cc063e77b7e1c9300e9349ed3b1bac6365653352f9de2"
+      }
+    ]
+  }
+}

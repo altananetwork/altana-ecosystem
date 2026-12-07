@@ -21,6 +21,9 @@
     "ERC 8004",
     "DeFi agents"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: egbujor-emmanuel/VEYRA:apps/web/src/chain/hireAgent.ts, apps/web/src/constants.ts, scripts/proveHireFlow.mjs. Network: BNB_TESTNET, testnet-relay.altana.network in the live bundle, Keystore 0x6b8361C2...",
   "verification": {
     "vouchedBy": "gabonaut"

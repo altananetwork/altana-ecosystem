@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "errand",
+  "name": "Errand",
+  "description": "An agent that pays people in local money from your own wallet and sells a payment checking service to other agents.",
+  "altanaUse": "Users make an Altana Smart Agentic Wallet by passkey and grant a session with daily naira and USDT caps, three allowed calls and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://errand-thgw.vercel.app/",
+  "logo": "logos/errand.png",
+  "keywords": [
+    "payments",
+    "Nigeria",
+    "cNGN",
+    "Textile FX",
+    "x402",
+    "airtime",
+    "session keys",
+    "ERC 8004",
+    "Self Agent ID"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: softalpha0/Errand:apps/web/src/lib/wallet.ts, apps/web/src/lib/session.ts, apps/web/src/lib/send-out.ts (createClient with CELO and appCode, createPasskeyWallet, signerFromPasskey, grantSession with caps, allowlist and expiry, execute). Wallet 0xE07Fee336F3a31c0f3Fa7B654f52dc0a561D6276 has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xE07Fee336F3a31c0f3Fa7B654f52dc0a561D6276"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_511bb691f2f0",
+        "tx": "0x7f8be66ca8104a2ca7c9a7324d59c8c8ee7951e5807b126ac24d2c5af281dbaf"
+      }
+    ]
+  }
+}

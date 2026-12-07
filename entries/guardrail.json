@@ -23,6 +23,9 @@
     "x402",
     "ERC 8183"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: norbert351/guardrail:demo/src/list.ts; demo/src/hire.ts; demo/src/x402-server-mainnet.ts; web/lib/guardrail.ts. Network: README: LIVE ON BSC MAINNET chain 56 with v2 marketplace 0xb7c80f51; KEYSTORE_MAINNET 0x6572427E in demo/src/list-mainnet-direct.ts",
   "verification": {
     "vouchedBy": "gabonaut"

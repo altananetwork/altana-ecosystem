@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "walletcard",
+  "name": "WalletCard",
+  "description": "A no collateral credit card on Celo, one per verified human, repaid by an agent that can only call the repay function.",
+  "altanaUse": "The owner's Altana Smart Agentic Wallet grants a repayment agent a session key that may call only CardPool repay, with a spend cap, expiry and one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://walletcard-xi.vercel.app/",
+  "logo": "logos/walletcard.png",
+  "keywords": [
+    "credit",
+    "lending",
+    "Self Agent ID",
+    "x402",
+    "USDT",
+    "session keys",
+    "Celo Sepolia",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Lakshmikanth-3/WalletCard:service/altana-executor.js, scripts/altana-grant.mjs, service/autopay.js (createClient with appCode, createWallet, grantSession (CardPool repay only, a spend cap, an expiry), execute, revokeSession). Wallet 0xCE47a8Ff9828fF81bf4264De8cCEaD3652dA2231 has 5 active keys in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0xCE47a8Ff9828fF81bf4264De8cCEaD3652dA2231"
+      }
+    ]
+  }
+}

@@ -22,6 +22,9 @@
     "BNB Testnet",
     "reputation"
   ],
+  "hackathons": [
+    "build-the-era"
+  ],
   "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Kris77z/agora-mesh-bnb:deploy/altana-bridge.ts, agents/hunter/src/wallet.ts, agents/writer/src/x402/routes.ts. Network: Evidence files state BNB Smart Chain Testnet chainId 97; README says default chain is BNB Testnet.",
   "verification": {
     "vouchedBy": "gabonaut"

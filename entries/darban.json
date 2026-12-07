@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "darban",
+  "name": "Darban",
+  "description": "A doorkeeper for agent payments on Celo: checks a counterparty is a verified human or registered agent first.",
+  "altanaUse": "The agent pays from an Altana Smart Agentic Wallet under a session key: stablecoin contract only, an onchain daily cap, an expiry, and one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://darban-gate.onrender.com/",
+  "logo": "logos/darban.png",
+  "keywords": [
+    "counterparty check",
+    "x402",
+    "Self Agent ID",
+    "ERC 8004",
+    "USDT",
+    "session keys",
+    "agent payments"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: ritesh59697/darban:src/agent/altana.ts, src/agent/actions.ts, src/web/try.ts (createClient with appCode, createWallet, grantSession with a stablecoin allowlist, a daily cap and an expiry, execute, revokeSession, createPasskeyWallet on the try page). Wallet 0x9F3E7884eCC3FE2a27AC75d7dcD2940af31DAB44 has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10249. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x9F3E7884eCC3FE2a27AC75d7dcD2940af31DAB44"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_8601b1d6feb2",
+        "tx": "0x407b92942158c6ec2af71b2ddbfd0d5ac66edbebe654726fa1ff3a0978869a58"
+      }
+    ]
+  }
+}

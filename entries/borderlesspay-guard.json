@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "borderlesspay-guard",
+  "name": "BorderlessPay Guard",
+  "description": "A payout agent that swaps USDT into local stablecoins on Textile FX and pays contractors in Brazil, Argentina, Mexico.",
+  "altanaUse": "A session key on the owner's Altana Smart Agentic Wallet caps spend at 3.5 USDT a week for 48 hours, limited to USDT and Textile FX, with a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://gpolnft.github.io/borderless-pay-guard/",
+  "logo": "logos/borderlesspay-guard.jpg",
+  "keywords": [
+    "cross border payouts",
+    "Textile FX",
+    "wBRL",
+    "wARS",
+    "wMXN",
+    "cNGN",
+    "IDRX",
+    "ERC 8004",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: GPOLNFT/borderless-pay-guard:src/altana.ts, src/agent.ts, src/wallet.ts (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession). Wallet 0xc633A4acD4581B6d619f991d29Fb25f1e6d621Da has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10257. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xc633A4acD4581B6d619f991d29Fb25f1e6d621Da"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_6c45c5df7df6",
+        "tx": "0xda761fa70a0d25133758961020d557b9b34f8322ac2a5f8902545c32eb0aec41"
+      }
+    ]
+  }
+}

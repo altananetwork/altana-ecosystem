@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "kuasa",
+  "name": "Kuasa",
+  "description": "Insurance for agents on Celo: only agents backed by a verified human can buy cover, and claims are paid in IDRX.",
+  "altanaUse": "Claims are paid from an Altana Smart Agentic Wallet under a session key limited to the IDRX contract, 5,000 IDRX a day and a 30 day expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://kuasa-celo.vercel.app",
+  "logo": "logos/kuasa.png",
+  "keywords": [
+    "insurance",
+    "claims",
+    "IDRX",
+    "Indonesia",
+    "x402",
+    "Self Agent ID",
+    "Textile FX",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: PugarHuda/kuasa-celo:src/altana.mjs, src/server.mjs (createClient with CELO and appCode, createWallet, quoteGrantSession and grantSession with an IDRX only allowlist, daily cap and expiry, execute under the session). Wallet 0x79C3aE79B73335Fcb01D1aF9B0E0a49f3C85ECE3 has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x79C3aE79B73335Fcb01D1aF9B0E0a49f3C85ECE3"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_d466f29d6df4",
+        "tx": "0xd97e3ccd28692c4fcd24b9452e0d7370d4a11d936c4f6e7688a9647188f70722"
+      }
+    ]
+  }
+}

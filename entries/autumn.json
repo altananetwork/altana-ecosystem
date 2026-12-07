@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "autumn",
+  "name": "Autumn",
+  "description": "An agent that buys a little tokenized gold with USDT every day or week from the user's own wallet on Celo.",
+  "altanaUse": "Each user's Altana Smart Agentic Wallet grants a session key that can only buy gold, up to a USDT cap per day or week, for 12 weeks, revocable by passkey.",
+  "who": "agent-apps",
+  "how": [
+    "agent-wallets-for-users",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://autumngold.app",
+  "logo": "logos/autumn.png",
+  "keywords": [
+    "gold",
+    "XAUt0",
+    "USDT",
+    "savings",
+    "Turkey",
+    "passkey",
+    "session keys",
+    "Uniswap",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: furkan3152/AUtumn:web/src/lib/autumn.live.ts, agent/src/adapters.ts, agent/src/directPrepared.ts, core/src/grant.ts (createClient, createPasskeyWallet, grantSession, revokeSession). Wallet 0x65B6Be7f24aB649267A4F2e5Ac4fBf1b16B31140 (an end user's wallet made in the app) has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x65B6Be7f24aB649267A4F2e5Ac4fBf1b16B31140"
+      }
+    ]
+  }
+}

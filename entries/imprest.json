@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "imprest",
+  "name": "Imprest",
+  "description": "A shared petty cash float in USDT for groups, paid out to members in their own local stablecoin through Textile FX.",
+  "altanaUse": "The group's Altana Smart Agentic Wallet gives the agent a session key for the Imprest policy contract and Textile FX only, with daily caps and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://imprest.duckdns.org/",
+  "logo": "logos/imprest.png",
+  "keywords": [
+    "petty cash",
+    "groups",
+    "DAOs",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "wBRL",
+    "USDT",
+    "Telegram",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: phoenix-2203/imprest:web/src/owner.ts, agent/src/altana.ts, contracts/contracts/ImprestPolicy.sol (createClient with CELO and appCode, createPasskeyWallet, grantSession with a policy contract allowlist and daily caps per token, execute, revokeSession). Wallet 0x2aD342e0E8BcEAA2e4E31A29250b0b5800de52a0 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10224. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x2aD342e0E8BcEAA2e4E31A29250b0b5800de52a0"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_9bf0687adf2f",
+        "tx": "0x78f99c07f1a522480eda04177bdb00665fa34c4809d0a514b1b29668684fa2fe"
+      }
+    ]
+  }
+}

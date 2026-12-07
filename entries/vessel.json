@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "vessel",
+  "name": "Vessel",
+  "description": "A shared team balance with a card per person, where an agent buys inside onchain limits and runs payday on Celo.",
+  "altanaUse": "The agent acts from an Altana Smart Agentic Wallet under a session key with daily cNGN and USDT caps, a contract allowlist, a 7 day expiry and revocation.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://heyvessel.vercel.app/",
+  "logo": "logos/vessel.png",
+  "keywords": [
+    "team spending",
+    "payroll",
+    "cards",
+    "cNGN",
+    "USDT",
+    "x402",
+    "session keys",
+    "spend cap",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: kaelah971/vessel:scripts/17-altana-live-session.mjs, scripts/07d-grant-altana-session.mjs, scripts/11-altana-cap-and-revoke.mjs (createClient with CELO and appCode, createWallet, grantSession (cNGN, USDT and x402 payee allowlist, daily caps, 7 day expiry), execute, revokeSession). Wallet 0x5AEADD9Da2Ba4cee68bB489036FFB6851D09A22d has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x5AEADD9Da2Ba4cee68bB489036FFB6851D09A22d"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_ea3016c702c6",
+        "tx": "0xe92865784a2af177a01409ff4fccbd08e77ee633e15c5ae82e6f87f2c27200e9"
+      }
+    ]
+  }
+}

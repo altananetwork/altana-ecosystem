@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "agentguard",
+  "name": "AgentGuard",
+  "description": "Spending limits and a public activity log for an agent that buys market data over x402 on Celo.",
+  "altanaUse": "The agent acts from the owner's Altana Smart Agentic Wallet under a session key: USDT contract only, 0.50 USDT a day, 14 day expiry, revocable.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://jarvis-184.github.io/agentguard/",
+  "logo": "logos/agentguard.png",
+  "keywords": [
+    "x402",
+    "session keys",
+    "spend cap",
+    "USDT",
+    "ERC 8004",
+    "audit log",
+    "market data"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Jarvis-184/agentguard:src/provision.ts, src/agent.ts, scripts/revocation-demo.ts (createClient with CELO, createWallet, grantSession with a USDT allowlist, a daily cap and an expiry, signX402Payment from the session, revokeSession). Wallet 0x6f59ab1977DF350d1FbBE379EEE6D45AEB766353 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10112. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x6f59ab1977DF350d1FbBE379EEE6D45AEB766353"
+      }
+    ]
+  }
+}

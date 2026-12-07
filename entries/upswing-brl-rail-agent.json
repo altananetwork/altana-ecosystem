@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "upswing-brl-rail-agent",
+  "name": "Upswing BRL Rail Agent",
+  "description": "A USDT to wBRL remittance rail and x402 FX quote API on Celo for a Brazilian developer tools studio.",
+  "altanaUse": "The agent's Altana Smart Agentic Wallet grants a session key with daily USDT, wBRL and CELO caps and a contract allowlist, then revokes it in one transaction.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://upswing-brlrail.upswing-labs.workers.dev/",
+  "logo": "logos/upswing-brl-rail-agent.png",
+  "keywords": [
+    "wBRL",
+    "Brazil",
+    "remittance",
+    "FX API",
+    "x402",
+    "Textile FX",
+    "Self Agent ID",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Upswing-Labs/celo-brl-rail-agent:scripts/run_altana_spend_guard.mjs, scripts/verify_altana_onchain.mjs (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession). Wallet 0xcF1EDFB5C96b9Dd8718444C59BCC773FDF8364a7 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xcF1EDFB5C96b9Dd8718444C59BCC773FDF8364a7"
+      }
+    ]
+  }
+}

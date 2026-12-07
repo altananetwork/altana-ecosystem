@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "vault-brief-runner",
+  "name": "Vault Brief Runner",
+  "description": "A daily decision brief for a solo builder, from an agent that buys its data over x402 on Celo.",
+  "altanaUse": "The agent pays from an Altana Smart Agentic Wallet under a session key limited to USDC and Permit2, with a 0.03 USDC daily cap and a fixed expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://edanteuu.github.io/celo-vault-brief-runner/",
+  "logo": "logos/vault-brief-runner.png",
+  "keywords": [
+    "daily brief",
+    "x402",
+    "USDC",
+    "Indonesia",
+    "Agent Vault",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: edanteuu/celo-vault-brief-runner:src/altana.mjs, src/setup-altana.mjs, src/agent.mjs (createClient with CELO and appCodes, createWallet, grantSession with x402Tokens, a USDC daily cap and expiry, fetchWithX402 under the session). Wallet 0x339AFf03f228558233803ceD773712814c627673 has 1 active key in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0x339AFf03f228558233803ceD773712814c627673"
+      }
+    ]
+  }
+}

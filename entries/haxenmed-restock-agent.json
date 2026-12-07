@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "haxenmed-restock-agent",
+  "name": "HaxenMed Restock Agent",
+  "description": "An agent that restocks a pharmacy in Ghana: the pharmacist orders on Telegram, taps Pay, and the supplier gets cedis.",
+  "altanaUse": "The agent works from the owner's Altana Smart Agentic Wallet under a session key limited to swaps and supplier transfers, with daily caps and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://haxen-restock-agent.vercel.app",
+  "logo": "logos/haxenmed-restock-agent.png",
+  "keywords": [
+    "pharmacy",
+    "Ghana",
+    "cedis",
+    "GHSm",
+    "Mento",
+    "Telegram",
+    "Textile FX",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: vin-doh/haxen-restock-agent:src/wallet/altana.ts, src/wallet/owner.ts, src/wallet/session-store.ts (createClient with CELO and appCode, grantSession with restockPermissions, execute under a session, revoke). Wallet 0xa97a7C6c3ec143986E739805b5875a1FB0a97909 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10181. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xa97a7C6c3ec143986E739805b5875a1FB0a97909"
+      }
+    ]
+  }
+}
