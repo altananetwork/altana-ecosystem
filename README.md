@@ -155,7 +155,7 @@ The maintainers are listed in `taxonomy.json` under `maintainers`: `gabonaut` an
 
 **Vouching.** `"verification": { "vouchedBy": "<maintainer>" }` stands in for the domain and Altana use checks, for teams we know. `website` and `logo` become optional, and the report says who vouched.
 
-**Maintainer pull requests** may change any file. Every listing they change is checked, and they have no attempt limit. Teams may only add or change their own `entries/<slug>.json` and `logos/<slug>.svg`, one listing per pull request, and may not delete or rename files.
+**Maintainer pull requests** may change any file. Every listing they change is checked, and they have no attempt limit. When a maintainer edits a team's listing and leaves `verification.github` as the team set it, the team's own domain proof still counts. Teams may only add or change their own `entries/<slug>.json` and `logos/<slug>.svg`, one listing per pull request, and may not delete or rename files.
 
 **Branch flow.**
 

@@ -6,7 +6,7 @@
 import { checkDomain } from "./domain.mjs";
 import { checkProofs } from "./proofs.mjs";
 import { code, isPlainObject } from "./util.mjs";
-import { DOMAIN_METHODS, GITHUB_LOGIN_PATTERN, OTHER, effectiveVouch, isPublicHostname, parseHttpsUrl, validateEntry } from "./validate.mjs";
+import { DOMAIN_METHODS, GITHUB_LOGIN_PATTERN, OTHER, effectiveVouch, isPublicHostname, parseHttpsUrl, proofLogin, validateEntry } from "./validate.mjs";
 
 /** @typedef {import("./util.mjs").Problem} Problem */
 /** @typedef {import("./domain.mjs").DomainResult} DomainResult */
@@ -140,8 +140,8 @@ export async function checkEntry({
   if (result.vouchedBy) {
     result.domain = { status: "skipped", message: `Vouched by ${code(result.vouchedBy)}.` };
   } else {
-    const github = /** @type {any} */ (entry).verification?.github;
-    const login = author ?? (typeof github === "string" ? github : null);
+    // A team proves its own domain, also when a maintainer edits its listing.
+    const login = proofLogin({ entry, author, maintainers, previous });
     const [domain, proofs] = await Promise.all([
       domainReady(entry, login)
         ? checkDomain({ entry, login: /** @type {string} */ (login), fetch, token: githubToken })

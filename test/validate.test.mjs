@@ -15,6 +15,7 @@ import {
   copyIssues,
   effectiveVouch,
   isPublicHostname,
+  proofLogin,
   validateEntry,
 } from "../scripts/lib/validate.mjs";
 import fs from "node:fs";
@@ -150,6 +151,15 @@ describe("validateEntry", () => {
     expectProblem(run({ ...entry, hackathons: "agents-open-for-business" }, { author: "gabonaut" }), "hackathons", "at least one hackathon");
     expectProblem(run({ ...entry, hackathons: ["build-week"] }, { author: "gabonaut" }), "hackathons", "not a hackathon in taxonomy.json");
     expectProblem(run({ ...entry, hackathons: ["agents-open-for-business", "agents-open-for-business"] }, { author: "gabonaut" }), "hackathons", "listed twice");
+  });
+
+  it("lets a maintainer edit a team's listing and keep the team's own proof", () => {
+    const previous = goodEntry();
+    const entry = { ...goodEntry(), hackathons: ["agents-open-for-business"] };
+    assert.deepEqual(run(entry, { author: "gabonaut", previous }), []);
+    const changed = { ...entry, verification: { ...entry.verification, github: "someone-else" } };
+    expectProblem(run(changed, { author: "gabonaut", previous }), "verification.github", "opened this pull request");
+    expectProblem(run(entry, { author: "gabonaut" }), "verification.github", "opened this pull request");
   });
 
   it("lets a team keep the hackathon the Altana team set", () => {
@@ -339,5 +349,21 @@ describe("cover files", () => {
   it("reports a cover over 1 MB", () => {
     fs.writeFileSync(path.join(root, "covers/big.png"), Buffer.concat([PNG, Buffer.alloc(1024 * 1024)]));
     expectProblem(checkCoverFile("covers/big.png", root), "cover", "1 MB or less");
+  });
+});
+
+describe("whose domain proof counts", () => {
+  const maintainers = taxonomy.maintainers;
+  const previous = goodEntry();
+  it("is the team's when a maintainer keeps verification.github", () => {
+    assert.equal(proofLogin({ entry: goodEntry(), author: "gabonaut", maintainers, previous }), "lumen-dev");
+  });
+  it("is the author's otherwise", () => {
+    assert.equal(proofLogin({ entry: goodEntry(), author: "gabonaut", maintainers }), "gabonaut");
+    assert.equal(proofLogin({ entry: goodEntry(), author: "lumen-dev", maintainers, previous }), "lumen-dev");
+    assert.equal(proofLogin({ entry: goodEntry(), author: "stranger", maintainers, previous }), "stranger");
+  });
+  it("is verification.github when no author is known", () => {
+    assert.equal(proofLogin({ entry: goodEntry(), author: null, maintainers }), "lumen-dev");
   });
 });
