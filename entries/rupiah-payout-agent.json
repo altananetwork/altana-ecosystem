@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "rupiah-payout-agent",
+  "name": "Rupiah Payout Agent",
+  "description": "Converts dollar stablecoin income to rupiah (IDRX) on Celo through Textile FX and pays an Indonesian household.",
+  "altanaUse": "Session key on the owner's Altana Smart Agentic Wallet: USDT approve, the Textile reactor and IDRX transfer only, daily caps, 7 day expiry, revocable.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://neimasilk.github.io/rupiah-payout-agent/",
+  "logo": "logos/rupiah-payout-agent.png",
+  "keywords": [
+    "rupiah",
+    "IDRX",
+    "Indonesia",
+    "household payouts",
+    "Textile FX",
+    "USDT",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: neimasilk/rupiah-payout-agent:src/altana.ts, src/owner.ts, src/agent.ts, docs/lib.js (createClient with CELO and appCode, createWallet, grantSession (three call allowlist, daily caps, 7 day expiry), execute, revokeSession). Wallet 0xd0DfA7d8074885830779e7B7D79af4a78cde3138 has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10205. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xd0DfA7d8074885830779e7B7D79af4a78cde3138"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_d22dcd3fff3f",
+        "tx": "0x22766cca4aacd8dd7431862562bbc5b4f941d7cc46a20eba664213e6105afc82"
+      }
+    ]
+  }
+}

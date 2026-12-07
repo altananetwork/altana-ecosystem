@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "titip",
+  "name": "Titip",
+  "description": "An agent that runs one recurring errand for a person, signs in through Agent Vault and pays small x402 services.",
+  "altanaUse": "The agent pays x402 services from an Altana Smart Agentic Wallet under a session key with a 1 USD daily cap, an allowlist, a 24 hour expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://github.com/Nadanese93/titip",
+  "logo": "logos/titip.png",
+  "keywords": [
+    "Agent Vault",
+    "x402",
+    "errands",
+    "session keys",
+    "spend cap",
+    "Celo Sepolia",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Nadanese93/titip:src/altana.ts, scripts/grant-session.ts, scripts/create-wallet.ts, scripts/x402-sepolia-test.ts (createClient, createWallet, grantSession, deserializeSession). Wallet 0x69557FCF333b5956dbc2a7DEA17Cd5EED91FEFE0 has 3 active keys in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0x69557FCF333b5956dbc2a7DEA17Cd5EED91FEFE0"
+      }
+    ]
+  }
+}

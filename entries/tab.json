@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "tab",
+  "name": "TAB",
+  "description": "Credit lines for agents: sellers serve paid APIs on credit to agents with a live Altana session key, settled in USDT.",
+  "altanaUse": "Sellers check onchain that the agent's Altana Smart Agentic Wallet holds a live session key with a USDT transfer cap and expiry; the owner revokes in one tx.",
+  "who": "developer-tools",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://itsolaph.github.io/tabline/",
+  "logo": "logos/tab.png",
+  "keywords": [
+    "agent credit",
+    "x402",
+    "paid APIs",
+    "USDT",
+    "ERC 8021",
+    "session keys",
+    "middleware",
+    "onchain proof"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: itsolaph/tabline:src/agent.ts, src/onchain.ts, src/gate.ts (createClient with CELO, createWallet, grantSession, execute, revokeSession, accountHasKey, getKey). Wallet 0x5aeC9aC78bb3E045d2f85e311aD3385B8116d0c5 has 4 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10081. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x5aeC9aC78bb3E045d2f85e311aD3385B8116d0c5"
+      }
+    ]
+  }
+}

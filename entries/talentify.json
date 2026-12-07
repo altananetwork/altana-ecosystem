@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "talentify",
+  "name": "Talentify",
+  "description": "Pays verified contributors in their own currency on Celo (cNGN, IDRX, wARS, wBRL or wCOP), settled in one transaction.",
+  "altanaUse": "Each client's Altana Smart Agentic Wallet, made by passkey, grants the agent a session key: weekly USDT cap, contract allowlist, expiry, revocable.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://talentify.mrnetwork.tech/",
+  "logo": "logos/talentify.png",
+  "keywords": [
+    "contributor payouts",
+    "DAOs",
+    "bounties",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "Self Agent ID",
+    "x402",
+    "ERC 8004",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: mrnetwork0001/Talentify:web/src/lib/altana.ts, agent/src/providers/wallet.ts, web/src/app/(app)/client/client-dashboard.tsx (createClient with CELO and appCode, createPasskeyWallet, grantSession (weekly USDT cap, allowlist, expiry), execute, revokeSession). Wallet 0x2aB54C10c29328c2BcFCa1b57dDeCA9Ac7A3122F has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x2aB54C10c29328c2BcFCa1b57dDeCA9Ac7A3122F"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_6b4e55205899",
+        "tx": "0x69cdbb6e041765d4f861266d460302e57c821ccdf5c2bc3dc0734d1417cc9f68"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "mohar",
+  "name": "Mohar",
+  "description": "A procurement agent that buys data over x402 without holding secrets, plus a storefront with one price per human.",
+  "altanaUse": "The treasury agent acts from an Altana Smart Agentic Wallet under a session key that may only transfer USDC, 5 USDC a day, for 7 days.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://mohar-nine.vercel.app",
+  "logo": "logos/mohar.png",
+  "keywords": [
+    "procurement",
+    "x402",
+    "Agent Vault",
+    "Self Agent ID",
+    "USDC",
+    "storefront",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: bishalnium/Mohar:src/lib/altana-wallet.ts, scripts/init-wallets.ts, src/app/api/[[...route]]/route.ts (createClient with CELO or CELO_SEPOLIA and appCodes, createWallet, grantSession with a USDC transfer allowlist, daily cap and expiry, execute, revokeSession). Wallet 0xD4f1F304E5D1aD2ef253e09435881040dc6e77d1 has 2 active keys in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0xD4f1F304E5D1aD2ef253e09435881040dc6e77d1"
+      }
+    ]
+  }
+}

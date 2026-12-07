@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "bd-crew",
+  "name": "BD Crew",
+  "description": "A crew of agents that finds prospects, buys contact data per request over x402, and drafts outreach for human review.",
+  "altanaUse": "The crew spends from an Altana Smart Agentic Wallet under a session key with a USDC spend cap, a contract allowlist and an expiry, revocable in one transaction.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "get-paid"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://github.com/developer-cybersmith/bd-crew",
+  "logo": "logos/bd-crew.png",
+  "keywords": [
+    "prospecting",
+    "outreach",
+    "x402",
+    "Agent Vault",
+    "USDC",
+    "session keys",
+    "ERC 8004",
+    "sales"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: developer-cybersmith/bd-crew:src/integrations/altana/client.ts, src/integrations/altana/session.ts, scripts/10_altana_setup.ts, scripts/11_kill_switch.ts (createClient with CELO and appCode, createWallet, grantSession, execute, fetchWithX402, revokeSession). Wallet 0xE4C3986c7CE8eEbAaF20FDd9fc42BAEF5686AE07 has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10329. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xE4C3986c7CE8eEbAaF20FDd9fc42BAEF5686AE07"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_5f0b106befcc",
+        "tx": "0x5bbf02e06b12c5ce9aaa55634f098883b2715d6d2231de92def2b394e8b7e644"
+      }
+    ]
+  }
+}

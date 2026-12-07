@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "growtendril",
+  "name": "GrowTendril",
+  "description": "A growth agent for small businesses that finds customers and creators and pays helpers in USDC or local coins on Celo.",
+  "altanaUse": "Owners make an Altana Smart Agentic Wallet by passkey and grant the agent a session with a spend cap per period, a token and function allowlist and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://celo.growtendril.xyz/",
+  "logo": "logos/growtendril.png",
+  "keywords": [
+    "growth",
+    "creators",
+    "payouts",
+    "USDC",
+    "cNGN",
+    "Textile FX",
+    "passkey",
+    "session keys",
+    "ERC 8004",
+    "Celo"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: drained69/growtendril-celo:src/components/features/wallet/altana-wallet.tsx, src/server/integrations/celo/altana.ts, scripts/celo-proof.ts (createClient with CELO, createPasskeyWallet, grantSession, revokeSession, execute). Wallet 0xfb319F53167F09eAAaEce30Bab85E81BB8Ed0958 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xfb319F53167F09eAAaEce30Bab85E81BB8Ed0958"
+      }
+    ]
+  }
+}

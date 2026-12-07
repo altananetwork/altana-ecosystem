@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "minnly",
+  "name": "Minnly",
+  "description": "A gifting agent on Celo: set a budget once, name who and when, and it creates and sends the gift links on the day.",
+  "altanaUse": "The giver's Altana Smart Agentic Wallet, made by passkey, grants a key limited to USDT approve and gift creation, with a monthly USDT cap and an end date.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://minnly.namite.xyz/",
+  "logo": "logos/minnly.png",
+  "keywords": [
+    "gifts",
+    "Textile FX",
+    "cNGN",
+    "XAUt0",
+    "USDT",
+    "passkey",
+    "session keys",
+    "x402",
+    "Celo"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: KayProject/minnly:src/lib/budget/browser.ts, src/lib/budget/altana.ts, scripts/gates/07-altana.ts (createClient with CELO and appCode, createPasskeyWallet, grantSession, revokeSession, execute). Wallet 0x80e0Cdbf3B1897AeAa743733086ffe51a83Bfa47 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x80e0Cdbf3B1897AeAa743733086ffe51a83Bfa47"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_bd040b962803",
+        "tx": "0x066ac35cff99baa3cd3696e2ee30651373c1736fefbefcfa6b6ca695eccbfa77"
+      }
+    ]
+  }
+}

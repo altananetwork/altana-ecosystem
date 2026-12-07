@@ -28,6 +28,9 @@
     "session keys",
     "ERC 8004"
   ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
   "notes": "Celo Agents Open for Business Hackathon (Altana Agent Wallet track). ERC-8004 Agent ID #10109, ERC-8021 tag celo_0518175d3efe. Mainnet proofs (Chain 42220): Primary session grant 0xc9557761ad247e5d6d17d5d2e22184968c5f91fd19d61e60f896b70fd4268a3c (SwapRouter02 0x04e45aaf lock), live autonomous tick 0xa220f30f05d0c0e065340b2716ceb9d5b47b266a756bd784eb2fe23d729da230, 1-tx revoke 0x1455448cb2fedd67aa7e46591328c09b4f75d3062f254b52dc429b624302d320. Repo: https://github.com/takaolovely/caprail",
   "verification": {
     "github": "takaolovely",

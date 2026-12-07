@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "steadyfolio",
+  "name": "Steadyfolio",
+  "description": "An agent that rebalances USDT, gold, BTC and ETH to the mix you choose, inside your own wallet on Celo.",
+  "altanaUse": "Users create an Altana Smart Agentic Wallet by passkey and grant a session key limited to the guard contract's rebalance call, with daily caps and an expiry.",
+  "who": "agent-apps",
+  "how": [
+    "trade-and-invest",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://steadyfolio.vercel.app",
+  "logo": "logos/steadyfolio.png",
+  "keywords": [
+    "portfolio",
+    "rebalancing",
+    "USDT",
+    "gold",
+    "BTC",
+    "ETH",
+    "session keys",
+    "Celo"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: hms1499/steadyfolio:lib/altana/browser.ts, lib/altana/session.ts, lib/altana/server.ts, app/start/start-page.tsx (createClient with CELO, createPasskeyWallet, grantSession limited to the guard rebalance call with daily caps, execute under a session, attribution tags). Wallet 0x45a0b495e0b8904C54caB9Ea4bfad551513eA686 has 1 active key in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x45a0b495e0b8904C54caB9Ea4bfad551513eA686"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_400e6a5862d6",
+        "tx": "0xcf8768fb195ecabe2aa34b69a04040b8ce2e69674be87db172ee8b13bdd5974d"
+      }
+    ]
+  }
+}

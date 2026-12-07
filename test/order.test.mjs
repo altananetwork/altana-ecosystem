@@ -11,6 +11,8 @@ describe("listing order", () => {
     assert.equal(hasOwnDomain(team("A", { website: "https://deck-ruddy.vercel.app" })), false);
     assert.equal(hasOwnDomain(team("A", { website: "https://someone.github.io/vouch/" })), false);
     assert.equal(hasOwnDomain(team("A", { website: "https://grabit.gana003.workers.dev" })), false);
+    assert.equal(hasOwnDomain(team("A", { website: "https://github.com/someone/agent" })), false);
+    assert.equal(hasOwnDomain(team("A", { website: "https://agent.duckdns.org/" })), false);
     assert.equal(hasOwnDomain(team("A")), false);
   });
 

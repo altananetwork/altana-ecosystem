@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "corridorkey",
+  "name": "CorridorKey",
+  "description": "A payroll and FX desk on Celo that pays international contributors in local stablecoins without exposing treasury keys.",
+  "altanaUse": "The agent's session key on an Altana Smart Agentic Wallet may call only Textile, Permit2, USDT and cNGN, with a 5 USDT daily cap and a 24 hour expiry.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://loganz2.github.io/corridorkey/",
+  "logo": "logos/corridorkey.png",
+  "keywords": [
+    "payroll",
+    "Textile FX",
+    "cNGN",
+    "wBRL",
+    "wARS",
+    "wCOP",
+    "IDRX",
+    "session keys",
+    "x402",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: LoganZ2/corridorkey:scripts/run_agent_mainnet.mjs, scripts/finish_altana_proofs.mjs (createClient with CELO and appCode, createWallet, grantSession, revokeSession). Wallet 0x04801c703843Bf51a112Fa4dC8A7B2Bb4d0D1176 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10153. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x04801c703843Bf51a112Fa4dC8A7B2Bb4d0D1176"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_4217c9fa0403",
+        "tx": "0x95bc39ff3370817c03eae93be64676e8131d74bc559461efbf00f15ea4cd8823"
+      }
+    ]
+  }
+}

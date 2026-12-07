@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "x402-weather-agent",
+  "name": "x402 Weather Agent",
+  "description": "A weather agent on Celo that sells daily briefings over x402 and buys its own data per request.",
+  "altanaUse": "The agent pays 0.01 USDT x402 purchases from its Altana Smart Agentic Wallet under a session key with daily caps, a contract allowlist and a 7 day expiry.",
+  "who": "agent-apps",
+  "how": [
+    "get-paid",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://x402-weather-agent.onrender.com",
+  "logo": "logos/x402-weather-agent.png",
+  "keywords": [
+    "weather",
+    "x402",
+    "USDT",
+    "USDC",
+    "MiniPay",
+    "session keys",
+    "ERC 8004",
+    "Celo"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: pedieth/x402-weather-agent:src/grant-session.ts, src/setup.ts, src/buyer-session.ts, src/fund-buyer.ts (createClient with CELO, createWallet, grantSession, execute). Wallet 0x604052C4C5E1b179B24F470aC9eBdFcC2E8ADc51 has 1 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10170. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x604052C4C5E1b179B24F470aC9eBdFcC2E8ADc51"
+      }
+    ]
+  }
+}

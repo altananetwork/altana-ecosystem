@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "pocket",
+  "name": "Pocket",
+  "description": "An agent that pays your people on schedule from your own wallet: USDT in, local stablecoins out through Textile FX.",
+  "altanaUse": "Owners create an Altana Smart Agentic Wallet by passkey and grant a session key with daily caps per token and an expiry for scheduled payouts.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://pocket-web.onrender.com/",
+  "logo": "logos/pocket.png",
+  "keywords": [
+    "recurring payments",
+    "payroll",
+    "Textile FX",
+    "cNGN",
+    "wARS",
+    "USDT",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: Afar88/Pocket:apps/web/app/PocketApp.tsx, apps/agent/src/altana.ts, apps/agent/src/index.ts, apps/agent/src/prove-revoke.ts (createClient with CELO and appCode, createPasskeyWallet, grantSession with daily caps, execute under the session, revoke proof). Wallet 0x3308329dc148d7bA1c49cAfF58FDf81DBdFcd048 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10187. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x3308329dc148d7bA1c49cAfF58FDf81DBdFcd048"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_35b1e46e453d",
+        "tx": "0x76ce470845e7839b48cc09435a59cc0cf9bd61e35aebdf3105de997245cfe549"
+      }
+    ]
+  }
+}

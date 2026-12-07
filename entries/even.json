@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "even",
+  "name": "Even",
+  "description": "An agent that settles loans between friends at the agreed value, converting USDT and local stablecoins on Textile FX.",
+  "altanaUse": "Acts from an Altana Smart Agentic Wallet under a session key with daily caps per token, a six token and Textile FX allowlist, an expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "trade-and-invest",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://even-agent-app.vercel.app/",
+  "logo": "logos/even.png",
+  "keywords": [
+    "loans",
+    "Textile FX",
+    "cNGN",
+    "wBRL",
+    "wCOP",
+    "wARS",
+    "IDRX",
+    "USDT",
+    "ERC 8004",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: investor567768/even-agent:agent/settle.mjs, agent/grant-session.mjs, agent/altana-demo.mjs (createClient with CELO and appCode, createWallet, quoteGrantSession, grantSession, execute, revokeSession). Wallet 0x6Fef5b8ff0d2a2F47B8e136D435335Fbf6C0D783 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10189. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x6Fef5b8ff0d2a2F47B8e136D435335Fbf6C0D783"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_ebbe2cd69837",
+        "tx": "0x766db15b23825bce952d411919c82675da1a7d370cde760fabbb273f5405c604"
+      }
+    ]
+  }
+}

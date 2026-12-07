@@ -125,6 +125,7 @@ describe("validateEntry", () => {
     ["cover is named after the slug", (e) => (e.cover = "covers/other-team.png"), "cover", "`covers/lumen-labs.png`"],
     ["cover is a raster image", (e) => (e.cover = "covers/lumen-labs.svg"), "cover", "`covers/lumen-labs.png`"],
     ["featuredOrder is for maintainers", (e) => Object.assign(e, { featured: true, featuredOrder: 1 }), "featuredOrder", "Only the Altana team"],
+    ["hackathons is for maintainers", (e) => (e.hackathons = ["agents-open-for-business"]), "hackathons", "Only the Altana team"],
     ["a picture logo is for maintainers", (e) => (e.logo = "logos/lumen-labs.png"), "logo", "Only the Altana team can use a picture"],
     ["Other for who needs its words", (e) => (e.who = "other"), "whoOther", "a few words"],
     ["Other for how needs its words", (e) => e.how.push("other"), "howOther", "a few words"],
@@ -139,6 +140,21 @@ describe("validateEntry", () => {
   it("accepts a featured order and a picture logo from a maintainer", () => {
     const entry = { ...goodEntry(), featured: true, featuredOrder: 2, logo: "logos/lumen-labs.webp", verification: { vouchedBy: "gabonaut" } };
     assert.deepEqual(run(entry, { author: "gabonaut", logoSvg: null }), []);
+  });
+
+  it("accepts a hackathon from a maintainer, and only one from taxonomy.json", () => {
+    const entry = { ...goodEntry(), hackathons: ["agents-open-for-business"] };
+    entry.verification.github = "gabonaut";
+    assert.deepEqual(run(entry, { author: "gabonaut" }), []);
+    expectProblem(run({ ...entry, hackathons: [] }, { author: "gabonaut" }), "hackathons", "at least one hackathon");
+    expectProblem(run({ ...entry, hackathons: "agents-open-for-business" }, { author: "gabonaut" }), "hackathons", "at least one hackathon");
+    expectProblem(run({ ...entry, hackathons: ["build-week"] }, { author: "gabonaut" }), "hackathons", "not a hackathon in taxonomy.json");
+    expectProblem(run({ ...entry, hackathons: ["agents-open-for-business", "agents-open-for-business"] }, { author: "gabonaut" }), "hackathons", "listed twice");
+  });
+
+  it("lets a team keep the hackathon the Altana team set", () => {
+    const previous = { ...goodEntry(), hackathons: ["agents-open-for-business"] };
+    assert.deepEqual(run({ ...previous, description: "Research agents that buy market data, now with alerts." }, { previous }), []);
   });
 
   it("needs a whole featuredOrder, and only with featured", () => {
@@ -294,6 +310,7 @@ describe("schema/entry.schema.json matches the checks", () => {
     assert.deepEqual(p.how.items.enum, ids(taxonomy.how));
     assert.deepEqual(p.chains.items.enum, ids(taxonomy.chains));
     assert.deepEqual(p.status.enum, ids(taxonomy.statuses));
+    assert.deepEqual(p.hackathons.items.enum, ids(taxonomy.hackathons));
     assert.deepEqual(v.domain.enum, [...DOMAIN_METHODS]);
     assert.deepEqual(v.vouchedBy.enum, taxonomy.maintainers);
     assert.deepEqual(attribution.properties.chain.enum, ids(taxonomy.chains));

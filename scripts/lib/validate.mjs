@@ -35,7 +35,7 @@ export const NETWORKS = Object.freeze(["mainnet", "testnet"]);
 export const DOMAIN_METHODS = Object.freeze(["dns", "file", "github-org"]);
 
 /** Fields only a maintainer may set, in a pull request a maintainer opens. */
-export const MAINTAINER_ONLY_FIELDS = Object.freeze(["featured", "featuredOrder", "caseStudy", "cover", "example", "verification.vouchedBy"]);
+export const MAINTAINER_ONLY_FIELDS = Object.freeze(["featured", "featuredOrder", "caseStudy", "cover", "example", "hackathons", "verification.vouchedBy"]);
 
 /** A featured team's own graphic, as a raster image next to its logo. */
 export const COVER_PATTERN = /^covers\/([a-z0-9]+(?:-[a-z0-9]+)*)\.(png|jpg|webp)$/;
@@ -62,6 +62,7 @@ export const TOP_LEVEL_FIELDS = Object.freeze([
   "logo",
   "cover",
   "keywords",
+  "hackathons",
   "featured",
   "featuredOrder",
   "caseStudy",
@@ -353,6 +354,21 @@ export function validateEntry({ entry, file, taxonomy, others = [], author = nul
         const key = keyword.toLowerCase();
         if (seen.has(key)) add("keywords", `The keyword ${code(keyword)} is listed twice.`, "List each keyword once.");
         seen.add(key);
+      }
+    }
+  }
+
+  // hackathons: the hackathons the team entered, by id from taxonomy.json. Set by the Altana team.
+  if (e.hackathons !== undefined) {
+    const known = ids(taxonomy?.hackathons);
+    if (!Array.isArray(e.hackathons) || e.hackathons.length === 0) {
+      add("hackathons", `${code("hackathons")} must be a list with at least one hackathon.`, `Write it as a list, like ${code('["agents-open-for-business"]')}, or remove it.`);
+    } else {
+      const seen = new Set();
+      for (const id of e.hackathons) {
+        if (!known.includes(id)) add("hackathons", `${code(id)} is not a hackathon in taxonomy.json.`, `Use one of ${listOf(known)}.`);
+        else if (seen.has(id)) add("hackathons", `${code(id)} is listed twice.`, "List each hackathon once.");
+        seen.add(id);
       }
     }
   }

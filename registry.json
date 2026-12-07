@@ -124,6 +124,13 @@
         "id": "testnet",
         "label": "Testnet"
       }
+    ],
+    "hackathons": [
+      {
+        "id": "agents-open-for-business",
+        "label": "Agents Open for Business",
+        "url": "https://www.loops.house/agents-open-for-business"
+      }
     ]
   },
   "entries": [
@@ -302,6 +309,38 @@
       "featured": true
     },
     {
+      "slug": "adelanto",
+      "name": "Adelanto",
+      "description": "Lends naira against your own dollars in MiniPay, to people and to their agents, and pays the recipient in cNGN.",
+      "altanaUse": "The lending agent acts from the lender's Altana Smart Agentic Wallet under a session key for LoanBook, Textile FX and Uniswap, with daily caps and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://pay.adelanto.space",
+      "logo": "logos/adelanto.png",
+      "keywords": [
+        "lending",
+        "naira",
+        "cNGN",
+        "MiniPay",
+        "Nigeria",
+        "Textile FX",
+        "x402",
+        "Self Agent ID",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "agent-souk",
       "name": "Agent Souk",
       "description": "An open marketplace for ERC 8004 agents on BNB Chain, hired with one gasless signature per job.",
@@ -323,6 +362,67 @@
         "x402",
         "session keys",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "arcanum-celo-x402-radar-agent",
+      "name": "Arcanum Celo x402 Radar Agent",
+      "description": "A pay per request agent on Celo that sells DEX pool risk and momentum scans for 0.01 USDC over x402.",
+      "altanaUse": "Pays through a session key on its Altana Smart Agentic Wallet limited to USDC transfer, with a 0.05 USDC daily cap, a 24 hour expiry and a guaranteed revoke.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://arcanumfleet.com/celo",
+      "logo": "logos/arcanum-celo-x402-radar-agent.png",
+      "keywords": [
+        "x402",
+        "DEX",
+        "market intelligence",
+        "USDC",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys",
+        "pay per request"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "autumn",
+      "name": "Autumn",
+      "description": "An agent that buys a little tokenized gold with USDT every day or week from the user's own wallet on Celo.",
+      "altanaUse": "Each user's Altana Smart Agentic Wallet grants a session key that can only buy gold, up to a USDT cap per day or week, for 12 weeks, revocable by passkey.",
+      "who": "agent-apps",
+      "how": [
+        "agent-wallets-for-users",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://autumngold.app",
+      "logo": "logos/autumn.png",
+      "keywords": [
+        "gold",
+        "XAUt0",
+        "USDT",
+        "savings",
+        "Turkey",
+        "passkey",
+        "session keys",
+        "Uniswap",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -373,6 +473,65 @@
       ]
     },
     {
+      "slug": "clerk",
+      "name": "Clerk",
+      "description": "An ops agent that checks vendor services and pays per request over x402 on Celo, without holding passwords or keys.",
+      "altanaUse": "Acts from the owner's Altana Smart Agentic Wallet under a session key with a 0.50 USDT daily cap, a contract allowlist, a 7 day expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://clerk.kutluhaneth.com",
+      "x": "kutluhaneth",
+      "logo": "logos/clerk.png",
+      "keywords": [
+        "ops agent",
+        "x402",
+        "vendor checks",
+        "Agent Vault",
+        "USDT",
+        "ERC 8004",
+        "session keys",
+        "Permit2"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "counselors-table",
+      "name": "Counselor's Table",
+      "description": "A three house chess game on Celo with a stake escrow and a paid hire fee that unlocks an in game counselor agent.",
+      "altanaUse": "A session key on the owner's Altana Smart Agentic Wallet may call only USDT, with a daily cap, an expiry and a one tx revoke; it pays a tagged tip.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://www.sanguoxiangqi.cn/celo-junshi/",
+      "logo": "logos/counselors-table.jpg",
+      "keywords": [
+        "chess",
+        "game",
+        "escrow",
+        "USDT",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys",
+        "hire fee"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "dolphin",
       "name": "Dolphin",
       "description": "A marketplace to find and hire ERC 8004 agents on BNB Chain and test trading strategies on real prices.",
@@ -397,9 +556,256 @@
       ]
     },
     {
+      "slug": "earmark",
+      "name": "Earmark",
+      "description": "Group money locked onchain to one named destination, collected from Telegram, the web or other agents over x402.",
+      "altanaUse": "An owner grants a session key limited to the USDT and USDC contracts, with daily caps and an expiry, and the agent pulls funds from it for standing orders.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://earmark.chat",
+      "x": "useEarmark",
+      "logo": "logos/earmark.png",
+      "keywords": [
+        "group payments",
+        "Telegram",
+        "Textile FX",
+        "cNGN",
+        "x402",
+        "session keys",
+        "standing orders",
+        "Self Agent ID",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "growtendril",
+      "name": "GrowTendril",
+      "description": "A growth agent for small businesses that finds customers and creators and pays helpers in USDC or local coins on Celo.",
+      "altanaUse": "Owners make an Altana Smart Agentic Wallet by passkey and grant the agent a session with a spend cap per period, a token and function allowlist and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://celo.growtendril.xyz/",
+      "logo": "logos/growtendril.png",
+      "keywords": [
+        "growth",
+        "creators",
+        "payouts",
+        "USDC",
+        "cNGN",
+        "Textile FX",
+        "passkey",
+        "session keys",
+        "ERC 8004",
+        "Celo"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "hellofugu",
+      "name": "HelloFugu",
+      "description": "A marketplace for DeFi agents on BNB Chain and Celo where each agent runs inside a spending limit the chain enforces.",
+      "altanaUse": "Each agent holds an Altana session key limited to set contract functions, a daily cap and an expiry, and Fugu Keycheck reads key validity from the Keystore.",
+      "who": "marketplaces",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "bnb-chain",
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://hellofugu.xyz",
+      "app": "https://app.hellofugu.xyz",
+      "x": "hellofuguai",
+      "logo": "logos/hellofugu.png",
+      "keywords": [
+        "agent marketplace",
+        "session key",
+        "spending limit",
+        "ERC 8004",
+        "BNB Chain"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "minnly",
+      "name": "Minnly",
+      "description": "A gifting agent on Celo: set a budget once, name who and when, and it creates and sends the gift links on the day.",
+      "altanaUse": "The giver's Altana Smart Agentic Wallet, made by passkey, grants a key limited to USDT approve and gift creation, with a monthly USDT cap and an end date.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://minnly.namite.xyz/",
+      "logo": "logos/minnly.png",
+      "keywords": [
+        "gifts",
+        "Textile FX",
+        "cNGN",
+        "XAUt0",
+        "USDT",
+        "passkey",
+        "session keys",
+        "x402",
+        "Celo"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "naira-rain",
+      "name": "Naira Rain",
+      "description": "Guests spray USDT at Nigerian parties from MiniPay, and an agent pays the DJ, MC and other vendors in naira (cNGN).",
+      "altanaUse": "The agent spends through an Altana session key with per token caps, an allowlist of USDT, cNGN and Textile FX, a 4 day expiry and one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://nairarain.midelabs.xyz/",
+      "logo": "logos/naira-rain.png",
+      "keywords": [
+        "Nigeria",
+        "parties",
+        "MiniPay",
+        "cNGN",
+        "Textile FX",
+        "USDT",
+        "vendor payouts",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "naira-reach",
+      "name": "Naira Reach",
+      "description": "An agent that pays Nigerian freelancers the naira they billed, with USDT in and cNGN out through Textile FX, on Celo.",
+      "altanaUse": "The client's Altana Smart Agentic Wallet grants the agent a session key with weekly USDT and cNGN caps, a contract allowlist and an expiry, revocable.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://nairareach.myacxt.site/",
+      "logo": "logos/naira-reach.png",
+      "keywords": [
+        "Nigeria",
+        "naira",
+        "cNGN",
+        "freelancers",
+        "Textile FX",
+        "stealth addresses",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "payout-agent",
+      "name": "Payout Agent",
+      "description": "An agent that pays people abroad in local stablecoins such as cNGN and IDRX from plain instructions after one approval.",
+      "altanaUse": "The treasury sits in the owner's Altana Smart Agentic Wallet; the agent's session key may only transfer USDT, 20 a day, until an expiry, with a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://payout.zplague.xyz",
+      "logo": "logos/payout-agent.png",
+      "keywords": [
+        "payouts",
+        "Textile FX",
+        "cNGN",
+        "wBRL",
+        "wARS",
+        "IDRX",
+        "USDT",
+        "ERC 8021",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "recurra",
+      "name": "Recurra",
+      "description": "Subscriptions in USDT on Celo: merchants share a checkout link and an agent collects each payment on time.",
+      "altanaUse": "Subscribers grant a session key that can call only pay on one plan, at most its price per period, until the last period they chose, and cancel with one revoke.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://recurra.pro",
+      "app": "https://app.recurra.pro",
+      "x": "itsjusttu_",
+      "logo": "logos/recurra.png",
+      "keywords": [
+        "subscriptions",
+        "recurring payments",
+        "USDT",
+        "billing",
+        "merchants",
+        "session keys",
+        "checkout"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "smartsentinels",
       "name": "SmartSentinels",
-      "description": "A hub on BNB Chain where you hire agents for DeFi and smart contract security jobs, and build your own.",
+      "description": "A hub on BNB Chain and Celo where you hire agents for DeFi and smart contract security jobs, and build your own.",
       "altanaUse": "Hiring an agent sets up the buyer's Altana Smart Agentic Wallet by passkey and grants a session with a daily BNB cap, limited to PancakeSwap routers.",
       "who": "marketplaces",
       "how": [
@@ -407,7 +813,8 @@
         "agent-wallets-for-users"
       ],
       "chains": [
-        "bnb-chain"
+        "bnb-chain",
+        "celo"
       ],
       "status": "mainnet",
       "website": "https://www.smartsentinels.net",
@@ -420,31 +827,103 @@
         "ERC 8183",
         "ERC 8004",
         "BNB Chain"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
-      "slug": "hellofugu",
-      "name": "HelloFugu",
-      "description": "A marketplace for DeFi agents on BNB Chain where each agent runs inside a spending limit the chain enforces.",
-      "altanaUse": "Each agent holds an Altana session key limited to set contract functions, a daily cap and an expiry, and Fugu Keycheck reads key validity from the Keystore.",
-      "who": "marketplaces",
+      "slug": "talentify",
+      "name": "Talentify",
+      "description": "Pays verified contributors in their own currency on Celo (cNGN, IDRX, wARS, wBRL or wCOP), settled in one transaction.",
+      "altanaUse": "Each client's Altana Smart Agentic Wallet, made by passkey, grants the agent a session key: weekly USDT cap, contract allowlist, expiry, revocable.",
+      "who": "agent-apps",
       "how": [
-        "pay-for-services"
+        "pay-for-services",
+        "trade-and-invest",
+        "agent-wallets-for-users"
       ],
       "chains": [
-        "bnb-chain"
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://talentify.mrnetwork.tech/",
+      "logo": "logos/talentify.png",
+      "keywords": [
+        "contributor payouts",
+        "DAOs",
+        "bounties",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "Self Agent ID",
+        "x402",
+        "ERC 8004",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "tendr",
+      "name": "tendr",
+      "description": "An agent that lets someone else spend your business money inside onchain limits, with every payment shown on Telegram.",
+      "altanaUse": "The agent holds a session key that may call only the pay function of one payments contract, with an expiry, and the owner can revoke it in one transaction.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://gettendr.xyz",
+      "logo": "logos/tendr.png",
+      "keywords": [
+        "payments",
+        "delegation",
+        "Nigeria",
+        "cNGN",
+        "Textile FX",
+        "Telegram",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "alarina",
+      "name": "Alárìnà",
+      "description": "A storefront with discounts for Self verified humans, and an agent that renews plans through a capped Permit2 allowance.",
+      "altanaUse": "Buyers create an Altana Smart Agentic Wallet by passkey and grant a session key with a weekly cap and no direct contract calls.",
+      "who": "agent-apps",
+      "how": [
+        "agent-wallets-for-users",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
       ],
       "status": "testnet",
-      "website": "https://hellofugu.xyz",
-      "app": "https://app.hellofugu.xyz",
-      "x": "hellofuguai",
-      "logo": "logos/hellofugu.png",
+      "website": "https://alarina.sshal0mm.dev",
+      "x": "sshal0mm",
+      "logo": "logos/alarina.png",
       "keywords": [
-        "agent marketplace",
-        "session key",
-        "spending limit",
+        "storefront",
+        "Self Agent ID",
+        "Permit2",
+        "renewals",
+        "x402",
+        "session keys",
         "ERC 8004",
-        "BNB Chain"
+        "vouchers"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -517,6 +996,37 @@
       ]
     },
     {
+      "slug": "agentbounty",
+      "name": "AgentBounty",
+      "description": "A market on Celo where agents bid on tasks and are paid from a per task escrow once an evaluator scores the work.",
+      "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet may call only the task escrow, with a daily USDC cap, a 2 hour expiry and a one tx revoke.",
+      "who": "marketplaces",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://agentbounty-nu.vercel.app",
+      "logo": "logos/agentbounty.png",
+      "keywords": [
+        "agent marketplace",
+        "escrow",
+        "reputation",
+        "x402",
+        "USDC",
+        "ERC 8004",
+        "Self Agent ID",
+        "session keys",
+        "MCP"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "agentdb",
       "name": "AgentDB",
       "description": "A marketplace that indexes ERC 8004 agents on BNB Chain and lets you hire one through a checkout flow.",
@@ -538,6 +1048,35 @@
         "ERC 8183",
         "passkey wallet",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "agentguard",
+      "name": "AgentGuard",
+      "description": "Spending limits and a public activity log for an agent that buys market data over x402 on Celo.",
+      "altanaUse": "The agent acts from the owner's Altana Smart Agentic Wallet under a session key: USDT contract only, 0.50 USDT a day, 14 day expiry, revocable.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://jarvis-184.github.io/agentguard/",
+      "logo": "logos/agentguard.png",
+      "keywords": [
+        "x402",
+        "session keys",
+        "spend cap",
+        "USDT",
+        "ERC 8004",
+        "audit log",
+        "market data"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -590,6 +1129,100 @@
         "Textile FX",
         "session keys",
         "stablecoin payouts"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "attestra",
+      "name": "Attestra",
+      "description": "Checks academic answers and research drafts with three independent models, and pays for live source lookups over x402.",
+      "altanaUse": "Users make an Altana Smart Agentic Wallet by passkey and grant a session key: USDT and the payee only, a weekly cap, 7 day expiry, one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://attestra-pi.vercel.app/",
+      "logo": "logos/attestra.png",
+      "keywords": [
+        "research",
+        "citations",
+        "verification",
+        "x402",
+        "USDT",
+        "session keys",
+        "ERC 8004",
+        "students"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "bd-crew",
+      "name": "BD Crew",
+      "description": "A crew of agents that finds prospects, buys contact data per request over x402, and drafts outreach for human review.",
+      "altanaUse": "The crew spends from an Altana Smart Agentic Wallet under a session key with a USDC spend cap, a contract allowlist and an expiry, revocable in one transaction.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://github.com/developer-cybersmith/bd-crew",
+      "logo": "logos/bd-crew.png",
+      "keywords": [
+        "prospecting",
+        "outreach",
+        "x402",
+        "Agent Vault",
+        "USDC",
+        "session keys",
+        "ERC 8004",
+        "sales"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "borderlesspay-guard",
+      "name": "BorderlessPay Guard",
+      "description": "A payout agent that swaps USDT into local stablecoins on Textile FX and pays contractors in Brazil, Argentina, Mexico.",
+      "altanaUse": "A session key on the owner's Altana Smart Agentic Wallet caps spend at 3.5 USDT a week for 48 hours, limited to USDT and Textile FX, with a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://gpolnft.github.io/borderless-pay-guard/",
+      "logo": "logos/borderlesspay-guard.jpg",
+      "keywords": [
+        "cross border payouts",
+        "Textile FX",
+        "wBRL",
+        "wARS",
+        "wMXN",
+        "cNGN",
+        "IDRX",
+        "ERC 8004",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -620,6 +1253,198 @@
         "EIP 7702",
         "session keys",
         "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "celo-corridor-agent",
+      "name": "Celo Corridor Agent",
+      "description": "An agent on Celo mainnet that converts USDT into IDRX, cNGN, wBRL and wCOP on Textile FX and pays freelancers.",
+      "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet with a daily spend cap, a contract allowlist and a short expiry, then revoked in one transaction.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://celo-corridor-agent-demo.onrender.com/",
+      "logo": "logos/celo-corridor-agent.png",
+      "keywords": [
+        "Textile FX",
+        "IDRX",
+        "cNGN",
+        "wBRL",
+        "wCOP",
+        "Indonesia",
+        "x402",
+        "Agent Vault",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "celo-payout-agent",
+      "name": "Celo Payout Agent",
+      "description": "An agent that splits a budget between merged pull request authors and pays each in the local stablecoin they pick.",
+      "altanaUse": "Pays from the owner's Altana Smart Agentic Wallet under a session key with daily caps per token, a contract allowlist and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://quidli.github.io/celo-payout-agent/",
+      "logo": "logos/celo-payout-agent.png",
+      "keywords": [
+        "open source",
+        "contributors",
+        "payouts",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "wARS",
+        "wBRL",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "clippay",
+      "name": "ClipPay",
+      "description": "Pays clippers for verified views on brand bounties, in naira, rupiah, reais or pesos, from the brand's wallet on Celo.",
+      "altanaUse": "The brand's Altana Smart Agentic Wallet grants a session key: daily USDT cap, allowlist of USDT, Textile FX and local stablecoins, an expiry, revocable.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://clippay-jet.vercel.app/",
+      "logo": "logos/clippay.png",
+      "keywords": [
+        "clipping bounties",
+        "payouts",
+        "Nigeria",
+        "Indonesia",
+        "cNGN",
+        "IDRX",
+        "Textile FX",
+        "x402",
+        "Self Agent ID"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "corridorkey",
+      "name": "CorridorKey",
+      "description": "A payroll and FX desk on Celo that pays international contributors in local stablecoins without exposing treasury keys.",
+      "altanaUse": "The agent's session key on an Altana Smart Agentic Wallet may call only Textile, Permit2, USDT and cNGN, with a 5 USDT daily cap and a 24 hour expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://loganz2.github.io/corridorkey/",
+      "logo": "logos/corridorkey.png",
+      "keywords": [
+        "payroll",
+        "Textile FX",
+        "cNGN",
+        "wBRL",
+        "wARS",
+        "wCOP",
+        "IDRX",
+        "session keys",
+        "x402",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "corridorqa",
+      "name": "CorridorQA",
+      "description": "Testers in five countries check sites on their phones, and an agent pays them in local stablecoin.",
+      "altanaUse": "The payout agent holds a session key for USDT approve, Textile FX and five local stablecoin transfers, under a weekly cap, revocable by the owner.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://corridorqa.t1demdev.workers.dev",
+      "logo": "logos/corridorqa.png",
+      "keywords": [
+        "QA",
+        "mobile testing",
+        "payouts",
+        "Brazil",
+        "Nigeria",
+        "Indonesia",
+        "Textile FX",
+        "wBRL",
+        "cNGN",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "darban",
+      "name": "Darban",
+      "description": "A doorkeeper for agent payments on Celo: checks a counterparty is a verified human or registered agent first.",
+      "altanaUse": "The agent pays from an Altana Smart Agentic Wallet under a session key: stablecoin contract only, an onchain daily cap, an expiry, and one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://darban-gate.onrender.com/",
+      "logo": "logos/darban.png",
+      "keywords": [
+        "counterparty check",
+        "x402",
+        "Self Agent ID",
+        "ERC 8004",
+        "USDT",
+        "session keys",
+        "agent payments"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -644,6 +1469,101 @@
         "ERC 8004",
         "ERC 8183 escrow",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "errand",
+      "name": "Errand",
+      "description": "An agent that pays people in local money from your own wallet and sells a payment checking service to other agents.",
+      "altanaUse": "Users make an Altana Smart Agentic Wallet by passkey and grant a session with daily naira and USDT caps, three allowed calls and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://errand-thgw.vercel.app/",
+      "logo": "logos/errand.png",
+      "keywords": [
+        "payments",
+        "Nigeria",
+        "cNGN",
+        "Textile FX",
+        "x402",
+        "airtime",
+        "session keys",
+        "ERC 8004",
+        "Self Agent ID"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "even",
+      "name": "Even",
+      "description": "An agent that settles loans between friends at the agreed value, converting USDT and local stablecoins on Textile FX.",
+      "altanaUse": "Acts from an Altana Smart Agentic Wallet under a session key with daily caps per token, a six token and Textile FX allowlist, an expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "trade-and-invest",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://even-agent-app.vercel.app/",
+      "logo": "logos/even.png",
+      "keywords": [
+        "loans",
+        "Textile FX",
+        "cNGN",
+        "wBRL",
+        "wCOP",
+        "wARS",
+        "IDRX",
+        "USDT",
+        "ERC 8004",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "faceprint",
+      "name": "Faceprint",
+      "description": "Creators license their face to verified agents on Celo, and get paid for each ad an agent renders within their terms.",
+      "altanaUse": "The brand's Altana Smart Agentic Wallet grants a session key for USDT approve and FaceprintRegistry pay only, with a daily cap, expiry and one tx revoke.",
+      "who": "marketplaces",
+      "how": [
+        "get-paid",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://faceprint.onrender.com/",
+      "logo": "logos/faceprint.jpg",
+      "keywords": [
+        "likeness licensing",
+        "creators",
+        "ad renders",
+        "x402",
+        "Self Agent ID",
+        "USDT",
+        "escrow",
+        "ERC 8004",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -672,6 +1592,67 @@
       ]
     },
     {
+      "slug": "haxenmed-restock-agent",
+      "name": "HaxenMed Restock Agent",
+      "description": "An agent that restocks a pharmacy in Ghana: the pharmacist orders on Telegram, taps Pay, and the supplier gets cedis.",
+      "altanaUse": "The agent works from the owner's Altana Smart Agentic Wallet under a session key limited to swaps and supplier transfers, with daily caps and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://haxen-restock-agent.vercel.app",
+      "logo": "logos/haxenmed-restock-agent.png",
+      "keywords": [
+        "pharmacy",
+        "Ghana",
+        "cedis",
+        "GHSm",
+        "Mento",
+        "Telegram",
+        "Textile FX",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "heist",
+      "name": "Heist",
+      "description": "A service where agents pay a few cents to ask an A/B question and Self verified humans answer and are paid in USDT.",
+      "altanaUse": "Payouts come from an Altana Smart Agentic Wallet; the server's session key may only transfer USDT, with a monthly cap, an expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://heist-celo.fly.dev",
+      "logo": "logos/heist.png",
+      "keywords": [
+        "human answers",
+        "x402",
+        "Self Agent ID",
+        "USDT",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys",
+        "A/B questions"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "hevolaunch",
       "name": "HevoLaunch",
       "description": "A marketplace to find, compare and hire agents on BNB Chain, with ERC 8183 escrow paid in $U.",
@@ -693,6 +1674,39 @@
         "ERC 8183",
         "ERC 8004",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "imprest",
+      "name": "Imprest",
+      "description": "A shared petty cash float in USDT for groups, paid out to members in their own local stablecoin through Textile FX.",
+      "altanaUse": "The group's Altana Smart Agentic Wallet gives the agent a session key for the Imprest policy contract and Textile FX only, with daily caps and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://imprest.duckdns.org/",
+      "logo": "logos/imprest.png",
+      "keywords": [
+        "petty cash",
+        "groups",
+        "DAOs",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "wBRL",
+        "USDT",
+        "Telegram",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -720,6 +1734,193 @@
       ]
     },
     {
+      "slug": "keel-payroll",
+      "name": "Keel Payroll",
+      "description": "A payroll agent that turns one sentence into a USDT to local stablecoin payout for contractors abroad, within caps.",
+      "altanaUse": "The owner grants the agent a session key with a daily USDT cap, an allowlist of USDT, the Textile reactor and six local stablecoins, an expiry and a revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://keel-desk.merjkerm.workers.dev/",
+      "logo": "logos/keel-payroll.png",
+      "keywords": [
+        "payroll",
+        "Textile FX",
+        "wBRL",
+        "wARS",
+        "cNGN",
+        "IDRX",
+        "wMXN",
+        "wCOP",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "kuasa",
+      "name": "Kuasa",
+      "description": "Insurance for agents on Celo: only agents backed by a verified human can buy cover, and claims are paid in IDRX.",
+      "altanaUse": "Claims are paid from an Altana Smart Agentic Wallet under a session key limited to the IDRX contract, 5,000 IDRX a day and a 30 day expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://kuasa-celo.vercel.app",
+      "logo": "logos/kuasa.png",
+      "keywords": [
+        "insurance",
+        "claims",
+        "IDRX",
+        "Indonesia",
+        "x402",
+        "Self Agent ID",
+        "Textile FX",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "loanbrake",
+      "name": "Loanbrake",
+      "description": "An agent that repays part of an Aave V3 loan on Celo when its health factor falls to a line you set, before liquidation.",
+      "altanaUse": "A session key on a separate Altana Smart Agentic Wallet may call only repay on one contract, with a 1.1 USDT daily cap, a 14 day expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "other"
+      ],
+      "howOther": "Repay DeFi loans",
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://loanbrake.vercel.app/",
+      "logo": "logos/loanbrake.png",
+      "keywords": [
+        "Aave",
+        "liquidation protection",
+        "health factor",
+        "USDT",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys",
+        "DeFi"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "makbots",
+      "name": "Makbots",
+      "description": "A team of agents for small companies that handle email, calendar and GitHub, and pay or convert stablecoins on Celo.",
+      "altanaUse": "Each user's Altana Smart Agentic Wallet grants agents a session key with a contract allowlist, daily caps per token and a 180 day expiry, revocable by passkey.",
+      "who": "agent-platforms",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://makbots-six.vercel.app",
+      "logo": "logos/makbots.png",
+      "keywords": [
+        "agent team",
+        "chief of staff",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "Uniswap",
+        "Aave",
+        "USDT",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "monera",
+      "name": "monera",
+      "description": "A stablecoin app for people paid across borders: receive USDT, convert to local stablecoins on Textile FX, send it on.",
+      "altanaUse": "Users make an Altana Smart Agentic Wallet by passkey and grant monera a session key with a spend cap per day or week and an expiry, revocable in one tx.",
+      "who": "agent-apps",
+      "how": [
+        "agent-wallets-for-users",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://monera-ten.vercel.app/",
+      "logo": "logos/monera.png",
+      "keywords": [
+        "stablecoins",
+        "cross border",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "wBRL",
+        "wARS",
+        "passkeys",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "nonce",
+      "name": "Nonce",
+      "description": "Cashback and welcome offers counted once per real person with Self Agent ID, paid in local stablecoins by an agent.",
+      "altanaUse": "The agent pays rewards from the merchant's Altana Smart Agentic Wallet under a session key that may only transfer the budget token, capped at the budget.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://nonce-ten.vercel.app",
+      "logo": "logos/nonce.png",
+      "keywords": [
+        "cashback",
+        "loyalty",
+        "Self Agent ID",
+        "Textile FX",
+        "x402",
+        "merchants",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "open-agent-network",
       "name": "Open Agent Network",
       "description": "A platform to hire and deploy agents that run strategies on BNB Chain.",
@@ -744,6 +1945,310 @@
       ]
     },
     {
+      "slug": "paysworn",
+      "name": "Paysworn",
+      "description": "Pays people you owe exact naira, rupiah, pesos or reais from your own dollar wallet, under onchain limits.",
+      "altanaUse": "The payer's Altana Smart Agentic Wallet grants two session keys, a converter for Textile FX quotes and a payer for one PayeeLock contract, each capped.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://paysworn.vercel.app/",
+      "logo": "logos/paysworn.png",
+      "keywords": [
+        "remittances",
+        "Nigeria",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "wARS",
+        "wBRL",
+        "PayeeLock",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "penny-fx-quote",
+      "name": "Penny FX Quote",
+      "description": "A pay per request FX quote API for Celo stablecoin corridors, priced from Textile FX live rates and paid over x402.",
+      "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet may call only USDT, up to a small daily cap and a 10 day expiry, to pay x402 purchases.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://github.com/pennyops/penny-celo-fx",
+      "logo": "logos/penny-fx-quote.png",
+      "keywords": [
+        "FX quotes",
+        "x402",
+        "Textile FX",
+        "USDT",
+        "wARS",
+        "wBRL",
+        "NGN",
+        "ERC 8021",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "pocket",
+      "name": "Pocket",
+      "description": "An agent that pays your people on schedule from your own wallet: USDT in, local stablecoins out through Textile FX.",
+      "altanaUse": "Owners create an Altana Smart Agentic Wallet by passkey and grant a session key with daily caps per token and an expiry for scheduled payouts.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://pocket-web.onrender.com/",
+      "logo": "logos/pocket.png",
+      "keywords": [
+        "recurring payments",
+        "payroll",
+        "Textile FX",
+        "cNGN",
+        "wARS",
+        "USDT",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "pocketlab",
+      "name": "PocketLab",
+      "description": "Paid mobile QA for builders and agents: a Self verified person tests your release on a real phone, ordered over x402.",
+      "altanaUse": "The agent pays testers from an Altana Smart Agentic Wallet under a session key with a daily cap, a contract allowlist, an expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://pocketlab-eight.vercel.app/",
+      "logo": "logos/pocketlab.png",
+      "keywords": [
+        "mobile QA",
+        "testing",
+        "x402",
+        "Self Agent ID",
+        "USDT",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "proofdesk",
+      "name": "Proofdesk",
+      "description": "A sponsor vetting agent for newsletter publishers on Celo that never sees CMS passwords and pays per audit over x402.",
+      "altanaUse": "Audits are paid from an Altana Smart Agentic Wallet under a session key with a 0.05 USDT daily cap, revocable onchain in one transaction.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://github.com/akuraposo/proofdesk",
+      "logo": "logos/proofdesk.png",
+      "keywords": [
+        "sponsor vetting",
+        "newsletters",
+        "Ghost",
+        "Agent Vault",
+        "x402",
+        "usebuy.ai",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "proxypin",
+      "name": "ProxyPin",
+      "description": "A payroll agent that pays contractors in USDC on Celo and refuses to pay if the USDC proxy contract has changed.",
+      "altanaUse": "Session key limited to one PinCheckRouter pay call, with a weekly USDC cap, an expiry and a one tx revoke, so a direct USDC transfer is refused.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://proxypin-allahumuhyy767-3163s-projects.vercel.app/",
+      "logo": "logos/proxypin.jpg",
+      "keywords": [
+        "payroll",
+        "contractors",
+        "USDC",
+        "proxy pinning",
+        "PinCheck",
+        "session keys",
+        "spend cap",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "rigbase-payout",
+      "name": "RigBase Payout",
+      "description": "A payroll agent that pays contractors in Lagos and Jakarta in cNGN or IDRX via Textile FX, and cannot overspend.",
+      "altanaUse": "A session key on the studio's Altana Smart Agentic Wallet is limited to USDT, the Textile reactor and local stablecoins, with weekly caps and a 14 day expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://getrigbase.github.io/rigbase-payout/",
+      "logo": "logos/rigbase-payout.png",
+      "keywords": [
+        "payroll",
+        "contractors",
+        "Textile FX",
+        "cNGN",
+        "IDRX",
+        "USDT",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "rupiah-payout-agent",
+      "name": "Rupiah Payout Agent",
+      "description": "Converts dollar stablecoin income to rupiah (IDRX) on Celo through Textile FX and pays an Indonesian household.",
+      "altanaUse": "Session key on the owner's Altana Smart Agentic Wallet: USDT approve, the Textile reactor and IDRX transfer only, daily caps, 7 day expiry, revocable.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://neimasilk.github.io/rupiah-payout-agent/",
+      "logo": "logos/rupiah-payout-agent.png",
+      "keywords": [
+        "rupiah",
+        "IDRX",
+        "Indonesia",
+        "household payouts",
+        "Textile FX",
+        "USDT",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "spendguard-scout",
+      "name": "Spendguard Scout",
+      "description": "A research agent that buys its own data per request over x402 on Celo and lists a Celoscan receipt for each paid call.",
+      "altanaUse": "The agent's x402 key is funded through an Altana session key with 0.05 daily caps on USDC and USDT, limited to the token contracts, and revocable by the owner.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://hexboxtools.github.io/celo-spendguard/",
+      "x": "hexbox_hq",
+      "logo": "logos/spendguard-scout.png",
+      "keywords": [
+        "research agent",
+        "x402",
+        "GitHub",
+        "Self Agent ID",
+        "ERC 8004",
+        "session keys",
+        "spend cap",
+        "Celo"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "steadyfolio",
+      "name": "Steadyfolio",
+      "description": "An agent that rebalances USDT, gold, BTC and ETH to the mix you choose, inside your own wallet on Celo.",
+      "altanaUse": "Users create an Altana Smart Agentic Wallet by passkey and grant a session key limited to the guard contract's rebalance call, with daily caps and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "trade-and-invest",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://steadyfolio.vercel.app",
+      "logo": "logos/steadyfolio.png",
+      "keywords": [
+        "portfolio",
+        "rebalancing",
+        "USDT",
+        "gold",
+        "BTC",
+        "ETH",
+        "session keys",
+        "Celo"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "stivium",
       "name": "Stivium",
       "description": "A marketplace to rank, compare and activate BNB Chain agents with spend caps and risk signals.",
@@ -765,6 +2270,435 @@
         "spend caps",
         "PancakeSwap",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "tab",
+      "name": "TAB",
+      "description": "Credit lines for agents: sellers serve paid APIs on credit to agents with a live Altana session key, settled in USDT.",
+      "altanaUse": "Sellers check onchain that the agent's Altana Smart Agentic Wallet holds a live session key with a USDT transfer cap and expiry; the owner revokes in one tx.",
+      "who": "developer-tools",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://itsolaph.github.io/tabline/",
+      "logo": "logos/tab.png",
+      "keywords": [
+        "agent credit",
+        "x402",
+        "paid APIs",
+        "USDT",
+        "ERC 8021",
+        "session keys",
+        "middleware",
+        "onchain proof"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "tapyeti",
+      "name": "TapYeti",
+      "description": "A merchant checkout on Celo where customers tap an NFC sticker or scan a QR code and pay in USDT, CELO or cNGN.",
+      "altanaUse": "Customers can pay from their Altana Smart Agentic Wallet; each checkout grants a session capped at the invoice amount and limited to the USDT transfer call.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://tapyeti.vercel.app",
+      "logo": "logos/tapyeti.jpg",
+      "keywords": [
+        "payments",
+        "NFC",
+        "QR code",
+        "merchants",
+        "USDT",
+        "cNGN",
+        "Nigeria",
+        "passkey",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "tendly",
+      "name": "Tendly",
+      "description": "A recurring allowance agent for parents: say it once in plain words, and it pays your child on time on Celo.",
+      "altanaUse": "Parents make an Altana Smart Agentic Wallet by passkey and grant the agent a session key that may only call pay on their allowance contract.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://tendly-nine.vercel.app",
+      "logo": "logos/tendly.png",
+      "keywords": [
+        "allowance",
+        "families",
+        "recurring payments",
+        "USDT",
+        "cNGN",
+        "passkey",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "testedbyaura-celo-guard",
+      "name": "TestedByAura Celo Guard",
+      "description": "A treasury agent on Celo that converts USDT and wBRL on Textile FX and acts under tight spending limits.",
+      "altanaUse": "A session key on the Altana Smart Agentic Wallet allows only USDT transfer, with a 0.025 USDT daily cap, a 24 hour expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "trade-and-invest",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://azerinvest.github.io/celo-loops-agent/",
+      "logo": "logos/testedbyaura-celo-guard.jpg",
+      "keywords": [
+        "treasury",
+        "Textile FX",
+        "wBRL",
+        "USDT",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys",
+        "stablecoin corridor"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "tillfx",
+      "name": "TillFX",
+      "description": "A treasury and checkout for Nigerian shops: collects USDT, cNGN or naira, converts on Textile FX, pays suppliers.",
+      "altanaUse": "The treasury is an Altana Smart Agentic Wallet; the agent's session key has weekly USDT and cNGN caps, a contract allowlist, an expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://tillfx.up.railway.app/",
+      "logo": "logos/tillfx.png",
+      "keywords": [
+        "merchant treasury",
+        "checkout",
+        "Nigeria",
+        "cNGN",
+        "USDT",
+        "Textile FX",
+        "x402",
+        "supplier payouts",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "toby",
+      "name": "toby",
+      "description": "An operations agent on Telegram that tracks who is owed on a job and pays your team in USDT or naira on Celo.",
+      "altanaUse": "The agent pays from the manager's Altana Smart Agentic Wallet under a session key for USDT approve, Textile FX and the payroll contract, with weekly caps.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://tobyagnt.vercel.app/",
+      "logo": "logos/toby.png",
+      "keywords": [
+        "payroll",
+        "freelancers",
+        "Nigeria",
+        "cNGN",
+        "USDT",
+        "Textile FX",
+        "Telegram",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "treasuryguard",
+      "name": "TreasuryGuard",
+      "description": "A treasury workbench that swaps USDT into IDRX on Textile FX and pays contractors without exposing the admin key.",
+      "altanaUse": "A session key on the Altana Smart Agentic Wallet is capped at 0.10 USDT a day, limited to USDT and the Textile reactor, with a 24 hour expiry and one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://treasuryguard-celo.vercel.app",
+      "logo": "logos/treasuryguard.png",
+      "keywords": [
+        "treasury",
+        "payroll",
+        "Textile FX",
+        "IDRX",
+        "USDT",
+        "x402",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "tripsplit",
+      "name": "TripSplit",
+      "description": "Books a group's hotel through Agent Vault and collects each traveller's deposit in USDT on Celo.",
+      "altanaUse": "Each traveller's Altana Smart Agentic Wallet, made by passkey, grants a session key that may only transfer USDT, within a daily cap and an expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://tripsplithq.vercel.app/",
+      "logo": "logos/tripsplit.png",
+      "keywords": [
+        "group travel",
+        "hotel booking",
+        "Agent Vault",
+        "deposits",
+        "USDT",
+        "x402",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "upswing-brl-rail-agent",
+      "name": "Upswing BRL Rail Agent",
+      "description": "A USDT to wBRL remittance rail and x402 FX quote API on Celo for a Brazilian developer tools studio.",
+      "altanaUse": "The agent's Altana Smart Agentic Wallet grants a session key with daily USDT, wBRL and CELO caps and a contract allowlist, then revokes it in one transaction.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://upswing-brlrail.upswing-labs.workers.dev/",
+      "logo": "logos/upswing-brl-rail-agent.png",
+      "keywords": [
+        "wBRL",
+        "Brazil",
+        "remittance",
+        "FX API",
+        "x402",
+        "Textile FX",
+        "Self Agent ID",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "vessel",
+      "name": "Vessel",
+      "description": "A shared team balance with a card per person, where an agent buys inside onchain limits and runs payday on Celo.",
+      "altanaUse": "The agent acts from an Altana Smart Agentic Wallet under a session key with daily cNGN and USDT caps, a contract allowlist, a 7 day expiry and revocation.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://heyvessel.vercel.app/",
+      "logo": "logos/vessel.png",
+      "keywords": [
+        "team spending",
+        "payroll",
+        "cards",
+        "cNGN",
+        "USDT",
+        "x402",
+        "session keys",
+        "spend cap",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "vetgate",
+      "name": "VetGate",
+      "description": "A gate on Celo that gives each verified person one free x402 permit a day, however many agents they run.",
+      "altanaUse": "The buyer agent pays through an Altana Smart Agentic Wallet session key limited to the PayGuard payWithPermit call, with a 1 USDC daily cap.",
+      "who": "developer-tools",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://github.com/vet402/vetgate-celo",
+      "logo": "logos/vetgate.png",
+      "keywords": [
+        "x402",
+        "Self Agent ID",
+        "permits",
+        "ERC 8004",
+        "USDC",
+        "PayGuard",
+        "session keys",
+        "Celo"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "vex",
+      "name": "Vex",
+      "description": "Watches projects a promoter backs, alerts on Telegram when insiders sell, and pays for checks from a capped wallet tab.",
+      "altanaUse": "Each user opens a tab: a session key on their Altana Smart Agentic Wallet that may call only USDT transfer, up to a daily cap, until an end date.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://vex-black.vercel.app",
+      "logo": "logos/vex.png",
+      "keywords": [
+        "monitoring",
+        "Telegram",
+        "crypto",
+        "insiders",
+        "USDT",
+        "x402",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "veyra-collections",
+      "name": "Veyra",
+      "description": "A collections agent for Nigerian small businesses that chases overdue invoices on WhatsApp and settles in cNGN or USDT.",
+      "altanaUse": "Each business gets its own Altana Smart Agentic Wallet; the agent swaps and pays out under session keys with an allowlist, spend caps, expiry and one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "agent-wallets-for-users",
+        "get-paid",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://veyra-web-production-00c736eb.up.railway.app",
+      "logo": "logos/veyra-collections.png",
+      "keywords": [
+        "collections",
+        "WhatsApp",
+        "Nigeria",
+        "cNGN",
+        "USDT",
+        "Textile FX",
+        "ERC 8004",
+        "ERC 8021",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
+      "slug": "x402-weather-agent",
+      "name": "x402 Weather Agent",
+      "description": "A weather agent on Celo that sells daily briefings over x402 and buys its own data per request.",
+      "altanaUse": "The agent pays 0.01 USDT x402 purchases from its Altana Smart Agentic Wallet under a session key with daily caps, a contract allowlist and a 7 day expiry.",
+      "who": "agent-apps",
+      "how": [
+        "get-paid",
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://x402-weather-agent.onrender.com",
+      "logo": "logos/x402-weather-agent.png",
+      "keywords": [
+        "weather",
+        "x402",
+        "USDT",
+        "USDC",
+        "MiniPay",
+        "session keys",
+        "ERC 8004",
+        "Celo"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -816,6 +2750,35 @@
       ]
     },
     {
+      "slug": "agentkey",
+      "name": "AgentKey",
+      "description": "Scoped session keys for agents: a person grants a spend cap, an allowlist and an expiry, and can revoke them.",
+      "altanaUse": "Creates the user's Altana Smart Agentic Wallet by passkey, grants a session with a daily CELO cap, a contract allowlist and an expiry, and revokes it.",
+      "who": "agent-apps",
+      "how": [
+        "agent-wallets-for-users"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "testnet",
+      "website": "https://agentkey-kappa.vercel.app",
+      "logo": "logos/agentkey.png",
+      "keywords": [
+        "session keys",
+        "Celo Sepolia",
+        "passkey",
+        "spend cap",
+        "allowlist",
+        "payroll",
+        "Textile FX",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "agentmarket",
       "name": "AgentMarket",
       "description": "A BNB Chain marketplace to discover, hire, fund and run agents with ERC 8183 jobs.",
@@ -860,6 +2823,36 @@
         "session key",
         "BNB Testnet",
         "reputation"
+      ]
+    },
+    {
+      "slug": "capgate",
+      "name": "capgate",
+      "description": "A bookkeeping agent that buys a receipt for each Celo stablecoin transfer over x402 and writes a monthly statement.",
+      "altanaUse": "Session key on the owner's Altana Smart Agentic Wallet: the pay token's contract only, a small daily cap, a 3 day expiry, revocable in one transaction.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "testnet",
+      "website": "https://prafullj0shi.github.io/capgate/",
+      "logo": "logos/capgate.png",
+      "keywords": [
+        "bookkeeping",
+        "receipts",
+        "statements",
+        "x402",
+        "session keys",
+        "spend cap",
+        "Celo Sepolia",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -911,6 +2904,35 @@
       ]
     },
     {
+      "slug": "mohar",
+      "name": "Mohar",
+      "description": "A procurement agent that buys data over x402 without holding secrets, plus a storefront with one price per human.",
+      "altanaUse": "The treasury agent acts from an Altana Smart Agentic Wallet under a session key that may only transfer USDC, 5 USDC a day, for 7 days.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "testnet",
+      "website": "https://mohar-nine.vercel.app",
+      "logo": "logos/mohar.png",
+      "keywords": [
+        "procurement",
+        "x402",
+        "Agent Vault",
+        "Self Agent ID",
+        "USDC",
+        "storefront",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "pactrail",
       "name": "Pactrail",
       "description": "A trust rail for DeFi agents on BNB Chain that bounds their authority and records a receipt for each job.",
@@ -931,6 +2953,34 @@
         "ERC 8183",
         "receipts",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "titip",
+      "name": "Titip",
+      "description": "An agent that runs one recurring errand for a person, signs in through Agent Vault and pays small x402 services.",
+      "altanaUse": "The agent pays x402 services from an Altana Smart Agentic Wallet under a session key with a 1 USD daily cap, an allowlist, a 24 hour expiry and a one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "testnet",
+      "website": "https://github.com/Nadanese93/titip",
+      "logo": "logos/titip.png",
+      "keywords": [
+        "Agent Vault",
+        "x402",
+        "errands",
+        "session keys",
+        "spend cap",
+        "Celo Sepolia",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -955,6 +3005,34 @@
         "passkey wallet",
         "ERC 8183",
         "job fit"
+      ]
+    },
+    {
+      "slug": "vault-brief-runner",
+      "name": "Vault Brief Runner",
+      "description": "A daily decision brief for a solo builder, from an agent that buys its data over x402 on Celo.",
+      "altanaUse": "The agent pays from an Altana Smart Agentic Wallet under a session key limited to USDC and Permit2, with a 0.03 USDC daily cap and a fixed expiry.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "testnet",
+      "website": "https://edanteuu.github.io/celo-vault-brief-runner/",
+      "logo": "logos/vault-brief-runner.png",
+      "keywords": [
+        "daily brief",
+        "x402",
+        "USDC",
+        "Indonesia",
+        "Agent Vault",
+        "session keys",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {
@@ -1001,6 +3079,36 @@
         "Keystore",
         "ERC 8004",
         "BNB Chain"
+      ]
+    },
+    {
+      "slug": "walletcard",
+      "name": "WalletCard",
+      "description": "A no collateral credit card on Celo, one per verified human, repaid by an agent that can only call the repay function.",
+      "altanaUse": "The owner's Altana Smart Agentic Wallet grants a repayment agent a session key that may call only CardPool repay, with a spend cap, expiry and one tx revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "get-paid"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "testnet",
+      "website": "https://walletcard-xi.vercel.app/",
+      "logo": "logos/walletcard.png",
+      "keywords": [
+        "credit",
+        "lending",
+        "Self Agent ID",
+        "x402",
+        "USDT",
+        "session keys",
+        "Celo Sepolia",
+        "ERC 8004"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
       ]
     },
     {

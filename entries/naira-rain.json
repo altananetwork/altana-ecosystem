@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "naira-rain",
+  "name": "Naira Rain",
+  "description": "Guests spray USDT at Nigerian parties from MiniPay, and an agent pays the DJ, MC and other vendors in naira (cNGN).",
+  "altanaUse": "The agent spends through an Altana session key with per token caps, an allowlist of USDT, cNGN and Textile FX, a 4 day expiry and one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://nairarain.midelabs.xyz/",
+  "logo": "logos/naira-rain.png",
+  "keywords": [
+    "Nigeria",
+    "parties",
+    "MiniPay",
+    "cNGN",
+    "Textile FX",
+    "USDT",
+    "vendor payouts",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: mystiquemide/naira-rain:scripts/setup-wallet.mts, src/server/settle.ts, src/lib/chain.ts (createClient with CELO and appCode, createWallet, grantSession (USDT, cNGN and Textile FX allowlist, daily caps, 4 day expiry), execute). Wallet 0xE04De30EBb6fb4C6Dc22F6EF58Ee0e8Dd14EFa98 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10223. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xE04De30EBb6fb4C6Dc22F6EF58Ee0e8Dd14EFa98"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_28beb86ba178",
+        "tx": "0x0e4ac9012c4d0a4f1f582c681105becb67cced142a2bba9f1ced109a9df9ac5d"
+      }
+    ]
+  }
+}

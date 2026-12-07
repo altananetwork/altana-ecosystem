@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "paysworn",
+  "name": "Paysworn",
+  "description": "Pays people you owe exact naira, rupiah, pesos or reais from your own dollar wallet, under onchain limits.",
+  "altanaUse": "The payer's Altana Smart Agentic Wallet grants two session keys, a converter for Textile FX quotes and a payer for one PayeeLock contract, each capped.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest",
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://paysworn.vercel.app/",
+  "logo": "logos/paysworn.png",
+  "keywords": [
+    "remittances",
+    "Nigeria",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "wARS",
+    "wBRL",
+    "PayeeLock",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: s70239176-ctrl/paysworn:src/altana.ts, src/onboard.ts, site/app/main.ts, src/agent.ts (createClient with CELO and appCode, createPasskeyWallet, grantSession for a converter and a payer key, execute, revoke). Wallet 0x8f4A37d585f03771f6A0538E5a33391936216a65 has 2 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x8f4A37d585f03771f6A0538E5a33391936216a65"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_5dd113c1f89b",
+        "tx": "0x983afc65908bab773fdb4d5756805e61a1bf8112c13fe954998ed0945a8dcafa"
+      }
+    ]
+  }
+}

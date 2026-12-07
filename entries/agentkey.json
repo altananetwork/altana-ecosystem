@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "agentkey",
+  "name": "AgentKey",
+  "description": "Scoped session keys for agents: a person grants a spend cap, an allowlist and an expiry, and can revoke them.",
+  "altanaUse": "Creates the user's Altana Smart Agentic Wallet by passkey, grants a session with a daily CELO cap, a contract allowlist and an expiry, and revokes it.",
+  "who": "agent-apps",
+  "how": [
+    "agent-wallets-for-users"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "testnet",
+  "website": "https://agentkey-kappa.vercel.app",
+  "logo": "logos/agentkey.png",
+  "keywords": [
+    "session keys",
+    "Celo Sepolia",
+    "passkey",
+    "spend cap",
+    "allowlist",
+    "payroll",
+    "Textile FX",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: cezo484/agentkey:src/lib/altana.ts, src/components/CreateWallet.tsx, GrantSession.tsx, Dashboard.tsx (createClient with CELO_SEPOLIA, createPasskeyWallet, createWallet, grantSession, revokeSession). Wallet 0xb48c59869227638743Acae4D2A2A441d98E43f83 has 2 active keys in the Keystore on Celo testnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "testnet",
+        "address": "0xb48c59869227638743Acae4D2A2A441d98E43f83"
+      }
+    ]
+  }
+}

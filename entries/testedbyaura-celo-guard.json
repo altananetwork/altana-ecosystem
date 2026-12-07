@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "testedbyaura-celo-guard",
+  "name": "TestedByAura Celo Guard",
+  "description": "A treasury agent on Celo that converts USDT and wBRL on Textile FX and acts under tight spending limits.",
+  "altanaUse": "A session key on the Altana Smart Agentic Wallet allows only USDT transfer, with a 0.025 USDT daily cap, a 24 hour expiry and a one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "trade-and-invest",
+    "pay-for-services"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://azerinvest.github.io/celo-loops-agent/",
+  "logo": "logos/testedbyaura-celo-guard.jpg",
+  "keywords": [
+    "treasury",
+    "Textile FX",
+    "wBRL",
+    "USDT",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys",
+    "stablecoin corridor"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: AZERINVEST/celo-loops-agent:src/run-demo.mjs, src/run-textile-fx.mjs (createClient with CELO and appCode, createWallet, grantSession, execute, revokeSession). Wallet 0x8e42133f6be7a27D94856B003ac7FafAaf7004E4 has 2 active keys in the Keystore on Celo mainnet, and owns ERC 8004 agent 10211. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x8e42133f6be7a27D94856B003ac7FafAaf7004E4"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_b37e16324f63",
+        "tx": "0xaf3d0e5c155604a0bda8ef5c7ff7348bfdadb735f654bad925e482cd8dd69fe6"
+      }
+    ]
+  }
+}

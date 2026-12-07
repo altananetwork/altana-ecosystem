@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "earmark",
+  "name": "Earmark",
+  "description": "Group money locked onchain to one named destination, collected from Telegram, the web or other agents over x402.",
+  "altanaUse": "An owner grants a session key limited to the USDT and USDC contracts, with daily caps and an expiry, and the agent pulls funds from it for standing orders.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://earmark.chat",
+  "x": "useEarmark",
+  "logo": "logos/earmark.png",
+  "keywords": [
+    "group payments",
+    "Telegram",
+    "Textile FX",
+    "cNGN",
+    "x402",
+    "session keys",
+    "standing orders",
+    "Self Agent ID",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: AustinChris1/Earmark:AustinChris1/Earmark:agent/src/altana.ts, agent/scripts/altana-grant.ts, agent/scripts/altana-revoke.ts (createClient with CELO and appCode, createWallet, grantSession, revokeSession). Wallet 0x10968FFa3b16511a2B6B15E0BEb6afC04F8e9284 has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x10968FFa3b16511a2B6B15E0BEb6afC04F8e9284"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_75d27c717f3d",
+        "tx": "0x1611a4d57061a7f144c8e9ffa800b1e14abb505bfb0d0ebf114b6aa18a350ea5"
+      }
+    ]
+  }
+}

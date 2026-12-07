@@ -2,16 +2,17 @@
   "$schema": "../schema/entry.schema.json",
   "slug": "hellofugu",
   "name": "HelloFugu",
-  "description": "A marketplace for DeFi agents on BNB Chain where each agent runs inside a spending limit the chain enforces.",
+  "description": "A marketplace for DeFi agents on BNB Chain and Celo where each agent runs inside a spending limit the chain enforces.",
   "altanaUse": "Each agent holds an Altana session key limited to set contract functions, a daily cap and an expiry, and Fugu Keycheck reads key validity from the Keystore.",
   "who": "marketplaces",
   "how": [
     "pay-for-services"
   ],
   "chains": [
-    "bnb-chain"
+    "bnb-chain",
+    "celo"
   ],
-  "status": "testnet",
+  "status": "mainnet",
   "website": "https://hellofugu.xyz",
   "app": "https://app.hellofugu.xyz",
   "x": "hellofuguai",
@@ -23,8 +24,26 @@
     "ERC 8004",
     "BNB Chain"
   ],
-  "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Lexirieru/fugugent:ai/fuguguardian/app/agent/src/altana.ts, ai/fuguguardian/app/agent/scripts/grant-session-guardian.ts, backend/src/routes/tools.ts (keycheck). Network: Keystore 0x6b8361C2 (BNB testnet) in backend/src/service/seed.ts and frontend sample.ts; viem bscTestnet and chainId 97 throughout.",
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Lexirieru/fugugent:ai/fuguguardian/app/agent/src/altana.ts, ai/fuguguardian/app/agent/scripts/grant-session-guardian.ts, backend/src/routes/tools.ts (keycheck). Network: Keystore 0x6b8361C2 (BNB testnet) in backend/src/service/seed.ts and frontend sample.ts; viem bscTestnet and chainId 97 throughout. Celo, Agents Open for Business hackathon: hellofugu-ai/hellofugu-celo apps/be (createClient, grantSession on CELO_SEPOLIA in spikes/02-altana). Wallet 0xf9EFfc6322bc7b973bB38CCEdE6B7EAC94Fac67D has 1 active key in the Keystore on Celo mainnet and owns ERC 8004 agent 10338.",
   "verification": {
-    "vouchedBy": "gabonaut"
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0xf9EFfc6322bc7b973bB38CCEdE6B7EAC94Fac67D"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_3c136e002892",
+        "tx": "0x41bf30d1b4b632d52efadf9cd8f9b9ec105de0fa87e6c057fd3ac0b685361aca"
+      }
+    ]
   }
 }

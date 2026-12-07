@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "keel-payroll",
+  "name": "Keel Payroll",
+  "description": "A payroll agent that turns one sentence into a USDT to local stablecoin payout for contractors abroad, within caps.",
+  "altanaUse": "The owner grants the agent a session key with a daily USDT cap, an allowlist of USDT, the Textile reactor and six local stablecoins, an expiry and a revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://keel-desk.merjkerm.workers.dev/",
+  "logo": "logos/keel-payroll.png",
+  "keywords": [
+    "payroll",
+    "Textile FX",
+    "wBRL",
+    "wARS",
+    "cNGN",
+    "IDRX",
+    "wMXN",
+    "wCOP",
+    "session keys",
+    "ERC 8004"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: yayguru/keel-payroll:scripts/altana-session-run.ts, scripts/session-grant.ts, scripts/session-revoke.ts, lib/altana-plan.ts (createClient with CELO, createWallet, grantSession, revokeSession). Wallet 0x093c0AfA09fF4715595a79770447C60C4eCFfd1C has 1 active keys in the Keystore on Celo mainnet. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x093c0AfA09fF4715595a79770447C60C4eCFfd1C"
+      }
+    ]
+  }
+}

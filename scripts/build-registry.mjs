@@ -35,6 +35,7 @@ export const PUBLIC_FIELDS = [
   "logo",
   "cover",
   "keywords",
+  "hackathons",
   "featured",
   "caseStudy",
   "example",
@@ -48,8 +49,8 @@ export function publicEntry(entry) {
   return out;
 }
 
-/** Hosts that give a project a free subdomain, so a site there is not a domain the team owns. */
-const HOSTED = /(^|\.)(vercel\.app|github\.io|onrender\.com|workers\.dev|netlify\.app|pages\.dev|fly\.dev|railway\.app|herokuapp\.com|replit\.app|chatgpt\.site|lovable\.app|surge\.sh|web\.app|firebaseapp\.com)$/i;
+/** Hosts that give a project a free address, so a site there is not on a domain the team owns. */
+const HOSTED = /(^|\.)(vercel\.app|github\.io|onrender\.com|workers\.dev|netlify\.app|pages\.dev|fly\.dev|railway\.app|herokuapp\.com|duckdns\.org|github\.com|replit\.app|chatgpt\.site|lovable\.app|surge\.sh|web\.app|firebaseapp\.com)$/i;
 
 /** True when the team's website sits on a domain of its own. */
 export function hasOwnDomain(entry) {

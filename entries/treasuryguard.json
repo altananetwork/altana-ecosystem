@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "treasuryguard",
+  "name": "TreasuryGuard",
+  "description": "A treasury workbench that swaps USDT into IDRX on Textile FX and pays contractors without exposing the admin key.",
+  "altanaUse": "A session key on the Altana Smart Agentic Wallet is capped at 0.10 USDT a day, limited to USDT and the Textile reactor, with a 24 hour expiry and one tx revoke.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://treasuryguard-celo.vercel.app",
+  "logo": "logos/treasuryguard.png",
+  "keywords": [
+    "treasury",
+    "payroll",
+    "Textile FX",
+    "IDRX",
+    "USDT",
+    "x402",
+    "ERC 8004",
+    "ERC 8021",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: TranDuy-eth/treasuryguard-celo:scripts/run-mainnet-flow.mts, scripts/init-wallet.mts (createClient with CELO, createWallet, grantSession, execute, revokeSession), lib/celo-verifier.ts (parseAttribution). Wallet 0x5a2E5132001070A7dBce317b53c82f5a8193207F has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10213. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x5a2E5132001070A7dBce317b53c82f5a8193207F"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "treasuryguard",
+        "tx": "0x5f22b3018dc671c97c44f882794089b6cd42f14a82ce2cdff9315365ad720642"
+      }
+    ]
+  }
+}

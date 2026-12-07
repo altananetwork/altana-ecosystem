@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "monera",
+  "name": "monera",
+  "description": "A stablecoin app for people paid across borders: receive USDT, convert to local stablecoins on Textile FX, send it on.",
+  "altanaUse": "Users make an Altana Smart Agentic Wallet by passkey and grant monera a session key with a spend cap per day or week and an expiry, revocable in one tx.",
+  "who": "agent-apps",
+  "how": [
+    "agent-wallets-for-users",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://monera-ten.vercel.app/",
+  "logo": "logos/monera.png",
+  "keywords": [
+    "stablecoins",
+    "cross border",
+    "Textile FX",
+    "cNGN",
+    "IDRX",
+    "wBRL",
+    "wARS",
+    "passkeys",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: lawrxxx/monera:lib/altana/browser.ts, components/wallet/wallet-provider.tsx, app/(app)/automatic/limits/page.tsx, lib/altana/server.ts (createPasskeyWallet, grantSession, revokeSession, createClient with CELO and appCode). Wallet 0x00b8F5bEd8A23D417E03bee97b5099e381De04aC has 1 active key in the Keystore on Celo mainnet, and owns ERC 8004 agent 10190. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x00b8F5bEd8A23D417E03bee97b5099e381De04aC"
+      },
+      {
+        "type": "attribution",
+        "chain": "celo",
+        "network": "mainnet",
+        "appCode": "celo_e97672462153",
+        "tx": "0xfce6e75c610fc110d311431f4aff3ff33a2f0a4a99f9cab2a92625c34ade0708"
+      }
+    ]
+  }
+}
