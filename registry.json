@@ -744,6 +744,35 @@
       ]
     },
     {
+      "slug": "pocket",
+      "name": "Pocket",
+      "description": "An AI agent that pays people on schedule in their own local stablecoin, straight from your own wallet on Celo.",
+      "altanaUse": "Each pocket's agent pays from the owner's Altana passkey wallet under a session key with a daily cap, contract allowlist, expiry and one tap revoke.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://pocket-web.onrender.com",
+      "app": "https://pocket-web.onrender.com",
+      "x": "AVIEHUB",
+      "docs": "https://github.com/Afar88/pocket",
+      "logo": "logos/pocket.svg",
+      "keywords": [
+        "payouts",
+        "scheduled payments",
+        "local stablecoins",
+        "cNGN",
+        "Celo",
+        "Textile FX",
+        "session keys",
+        "remittances"
+      ]
+    },
+    {
       "slug": "stivium",
       "name": "Stivium",
       "description": "A marketplace to rank, compare and activate BNB Chain agents with spend caps and risk signals.",
