@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "slug": "vault-checkout-agent",
+  "name": "Vault Checkout Agent",
+  "description": "An agent that pays per call over x402 for YouTube, Reddit and flight searches on Celo, under per call and daily caps.",
+  "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet, capped at 0.5 USDC and 0.5 CELO a day and expiring in 2027, funds the key that pays x402 calls.",
+  "who": "agent-apps",
+  "how": [
+    "pay-for-services",
+    "trade-and-invest"
+  ],
+  "chains": [
+    "celo"
+  ],
+  "status": "mainnet",
+  "website": "https://vault.sanjayapurba.com",
+  "logo": "logos/vault-checkout-agent.png",
+  "keywords": [
+    "x402",
+    "USDC",
+    "Agent Vault",
+    "Textile FX",
+    "IDRX",
+    "flight search",
+    "ERC 8004",
+    "session keys"
+  ],
+  "hackathons": [
+    "agents-open-for-business"
+  ],
+  "notes": "Vouched for by the Altana team. Agents Open for Business hackathon team (Celo). Proof: je26/celo-vault-checkout-agent:handler.mjs, README.md, SUBMISSION.md (the x402 payer is the Altana session key; the grant was made outside the repo, no SDK dependency). Wallet 0x0D89830F241383535c3708b6c521F09Ee7cddb1e has 3 active keys in the Keystore on Celo mainnet, owns ERC 8004 agent 10093, and Altana's Orchestrator executed 10 transactions on it on Nov 22 and 23 2026, for example 0xd58ec995c8e6bb50d66773192d9aa93ed210722524e2251fbdd348c915564dea. Logo: the team's Loops House project logo.",
+  "verification": {
+    "vouchedBy": "gabonaut",
+    "proofs": [
+      {
+        "type": "wallet",
+        "chain": "celo",
+        "network": "mainnet",
+        "address": "0x0D89830F241383535c3708b6c521F09Ee7cddb1e"
+      }
+    ]
+  }
+}

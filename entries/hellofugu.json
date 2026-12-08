@@ -28,7 +28,7 @@
     "build-the-era",
     "agents-open-for-business"
   ],
-  "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Lexirieru/fugugent:ai/fuguguardian/app/agent/src/altana.ts, ai/fuguguardian/app/agent/scripts/grant-session-guardian.ts, backend/src/routes/tools.ts (keycheck). Network: Keystore 0x6b8361C2 (BNB testnet) in backend/src/service/seed.ts and frontend sample.ts; viem bscTestnet and chainId 97 throughout. Celo, Agents Open for Business hackathon: hellofugu-ai/hellofugu-celo apps/be (createClient, grantSession on CELO_SEPOLIA in spikes/02-altana). Wallet 0xf9EFfc6322bc7b973bB38CCEdE6B7EAC94Fac67D has 1 active key in the Keystore on Celo mainnet and owns ERC 8004 agent 10338.",
+  "notes": "Vouched for by the Altana team. Build the Era hackathon team. Proof: Lexirieru/fugugent:ai/fuguguardian/app/agent/src/altana.ts, ai/fuguguardian/app/agent/scripts/grant-session-guardian.ts, backend/src/routes/tools.ts (keycheck). Network: Keystore 0x6b8361C2 (BNB testnet) in backend/src/service/seed.ts and frontend sample.ts; viem bscTestnet and chainId 97 throughout. Celo, Agents Open for Business hackathon: hellofugu-ai/hellofugu-celo apps/be (createClient, grantSession on CELO_SEPOLIA in spikes/02-altana). Wallet 0xf9EFFc6322BC7B973bb38ccEDE6B7EAC94faC67d has 1 active key in the Keystore on Celo mainnet and owns ERC 8004 agent 10338.",
   "verification": {
     "vouchedBy": "gabonaut",
     "proofs": [
@@ -36,7 +36,7 @@
         "type": "wallet",
         "chain": "celo",
         "network": "mainnet",
-        "address": "0xf9EFfc6322bc7b973bB38CCEdE6B7EAC94Fac67D"
+        "address": "0xf9EFFc6322BC7B973bb38ccEDE6B7EAC94faC67d"
       },
       {
         "type": "attribution",
