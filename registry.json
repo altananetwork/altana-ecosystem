@@ -920,6 +920,36 @@
       ]
     },
     {
+      "slug": "vault-checkout-agent",
+      "name": "Vault Checkout Agent",
+      "description": "An agent that pays per call over x402 for YouTube, Reddit and flight searches on Celo, under per call and daily caps.",
+      "altanaUse": "A session key on the agent's Altana Smart Agentic Wallet, capped at 0.5 USDC and 0.5 CELO a day and expiring in 2027, funds the key that pays x402 calls.",
+      "who": "agent-apps",
+      "how": [
+        "pay-for-services",
+        "trade-and-invest"
+      ],
+      "chains": [
+        "celo"
+      ],
+      "status": "mainnet",
+      "website": "https://vault.sanjayapurba.com",
+      "logo": "logos/vault-checkout-agent.png",
+      "keywords": [
+        "x402",
+        "USDC",
+        "Agent Vault",
+        "Textile FX",
+        "IDRX",
+        "flight search",
+        "ERC 8004",
+        "session keys"
+      ],
+      "hackathons": [
+        "agents-open-for-business"
+      ]
+    },
+    {
       "slug": "alarina",
       "name": "Alárìnà",
       "description": "A storefront with discounts for Self verified humans, and an agent that renews plans through a capped Permit2 allowance.",
